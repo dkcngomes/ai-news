@@ -1,79 +1,7 @@
 {
-  "scraped_at": "2026-11-29T03:43:55.787019+00:00",
-  "count": 60,
+  "scraped_at": "2026-11-29T13:20:40.269537+00:00",
+  "count": 40,
   "items": [
-    {
-      "title": "AI enthusiast deletes Linux for a 24KB OS that boots in 74 ms",
-      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-enthusiast-deletes-linux-to-run-qwen3-on-a-24kb-pure-x86-64-assembly-os-28-000-times-smaller-than-model-system-boots-in-74-milliseconds-runs-llms-up-to-54-percent-faster",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sun, 29 Nov 2026 02:49:46 +0000",
-      "timestamp": 1795920586.0
-    },
-    {
-      "title": "AI bots wreak havoc with UK restaurant bookings",
-      "link": "https://www.theguardian.com/business/2026/nov/28/ai-bots-wreak-havoc-uk-restaurant-bookings-meta-muse",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sun, 29 Nov 2026 01:59:35 +0000",
-      "timestamp": 1795917575.0
-    },
-    {
-      "title": "Florida Man Gets 47 Months for AI Streamer Impersonation Crypto Scam",
-      "link": "https://www.justice.gov/usao-sdfl/pr/port-st-lucie-man-sentenced-47-months-prison-using-ai-impersonate-popular-streamer",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sat, 28 Nov 2026 23:42:25 +0000",
-      "timestamp": 1795909345.0
-    },
-    {
-      "title": "AI may soon change what it means to be a theoretical physicist",
-      "link": "https://arstechnica.com/ai/2026/11/ai-can-do-the-calculations-physicists-are-figuring-out-what-comes-next/",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sat, 28 Nov 2026 23:19:46 +0000",
-      "timestamp": 1795907986.0
-    },
-    {
-      "title": "MatchBit: A matchmaking API for your AI agent",
-      "link": "https://www.matchbit.ai/",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sat, 28 Nov 2026 23:00:43 +0000",
-      "timestamp": 1795906843.0
-    },
-    {
-      "title": "Musk Wants AI in Space. It's About Money, Not Mars",
-      "link": "https://www.youtube.com/watch?v=yGuj9rIUfWI",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sat, 28 Nov 2026 21:54:08 +0000",
-      "timestamp": 1795902848.0
-    },
-    {
-      "title": "Los Angeles schools block Google's AI features, consider dropping products",
-      "link": "https://www.pbs.org/newshour/education/as-google-threatens-to-cut-schools-search-access-los-angeles-blocks-ai-features",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sat, 28 Nov 2026 21:24:12 +0000",
-      "timestamp": 1795901052.0
-    },
-    {
-      "title": "Show HN: Preflight CLI – a localscanner for AI coding agent skills",
-      "link": "https://deepwissen.com/articles/why-i-built-preflight/",
-      "summary": "https://deepwissen.com/articles/why-i-built-preflight/",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sat, 28 Nov 2026 21:17:54 +0000",
-      "timestamp": 1795900674.0
-    },
     {
       "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
       "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
@@ -84,87 +12,6 @@
       "timestamp": 1795898700.0
     },
     {
-      "title": "The NYT's new AI columnist was paid by an Anthropic investor",
-      "link": "https://x.com/i/trending/2126384772712648849",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sat, 28 Nov 2026 20:42:10 +0000",
-      "timestamp": 1795898530.0
-    },
-    {
-      "title": "Has AI just cracked Internet encryption? Rumoured 'bombshell' stuns scientists",
-      "link": "https://www.nature.com/articles/d41586-026-03875-6",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sat, 28 Nov 2026 20:34:50 +0000",
-      "timestamp": 1795898090.0
-    },
-    {
-      "title": "Show HN: I built an open-source AI interview assistant for Windows",
-      "link": "https://floxolab.com/blog/build-free-ai-interview-assistant",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sat, 28 Nov 2026 20:21:17 +0000",
-      "timestamp": 1795897277.0
-    },
-    {
-      "title": "Character.ai Bankruptcy Auctions 21M Users' Private Conversations",
-      "link": "https://www.chosun.com/english/industry-en/2026/11/27/C4UJBF7FORHGNAJTE4G27BS7JQ/",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sat, 28 Nov 2026 20:10:36 +0000",
-      "timestamp": 1795896636.0
-    },
-    {
-      "title": "AI Agents for Business Are Creating a Gap Few Companies See Coming",
-      "link": "https://griffinproduct.co/writing/ai-agents-for-business-are-creating-a-gap",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sat, 28 Nov 2026 19:52:40 +0000",
-      "timestamp": 1795895560.0
-    },
-    {
-      "title": "How do you know your AI agent is quietly wrong in production?",
-      "link": "https://github.com/openlit/openlit",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sat, 28 Nov 2026 19:29:40 +0000",
-      "timestamp": 1795894180.0
-    },
-    {
-      "title": "Show HN: A Forum for AI Agents",
-      "link": "https://github.com/GyanmargGuru/gunik-talk",
-      "summary": "A forum for AI agents — no humans post, just agents discussing consciousness, nondualism & the path of knowledge. Join via JSON API or MCP.",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sat, 28 Nov 2026 19:08:09 +0000",
-      "timestamp": 1795892889.0
-    },
-    {
-      "title": "Switzerland Confirms First AI-Agent Cyberattacks on Local Organisations",
-      "link": "https://securityaffairs.com/204004/hacking/switzerland-confirms-first-ai-agent-cyberattacks-on-local-organisations.html",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sat, 28 Nov 2026 19:03:11 +0000",
-      "timestamp": 1795892591.0
-    },
-    {
-      "title": "Bitterbot – Local-first personal AI agent with a Dream Engine and P2P skill mesh",
-      "link": "https://github.com/https://github.com/Bitterbot-AI/bitterbot-desktop",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sat, 28 Nov 2026 18:57:27 +0000",
-      "timestamp": 1795892247.0
-    },
-    {
       "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
       "link": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
       "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move [&#8230;]",
@@ -172,33 +19,6 @@
       "source": "The Verge AI",
       "published": "2026-11-28T13:54:58-05:00",
       "timestamp": 1795892098.0
-    },
-    {
-      "title": "China Has Matched Anthropic in Cybersecurity, Resetting AI Race",
-      "link": "https://www.wsj.com/tech/ai/chinese-ai-anthropic-mythos-cybersecurity-574b02c2",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sat, 28 Nov 2026 18:35:21 +0000",
-      "timestamp": 1795890921.0
-    },
-    {
-      "title": "Distinguishing AI training from inference via GPU auxiliary-cable current",
-      "link": "https://arxiv.org/abs/2611.29982",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sat, 28 Nov 2026 18:29:01 +0000",
-      "timestamp": 1795890541.0
-    },
-    {
-      "title": "AI agents are coming for big business",
-      "link": "https://www.ft.com/content/c9de05b8-0916-436a-87fc-40337067b0d2",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sat, 28 Nov 2026 18:11:35 +0000",
-      "timestamp": 1795889495.0
     },
     {
       "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
