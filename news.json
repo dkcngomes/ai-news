@@ -1,123 +1,249 @@
 {
-  "scraped_at": "2026-11-30T03:25:03.377755+00:00",
+  "scraped_at": "2026-11-30T15:21:55.691050+00:00",
   "count": 60,
   "items": [
     {
-      "title": "Show HN: InkFolio – Handwritten notes app with AI for iPad and iPhone",
-      "link": "https://apps.apple.com/us/app/inkfolio-handwritten-notes/id6830744573",
-      "summary": "",
+      "title": "Show HN: AI-filtered Hacker News feed for the anxious-minded",
+      "link": "https://non-ai-hacker-news.maxharrison.me",
+      "summary": "Feeling overwhelmed by the incessant progress of AI development? Feeling like we're at the precipice of an intelligence explosion, and you just want to bury your head in the sand? Me too. So I've made a panic-free Hacker News feed, with all the AI posts filtered out. Ironically, I'm using a decision model to do the filtering, but I promise that's all the AI you'll read here. Try clicking the `stats` button, it's quite cool. Feel free to ask any questions (but it's all pretty basic...)",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Mon, 30 Nov 2026 02:38:45 +0000",
-      "timestamp": 1796006325.0
+      "published": "Mon, 30 Nov 2026 15:11:44 +0000",
+      "timestamp": 1796051504.0
     },
     {
-      "title": "We Built an AI Coworker at YC That You Can Use for Free [video]",
-      "link": "https://www.youtube.com/watch?v=2e0fJekCBxk",
-      "summary": "",
+      "title": "Apple strikes deals with news publishers to make Siri AI more useful",
+      "link": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+      "summary": "As other AI companies face lawsuits over their use of news content, Apple is forging partnerships with major media brands and local outlets.",
       "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Mon, 30 Nov 2026 01:32:17 +0000",
-      "timestamp": 1796002337.0
+      "source": "TechCrunch AI",
+      "published": "Mon, 30 Nov 2026 15:05:53 +0000",
+      "timestamp": 1796051153.0
     },
     {
-      "title": "Researchers make AI text generation up to 7.5x faster without changing output",
-      "link": "https://arxiv.org/abs/2611.33896",
+      "title": "Google adds opt-out from training AI models on your Search and Maps activity",
+      "link": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Mon, 30 Nov 2026 01:08:47 +0000",
-      "timestamp": 1796000927.0
+      "published": "Mon, 30 Nov 2026 15:04:28 +0000",
+      "timestamp": 1796051068.0
     },
     {
-      "title": "Eve's Revenge: What If AI Breaks RSA?",
-      "link": "https://niyikiza.com/posts/eves-revenge/",
+      "title": "Hope Amidst the AI Carnage",
+      "link": "https://dcahn.substack.com/p/hope-amidst-the-ai-carnage",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Mon, 30 Nov 2026 00:23:09 +0000",
-      "timestamp": 1795998189.0
+      "published": "Mon, 30 Nov 2026 15:03:53 +0000",
+      "timestamp": 1796051033.0
     },
     {
-      "title": "Tim Bray: Can AI Be Made Ethical?",
-      "link": "https://www.tbray.org/ongoing/When/202x/2026/11/24/Can-AI-Be-Ethical",
+      "title": "Aivting – See which brands ChatGPT and Google AI answers name",
+      "link": "https://aivting.com/",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Mon, 30 Nov 2026 00:11:34 +0000",
-      "timestamp": 1795997494.0
+      "published": "Mon, 30 Nov 2026 15:01:33 +0000",
+      "timestamp": 1796050893.0
     },
     {
-      "title": "Rumours about AI lab cracking RSA-2048",
-      "link": "https://tickernews.co/elon-musks-rumours-about-ai-lab-cracking-rsa-2048-remain-unproven/",
+      "title": "Cyber attack on DWP likely carried out using 'AI tools'",
+      "link": "https://www.bbc.co.uk/news/live/cwy805dlpej8t",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Mon, 30 Nov 2026 00:04:36 +0000",
-      "timestamp": 1795997076.0
+      "published": "Mon, 30 Nov 2026 14:50:40 +0000",
+      "timestamp": 1796050240.0
     },
     {
-      "title": "Show HN: TripPacket – Offline trip binder, QR wallet and GPS tours (with AI)`",
-      "link": "https://jamesrome.com/trippacket-offline-ai-planner",
+      "title": "Accel's Kelly Kung: capital has become the moat for AI clouds",
+      "link": "https://infiniteloop.media/p/the-definition-of-a-moat-has-changed",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Sun, 29 Nov 2026 22:54:07 +0000",
-      "timestamp": 1795992847.0
+      "published": "Mon, 30 Nov 2026 14:47:25 +0000",
+      "timestamp": 1796050045.0
     },
     {
-      "title": "Microsoft warns of AI 'attack factories' as flaws surge 9x",
-      "link": "https://www.ynetnews.com/tech-and-digital/article/rjmig900yxg",
+      "title": "Game Autoresearch Bench: Can AI agents train strong game bots on a budget?",
+      "link": "https://gameautoresearch.github.io/",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Sun, 29 Nov 2026 22:36:41 +0000",
-      "timestamp": 1795991801.0
+      "published": "Mon, 30 Nov 2026 14:44:50 +0000",
+      "timestamp": 1796049890.0
     },
     {
-      "title": "The road to unlimited AI Boom",
-      "link": "https://discuss.google.dev/t/trusted-automation-with-google-antigravity-scaling-secure-finance-integrations-from-40-days-to-5/383313",
-      "summary": "",
+      "title": "Ask HN: Lets say AES is broken, and AI does crack it (Soon)",
+      "link": "https://news.ycombinator.com/item?id=50700466",
+      "summary": "What would the immediate impact be on society? Financial impact would (I think) be massive and global... wide-spread hacks and data breaches.",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Sun, 29 Nov 2026 22:34:02 +0000",
-      "timestamp": 1795991642.0
+      "published": "Mon, 30 Nov 2026 14:42:21 +0000",
+      "timestamp": 1796049741.0
     },
     {
-      "title": "New Chat-GPT AI FLEY Cool AI Web Free Groq API",
-      "link": "https://fleyaiweb.netlify.app",
+      "title": "AI and the dangers of bias dressed up as balance",
+      "link": "https://pearlsandirritations.com/post/2026/11/ai-and-the-dangers-of-bias-dressed-up-as-balance/",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Sun, 29 Nov 2026 22:12:46 +0000",
-      "timestamp": 1795990366.0
+      "published": "Mon, 30 Nov 2026 14:30:12 +0000",
+      "timestamp": 1796049012.0
     },
     {
-      "title": "Aisin chip embeds AI weights and OS in integrated memory",
-      "link": "https://www.gumtree.com/news/cars/aisin-chip-embeds-ai-weights-os-integrated-memory",
+      "title": "Show HN: Ask 100 AI customers if they'd buy your product idea",
+      "link": "https://synthetic.aryaman.club",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Sun, 29 Nov 2026 22:10:01 +0000",
-      "timestamp": 1795990201.0
+      "published": "Mon, 30 Nov 2026 14:27:45 +0000",
+      "timestamp": 1796048865.0
     },
     {
-      "title": "A Portable Private Personal AI by Rust",
-      "link": "https://github.com/PooyaEimandar/PR3",
+      "title": "Who will clean up when AI data centers become obsolete?",
+      "link": "https://www.npr.org/2026/11/30/nx-s1-6022346/ai-data-centers-bankrupt",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Sun, 29 Nov 2026 22:01:39 +0000",
-      "timestamp": 1795989699.0
+      "published": "Mon, 30 Nov 2026 14:23:21 +0000",
+      "timestamp": 1796048601.0
     },
     {
-      "title": "Has AI just cracked Internet encryption? Rumoured 'bombshell' stuns scientists",
-      "link": "https://www.nature.com/articles/d41586-026-03875-6",
+      "title": "This startup uses AI to predict building and bridge collapses from space",
+      "link": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
+      "summary": "Caelus Space uses AI and satellite images to detect tiny structural shifts",
+      "image": null,
+      "source": "TechCrunch AI",
+      "published": "Mon, 30 Nov 2026 14:23:06 +0000",
+      "timestamp": 1796048586.0
+    },
+    {
+      "title": "Show HN: Hexfolk – a deterministic hex strategy game for benchmarking AI agents",
+      "link": "https://github.com/federicolucca/hexfolk",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Sun, 29 Nov 2026 22:00:00 +0000",
-      "timestamp": 1795989600.0
+      "published": "Mon, 30 Nov 2026 14:21:00 +0000",
+      "timestamp": 1796048460.0
+    },
+    {
+      "title": "Arbetsförmedlingen removes 4k advertised jobs after AI recruitment probe",
+      "link": "https://www.dailysweden.com/article/arbetsformedlingen-removes-4000-jobs-ai-recruitment",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Mon, 30 Nov 2026 14:17:15 +0000",
+      "timestamp": 1796048235.0
+    },
+    {
+      "title": "Apple partnerships expand access to news content in Siri AI responses",
+      "link": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Mon, 30 Nov 2026 14:14:55 +0000",
+      "timestamp": 1796048095.0
+    },
+    {
+      "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
+      "link": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
+      "summary": "The eight-months-old startup raised a $200 million Series A led by Coatue.",
+      "image": null,
+      "source": "TechCrunch AI",
+      "published": "Mon, 30 Nov 2026 14:11:43 +0000",
+      "timestamp": 1796047903.0
+    },
+    {
+      "title": "AI made open source fun again",
+      "link": "https://ben.balter.com/2026/11/15/ai-made-open-source-fun-again/",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Mon, 30 Nov 2026 14:11:23 +0000",
+      "timestamp": 1796047883.0
+    },
+    {
+      "title": "Ask HN: Where to find verifiable info about latest in AI and cryptography",
+      "link": "https://news.ycombinator.com/item?id=50700060",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Mon, 30 Nov 2026 14:08:14 +0000",
+      "timestamp": 1796047694.0
+    },
+    {
+      "title": "Mortgage Our House to Slow Down AI?",
+      "link": "https://www.jefftk.com/p/mortgage-our-house-to-slow-down-ai",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Mon, 30 Nov 2026 13:55:34 +0000",
+      "timestamp": 1796046934.0
+    },
+    {
+      "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+      "link": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+      "summary": "Microsoft and Google now have a new rival in the productivity space: On Monday, Amazon Web Services (AWS) announced updates to its agentic AI workspace, AWS Quick, that brings a new set of AI-powered productivity apps. The company is rolling out Quick Docs, Quick Sheets, and Quick Slides, designed as AI-native alternatives to traditional word [&#8230;]",
+      "image": null,
+      "source": "TechCrunch AI",
+      "published": "Mon, 30 Nov 2026 13:47:50 +0000",
+      "timestamp": 1796046470.0
+    },
+    {
+      "title": "AI Formal Verification Went Mainstream for Me",
+      "link": "https://notibuddy.app/blog/ai-formal-verification-went-mainstream-for-me",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Mon, 30 Nov 2026 13:41:47 +0000",
+      "timestamp": 1796046107.0
+    },
+    {
+      "title": "Written decision records help our engineers and our AI tools move faster",
+      "link": "https://derivativepath.com/resources/insights/write-it-down-decision-records/",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Mon, 30 Nov 2026 13:35:40 +0000",
+      "timestamp": 1796045740.0
+    },
+    {
+      "title": "Show HN: WiFi-optimizer – AI skill that cut my Wi-Fi max ping from 92ms to 4ms",
+      "link": "https://github.com/zemul/wifi-optimizer",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Mon, 30 Nov 2026 13:33:55 +0000",
+      "timestamp": 1796045635.0
+    },
+    {
+      "title": "Amazon launches AI office apps to challenge Microsoft and Google",
+      "link": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
+      "summary": "Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows in its latest effort to challenge Microsoft 365 and Google Workspace. The Quick Docs, Quick Sheets, and Quick Slides tools announced by Amazon Web Services (AWS) on Monday are specifically designed to support people and agents working together in the cloud, [&#8230;]",
+      "image": null,
+      "source": "The Verge AI",
+      "published": "2026-11-30T08:14:30-05:00",
+      "timestamp": 1796044470.0
+    },
+    {
+      "title": "An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of",
+      "link": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
+      "summary": "Bel-0, the first large language model to offer so-called fully homomorphic encryption, is comically slow and has limited capabilities. It also may represent a new way forward for fully private AI tools.",
+      "image": null,
+      "source": "Wired AI",
+      "published": "Mon, 30 Nov 2026 08:00:00 +0000",
+      "timestamp": 1796025600.0
+    },
+    {
+      "title": "‘Like Being Friends With Your Drug Dealer’:    Inside AA for AI",
+      "link": "https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/",
+      "summary": "Experts say a new wave of AI addicts is turning to the 12-step program to break their addiction to Claude and ChatGPT. But how to stay sober in a world increasingly built around the technology?",
+      "image": null,
+      "source": "Wired AI",
+      "published": "Mon, 30 Nov 2026 07:00:00 +0000",
+      "timestamp": 1796022000.0
     },
     {
       "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
@@ -145,69 +271,6 @@
       "source": "TechCrunch AI",
       "published": "Sun, 29 Nov 2026 21:29:31 +0000",
       "timestamp": 1795987771.0
-    },
-    {
-      "title": "Europe cannot 'sleep through the AI revolution'",
-      "link": "https://www.euronews.com/2026/11/18/europe-cannot-sleep-through-the-ai-revolution-tech-leaders-urge-eu-to-take-action",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sun, 29 Nov 2026 21:12:51 +0000",
-      "timestamp": 1795986771.0
-    },
-    {
-      "title": "He won an award for his short story. Then he was accused of using AI",
-      "link": "https://www.cnn.com/2026/11/29/africa/simbarashe-kundizeza-caine-prize-ai-controversy-cec",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sun, 29 Nov 2026 21:12:36 +0000",
-      "timestamp": 1795986756.0
-    },
-    {
-      "title": "Show HN: Hampora AI – Autonomous AI Marketing Platform (Rish AI Labs)",
-      "link": "https://hamporaai.com/",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sun, 29 Nov 2026 21:08:18 +0000",
-      "timestamp": 1795986498.0
-    },
-    {
-      "title": "Winning Comma AI's PCB Golf Contest, Defending the Crown",
-      "link": "https://anasmalas.com/7999/",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sun, 29 Nov 2026 20:40:56 +0000",
-      "timestamp": 1795984856.0
-    },
-    {
-      "title": "Ask HN: Best place to find useful AI knowledge?",
-      "link": "https://news.ycombinator.com/item?id=50691799",
-      "summary": "With amount of bad knowledge and overall slop it's just too hard to figure out what are actually best resources to properly research latest workflows and stuff like that. I was just wondering if there is a place to do that?",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sun, 29 Nov 2026 20:31:12 +0000",
-      "timestamp": 1795984272.0
-    },
-    {
-      "title": "Biology Is Outsmarting Investors Betting Billions on AI Drugs",
-      "link": "https://www.wsj.com/tech/biotech/biology-is-outsmarting-investors-betting-billions-on-ai-drugs-24e835d8",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sun, 29 Nov 2026 20:31:02 +0000",
-      "timestamp": 1795984262.0
-    },
-    {
-      "title": "Only 1 in 500 Visitors Is an AI Agent (So Far)",
-      "link": "https://www.quantable.com/analytics/how-much-agentic-traffic/",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sun, 29 Nov 2026 20:15:17 +0000",
-      "timestamp": 1795983317.0
     },
     {
       "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
@@ -417,15 +480,6 @@
       "timestamp": 1795615818.0
     },
     {
-      "title": "The questions Jensen Huang and Nvidia will still have to answer about Megaspeed",
-      "link": "https://techcrunch.com/2026/11/25/the-questions-jensen-huang-and-nvidia-will-still-have-to-answer-about-megaspeed/",
-      "summary": "The central question for investigators is what Nvidia knew about where those chips ended up and whether Huang's affair with a Megaspeed executive gave the company reason to doubt Megaspeed's assurances.",
-      "image": null,
-      "source": "TechCrunch AI",
-      "published": "Wed, 25 Nov 2026 13:00:00 +0000",
-      "timestamp": 1795611600.0
-    },
-    {
       "title": "Has vibe coding made open source the new normal for synths?",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1040081/vibe-coding-open-source-music-firmware",
       "summary": "The emergence of powerful vibe-coding agents and tools like Reverse Engineer Anything has caused chaos in the music gear world, leaving companies scrambling to figure out how to respond. While some, like Roland, have remained silent for now, others have embraced the modding community. In the last several weeks, as it's become clear that no [&#8230;]",
@@ -444,15 +498,6 @@
       "timestamp": 1795606200.0
     },
     {
-      "title": "Yale’s Sonnenfeld: Nvidia is a ‘detriment’ to US industrial might — not a champion",
-      "link": "https://techcrunch.com/2026/11/24/yales-sonnenfeld-nvidia-is-a-detriment-to-u-s-industrial-might-not-a-champion/",
-      "summary": "Yale's Jeffrey Sonnenfeld warns that what the market cheered Monday, Jensen Huang's White House–backed return as Nvidia's CEO and board member, could prove a giant mistake, exposing the directors to \"historic\" personal liability from a growing pile of lawsuits and raising the question of whether the country is celebrating a company that has helped put advanced chips in its adversaries' hands.",
-      "image": null,
-      "source": "TechCrunch AI",
-      "published": "Wed, 25 Nov 2026 00:12:02 +0000",
-      "timestamp": 1795565522.0
-    },
-    {
       "title": "Jensen Huang’s Return Shows Nvidia Is Too Big to Police",
       "link": "https://www.wired.com/story/jensen-huang-nvidia-us-national-security-risks/",
       "summary": "Nvidia’s place at the center of the US economy may have outweighed concerns about its CEO’s ties to a suspected Chinese intelligence asset, national security and foreign policy experts say.",
@@ -460,33 +505,6 @@
       "source": "Wired AI",
       "published": "Tue, 24 Nov 2026 23:39:04 +0000",
       "timestamp": 1795563544.0
-    },
-    {
-      "title": "Jensen Huang still thinks a succession plan creates unnecessary hierarchy",
-      "link": "https://techcrunch.com/2026/11/24/jensen-huang-still-thinks-a-succession-plan-creates-unnecessary-hierarchy/",
-      "summary": "It's a remarkable stance for a company that spent the last two weeks finding out what happens without its founder.",
-      "image": null,
-      "source": "TechCrunch AI",
-      "published": "Tue, 24 Nov 2026 22:27:52 +0000",
-      "timestamp": 1795559272.0
-    },
-    {
-      "title": "In all-hands meeting, Jensen Huang thanks White House and says he’s in therapy",
-      "link": "https://techcrunch.com/2026/11/24/in-all-hands-meeting-jensen-huang-thanks-white-house-and-says-hes-in-therapy/",
-      "summary": "The Nvidia founder apologized to his staff on Tuesday and said he was grateful for a second chance to lead the company.",
-      "image": null,
-      "source": "TechCrunch AI",
-      "published": "Tue, 24 Nov 2026 21:48:27 +0000",
-      "timestamp": 1795556907.0
-    },
-    {
-      "title": "Jensen Huang reportedly tells Nvidia staff it&#8217;s ‘not true’ Trump got him rehired",
-      "link": "https://www.theverge.com/tech/1041571/jensen-huang-all-hands-nvidia-apology",
-      "summary": "Nvidia CEO Jensen Huang apologized to staff during his first all-hands since returning to the company, while attempting to distance himself from the narrative that the White House and tech leaders helped him get his job back, according to reports from Bloomberg, The New York Times, and The Handbasket's Marisa Kabas. During the meeting, Huang [&#8230;]",
-      "image": null,
-      "source": "The Verge AI",
-      "published": "2026-11-24T15:02:03-05:00",
-      "timestamp": 1795550523.0
     },
     {
       "title": "Jensen Huang Apologizes to Nvidia Employees in First All-Hands Since His Return",
@@ -523,24 +541,6 @@
       "source": "Wired AI",
       "published": "Tue, 24 Nov 2026 10:15:00 +0000",
       "timestamp": 1795515300.0
-    },
-    {
-      "title": "Jensen Huang Is Back, and So Is Nvidia’s Stock",
-      "link": "https://www.wired.com/story/jensens-back-stocks-up-what-the-hell-sure/",
-      "summary": "Jensen Huang comes back, numbers go up. Maybe the reason behind the CEO’s return is just that simple?",
-      "image": null,
-      "source": "Wired AI",
-      "published": "Mon, 23 Nov 2026 17:52:56 +0000",
-      "timestamp": 1795456376.0
-    },
-    {
-      "title": "Jensen Huang Is Back as Nvidia CEO",
-      "link": "https://www.wired.com/story/jensen-huang-is-back-as-nvidia-ceo/",
-      "summary": "The company’s board of directors has reinstated Huang a little more than a week after the CEO resigned amid allegations of multiple affairs, including with a direct report.",
-      "image": null,
-      "source": "Wired AI",
-      "published": "Mon, 23 Nov 2026 14:27:35 +0000",
-      "timestamp": 1795444055.0
     }
   ]
 }
