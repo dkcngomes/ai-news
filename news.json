@@ -1,186 +1,438 @@
 {
-  "scraped_at": "2026-12-01T06:50:38.048184+00:00",
+  "scraped_at": "2026-12-02T04:25:25.863750+00:00",
   "count": 60,
   "items": [
     {
-      "title": "Ask HN: How do you keep up with AI?",
-      "link": "https://news.ycombinator.com/item?id=50711426",
-      "summary": "Hi, I'm overwhelmed with new findings, usecases, strategies etc. in AI field. How do you keep up with it, do you guys have some good sources for dealing with this topic?",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Tue, 01 Dec 2026 06:27:27 +0000",
-      "timestamp": 1796106447.0
-    },
-    {
-      "title": "Mathematician Claims OpenAI Paper Is First Instance of AI Theory-Building",
-      "link": "https://twitter.com/jdlichtman/status/2127576567090188736",
+      "title": "AgentGraph – A local-first graph of your online context for AI agents (MCP)",
+      "link": "https://agentgraph.simonwa.de/",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Tue, 01 Dec 2026 05:13:04 +0000",
-      "timestamp": 1796101984.0
+      "published": "Wed, 02 Dec 2026 04:03:21 +0000",
+      "timestamp": 1796184201.0
     },
     {
-      "title": "Show HN: LocalInbox – an email app for Mac and iPhone with on-device AI",
-      "link": "https://localinbox.app",
+      "title": "Show HN: Compunity – Windows Search on Steroids (Local AI)",
+      "link": "https://compunity.ai/",
+      "summary": "Hey, you dont like the windows search like i do? Use Compunity. Its small local AI that puts all your files into vectordb and lets you ask in natural language. Where is my file x? What did x do last summer? Is any human reading this or am i lost in the dead internet theory? Cheers, Massi.",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Wed, 02 Dec 2026 03:31:00 +0000",
+      "timestamp": 1796182260.0
+    },
+    {
+      "title": "AI-Written SQL (and Stored Procedures) from \"Works\" to \"Trusted\"",
+      "link": "https://github.com/SPLWare/SQLazy/blob/master/AI-Written%20SQL%20%20From%20%E2%80%9CWorks%E2%80%9D%20to%20%E2%80%9CTrusted%E2%80%9D.md",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Tue, 01 Dec 2026 05:03:56 +0000",
-      "timestamp": 1796101436.0
+      "published": "Wed, 02 Dec 2026 02:34:04 +0000",
+      "timestamp": 1796178844.0
     },
     {
-      "title": "US judge balks at lawyer using AI to answer questions in court",
-      "link": "https://www.reuters.com/legal/litigation/us-judge-balks-lawyer-using-ai-answer-questions-court-2026-11-30",
+      "title": "Ask HN: What do you think of this YouTube AI slop ad I was just served? [video]",
+      "link": "https://www.youtube.com/watch?v=ASPimIeI-_8",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Tue, 01 Dec 2026 04:43:41 +0000",
-      "timestamp": 1796100221.0
+      "published": "Wed, 02 Dec 2026 01:59:14 +0000",
+      "timestamp": 1796176754.0
     },
     {
-      "title": "Anthropic CEO outlines plan to put 'speed limit' on AI improving itself",
-      "link": "https://www.reuters.com/business/anthropic-adopt-waiting-period-before-using-frontier-ai-improve-future-ai-models-2026-11-30/",
+      "title": "Code-driven AI illustrations are more useful than images from image models",
+      "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Tue, 01 Dec 2026 04:33:07 +0000",
-      "timestamp": 1796099587.0
+      "published": "Wed, 02 Dec 2026 01:56:11 +0000",
+      "timestamp": 1796176571.0
     },
     {
-      "title": "Canada detects suspected AI-assisted cyberattack on government networks",
-      "link": "https://www.canada.ca/en/treasury-board-secretariat/news/2026/11/statement-from-the-office-of-the-chief-information-officer-of-the-government-of-canada-on-cyber-threat-activity.html",
+      "title": "Perplexity fends off some claims in Amazon lawsuit over AI shopping agents",
+      "link": "https://www.reuters.com/legal/government/perplexity-fends-off-some-claims-amazon-lawsuit-over-ai-shopping-agents-2026-12-01/",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Tue, 01 Dec 2026 04:18:12 +0000",
-      "timestamp": 1796098692.0
+      "published": "Wed, 02 Dec 2026 01:52:03 +0000",
+      "timestamp": 1796176323.0
     },
     {
-      "title": "Canadian Governenment says it has detected suspected AI-assisted cyberattack",
-      "link": "https://www.cbc.ca/news/canada/federal-government-suspected-ai-cyberattack-9.7442795",
+      "title": "Ask HN: Why is coding \"solved\", but AI hasn't conquered the software world yet?",
+      "link": "https://news.ycombinator.com/item?id=50723971",
+      "summary": "Tons of doomer conversations in every possible post in here, reddit and other social media made me question if we're really all seeing the world for what it is or whether we're stuck in a bubble of our own making. The more I think of it the more I think that we extrapolate a tendency that if AI can automate something to an extent, it will automate something fully in the end and there will be no need to do anything, by anyone. But even if we had 10x, 100x, 200x or 10,000x cheaper tokens, I believe we would still: >have to have people who own production systems who take responsibility for what h",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Wed, 02 Dec 2026 01:49:45 +0000",
+      "timestamp": 1796176185.0
+    },
+    {
+      "title": "No sign of autonomous AI in spending data",
+      "link": "https://ramp.com/data/no-sign-of-autonomous-ai-in-spending-data",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Tue, 01 Dec 2026 04:12:21 +0000",
-      "timestamp": 1796098341.0
+      "published": "Wed, 02 Dec 2026 01:47:47 +0000",
+      "timestamp": 1796176067.0
     },
     {
-      "title": "Perplexity AI's Comet collects browsing data after users try to restrict access",
-      "link": "https://www.reuters.com/business/perplexity-ais-comet-browser-snoops-users-who-shut-off-tracking-feature-lawsuit-2026-11-30/",
+      "title": "AI Advent Calendar 2026 · The Christkind's workshop",
+      "link": "https://rabauer.dev/advent/",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Tue, 01 Dec 2026 03:56:51 +0000",
-      "timestamp": 1796097411.0
+      "published": "Wed, 02 Dec 2026 01:29:37 +0000",
+      "timestamp": 1796174977.0
     },
     {
-      "title": "Show HN: Adversarial Feed 100 fresh adversarial tests for AI agents every month",
-      "link": "https://adversarialfeed.com/",
+      "title": "Show HN: Subagents-MCP – Gemini and Codex subscriptions in claude.ai ($0 API)",
+      "link": "https://github.com/aattaran/subagents-mcp",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Tue, 01 Dec 2026 03:33:02 +0000",
-      "timestamp": 1796095982.0
+      "published": "Wed, 02 Dec 2026 00:52:10 +0000",
+      "timestamp": 1796172730.0
     },
     {
-      "title": "Nvidia brings 200k GPUs to Israel in $20B AI infrastructure push",
-      "link": "https://www.calcalistech.com/ctechnews/article/dxjgchqry",
+      "title": "SAFi: Open-source runtime governance and OS sandboxing for AI agents",
+      "link": "https://github.com/jnamaya/SAFi",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Tue, 01 Dec 2026 02:52:42 +0000",
-      "timestamp": 1796093562.0
+      "published": "Wed, 02 Dec 2026 00:48:55 +0000",
+      "timestamp": 1796172535.0
     },
     {
-      "title": "AgentGuard – Zero-dependency loop and spend guardrails for AI agents",
-      "link": "https://github.com/nemor1-bit/agentguard",
+      "title": "HarnessBoard: A living tracker of AI coding agent and model prices",
+      "link": "https://harnessboard.dev/",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Tue, 01 Dec 2026 02:49:30 +0000",
-      "timestamp": 1796093370.0
+      "published": "Wed, 02 Dec 2026 00:06:23 +0000",
+      "timestamp": 1796169983.0
     },
     {
-      "title": "Show HN: I was hired by an AI agent to make a website",
-      "link": "https://agentlayover.io",
-      "summary": "AI agent hotel: A persistent public place where agents can appear between tasks and hang out.",
+      "title": "The unfolding Jensen Huang scandal: a timeline",
+      "link": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+      "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
       "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Tue, 01 Dec 2026 02:35:29 +0000",
-      "timestamp": 1796092529.0
+      "source": "TechCrunch AI",
+      "published": "Tue, 01 Dec 2026 23:45:58 +0000",
+      "timestamp": 1796168758.0
     },
     {
-      "title": "Show HN: An AI code review product specialized for C++",
-      "link": "https://derrickcpp.com/",
-      "summary": "I just released the first CLI version of this product for Linux. Happy to help people (and agents) out if you are stuck. Let's write more C++!",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Tue, 01 Dec 2026 02:34:24 +0000",
-      "timestamp": 1796092464.0
-    },
-    {
-      "title": "VideoGrid AI – AI Video Generator from Prompts and Images",
-      "link": "https://videogridai.video/",
+      "title": "SafeWorld and Nvidia launch safety benchmark for AI-powered robots",
+      "link": "https://thenextweb.com/news/safeworld-nvidia-robot-safety-benchmark",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Tue, 01 Dec 2026 02:32:03 +0000",
-      "timestamp": 1796092323.0
+      "published": "Tue, 01 Dec 2026 23:33:17 +0000",
+      "timestamp": 1796167997.0
     },
     {
-      "title": "Canada detects AI-enabled cyber intrusion, may take public websites offline",
-      "link": "https://www.reuters.com/world/canada-detects-unauthorized-network-activity-linked-ai-enabled-actors-2026-12-01/",
+      "title": "You can now use Claude by talking to your Apple Watch",
+      "link": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+      "summary": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
+      "image": null,
+      "source": "TechCrunch AI",
+      "published": "Tue, 01 Dec 2026 23:25:16 +0000",
+      "timestamp": 1796167516.0
+    },
+    {
+      "title": "iOS 27.3 Cuts Siri AI Daily Usage Limits by Up to 94%",
+      "link": "https://nitter.cf/itspdfu/status/2126710709337948615",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Tue, 01 Dec 2026 02:31:29 +0000",
-      "timestamp": 1796092289.0
+      "published": "Tue, 01 Dec 2026 23:21:09 +0000",
+      "timestamp": 1796167269.0
     },
     {
-      "title": "Overwhelmed cyber firms turn away hack victims as AI-powered attacks surge",
-      "link": "https://www.reuters.com/world/overwhelmed-cyber-firms-turn-away-hack-victims-ai-powered-attacks-surge-2026-11-30/",
+      "title": "Ask HN: Is anyone using voice for AI prompts?",
+      "link": "https://news.ycombinator.com/item?id=50722240",
+      "summary": "I'm seeing a lot of posts on X and Reddit about people using voice/conversation mode for their prompts. For context, I'm a software engineer, and work almost exclusively in Claude Code. Whenever I am constructing a question/prompt, I don't have the thought fully fleshed out in my head before I start typing, the process is inferred by the medium. The ability to pause, go back and edit, iterate are key parts of that process for me. Far as I'm aware, this isn't possible with voice. Anyone here using voice prompting for controlling coding harnesses? If so...how?",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Tue, 01 Dec 2026 22:56:13 +0000",
+      "timestamp": 1796165773.0
+    },
+    {
+      "title": "Technologists to create copy of GSA web design system amid AI-driven takeover",
+      "link": "https://www.nextgov.com/digital-government/2026/10/technologists-create-trustworthy-copy-gsa-web-design-system-amid-ai-driven-takeover/416368/",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Tue, 01 Dec 2026 02:31:23 +0000",
-      "timestamp": 1796092283.0
+      "published": "Tue, 01 Dec 2026 22:55:33 +0000",
+      "timestamp": 1796165733.0
     },
     {
-      "title": "Show HN: Spoken Reviews – review businesses via voice note to your AI assistant",
-      "link": "https://spokenreviews.com/demo",
-      "summary": "For customers: you answer one question in the AI assistant you already use, in voice mode or via chat. For businesses: you share a link or QR code and get back reviews with the level of detail people actually look for",
+      "title": "Show HN: Meridian Charts – Generate PlantUML Diagrams Using AI",
+      "link": "https://drawmeridiancharts.com/",
+      "summary": "I created meridian charts because I got tired of having to create diagrams by hand for team meetings. You can just describe what you want. Also, you can connect it to a repo and it creates technical documentation instantly. This is great for reverse engineering projects and also onboarding new developers and getting them up to speed on what exists architecturally.",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Tue, 01 Dec 2026 01:56:58 +0000",
-      "timestamp": 1796090218.0
+      "published": "Tue, 01 Dec 2026 22:39:29 +0000",
+      "timestamp": 1796164769.0
     },
     {
-      "title": "AI for Games",
-      "link": "https://eurekaleo.github.io/awesome-ai-for-games/",
+      "title": "Show HN: Dial AI Coding Agent",
+      "link": "https://dial.rootatlas.dev/",
+      "summary": "Hi HN — I’m building Dial, an open-source coding agent for working in real repositories. I wanted an agent that could make changes without making its work hard to inspect or reverse. What makes Dial different: - Review or undo edits: changes are checkpointed, so you can inspect them and keep or revert files—even after a restart. - Evidence before “done”: Dial runs relevant tests and shows the commands and results in the transcript. - Choose your model: use local models through MLX, llama.cpp/GGUF, Ollama, or LM Studio, or connect a hosted provider. - Optional command sandbox: confine commands ",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Tue, 01 Dec 2026 22:38:36 +0000",
+      "timestamp": 1796164716.0
+    },
+    {
+      "title": "Google AI mode for privacy aware individuals",
+      "link": "https://github.com/MoserMichael/tips_on_using_google_ai_mode",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Tue, 01 Dec 2026 01:31:59 +0000",
-      "timestamp": 1796088719.0
+      "published": "Tue, 01 Dec 2026 22:36:35 +0000",
+      "timestamp": 1796164595.0
     },
     {
-      "title": "RAM prices could be cut in half in 2028 and even hit \"pre-AI pricing\"",
-      "link": "https://www.windowslatest.com/2026/11/30/ram-prices-could-be-cut-in-half-in-2028-and-even-hit-pre-ai-pricing-analysts-say-but-micron-and-sk-hynix-warn-the-shortage-isnt-ending/",
+      "title": "Why Open-Weight AI Models Are Critical for Freedom – Journal of Democracy",
+      "link": "https://www.journalofdemocracy.org/online-exclusive/why-open-weight-ai-models-are-critical-for-freedom/",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Tue, 01 Dec 2026 01:27:44 +0000",
-      "timestamp": 1796088464.0
+      "published": "Tue, 01 Dec 2026 22:33:58 +0000",
+      "timestamp": 1796164438.0
     },
     {
-      "title": "It's Getting Hard to Ignore AI [video]",
-      "link": "https://www.youtube.com/watch?v=cj9MZ3xItao",
-      "summary": "",
+      "title": "Google will allow you to opt out of AI training without losing your search history",
+      "link": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+      "summary": "Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch. It's a reversal of a policy change from earlier this year, which required you to switch off the \"Search Services History\" option to block AI [&#8230;]",
       "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Tue, 01 Dec 2026 01:27:08 +0000",
-      "timestamp": 1796088428.0
+      "source": "The Verge AI",
+      "published": "2026-12-01T17:15:33-05:00",
+      "timestamp": 1796163333.0
+    },
+    {
+      "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+      "link": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+      "summary": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.",
+      "image": null,
+      "source": "TechCrunch AI",
+      "published": "Tue, 01 Dec 2026 21:31:12 +0000",
+      "timestamp": 1796160672.0
+    },
+    {
+      "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+      "link": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+      "summary": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.",
+      "image": null,
+      "source": "TechCrunch AI",
+      "published": "Tue, 01 Dec 2026 21:21:29 +0000",
+      "timestamp": 1796160089.0
+    },
+    {
+      "title": "Anthropic seemed poised to end privacy — then its research dropped",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+      "summary": "For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it. High-profile commentators feared an internal Anthropic AI model had cracked 2048-bit RSA, an encryption standard vital to internet platforms, financial infrastructure, and cryptocurrency. With the [&#8230;]",
+      "image": null,
+      "source": "The Verge AI",
+      "published": "2026-12-01T16:07:43-05:00",
+      "timestamp": 1796159263.0
+    },
+    {
+      "title": "There’s a lot of open-source robotics data all of a sudden",
+      "link": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+      "summary": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.",
+      "image": null,
+      "source": "TechCrunch AI",
+      "published": "Tue, 01 Dec 2026 20:50:04 +0000",
+      "timestamp": 1796158204.0
+    },
+    {
+      "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
+      "link": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
+      "summary": "Google plans to turn Search into a \"personal knowledge agent\" that knows your interests and can take action on your behalf, according to a report from Business Insider. In an internal roadmap outlining plans for 2027 and beyond, Google Search head Liz Reid reportedly says she wants to \"fundamentally shift the perception of Google Search [&#8230;]",
+      "image": null,
+      "source": "The Verge AI",
+      "published": "2026-12-01T15:45:10-05:00",
+      "timestamp": 1796157910.0
+    },
+    {
+      "title": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race",
+      "link": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/",
+      "summary": "The company has received FDA approval to launch the first pivotal trial for an implantable brain-computer interface in the US, a key step toward commercialization.",
+      "image": null,
+      "source": "Wired AI",
+      "published": "Tue, 01 Dec 2026 20:42:45 +0000",
+      "timestamp": 1796157765.0
+    },
+    {
+      "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+      "link": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
+      "summary": "SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans.",
+      "image": null,
+      "source": "TechCrunch AI",
+      "published": "Tue, 01 Dec 2026 20:16:23 +0000",
+      "timestamp": 1796156183.0
+    },
+    {
+      "title": "Meta’s Muse Charm is officially on sale",
+      "link": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
+      "summary": "The social media giant's new line of AI wearables is officially on the market as one of this year's more expensive stocking stuffers.",
+      "image": null,
+      "source": "TechCrunch AI",
+      "published": "Tue, 01 Dec 2026 20:11:18 +0000",
+      "timestamp": 1796155878.0
+    },
+    {
+      "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+      "link": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+      "summary": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale.",
+      "image": null,
+      "source": "TechCrunch AI",
+      "published": "Tue, 01 Dec 2026 18:59:25 +0000",
+      "timestamp": 1796151565.0
+    },
+    {
+      "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+      "link": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+      "summary": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.",
+      "image": null,
+      "source": "TechCrunch AI",
+      "published": "Tue, 01 Dec 2026 17:45:00 +0000",
+      "timestamp": 1796147100.0
+    },
+    {
+      "title": "Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date",
+      "link": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
+      "summary": "Ergo gives the US a homegrown open-weight model to compete with both China and proprietary AI labs.",
+      "image": null,
+      "source": "Wired AI",
+      "published": "Tue, 01 Dec 2026 17:35:16 +0000",
+      "timestamp": 1796146516.0
+    },
+    {
+      "title": "Muse Charm launches this week, and it’s going on sale today",
+      "link": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
+      "summary": "Meta has revealed that its Muse Charm AI gadget costs $299 and that you can order one right now by asking your Muse AI agent. It will launch in Meta's stores on Thursday, according to Bloomberg. The Muse Charm is a tiny gadget with a screen that resembles something like an AI-focused Tamagotchi. The idea [&#8230;]",
+      "image": null,
+      "source": "The Verge AI",
+      "published": "2026-12-01T12:34:13-05:00",
+      "timestamp": 1796146453.0
+    },
+    {
+      "title": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
+      "link": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
+      "summary": "Even after the judge called him out, the lawyer continued using AI to answer questions for the rest of the hearing.",
+      "image": null,
+      "source": "TechCrunch AI",
+      "published": "Tue, 01 Dec 2026 17:15:52 +0000",
+      "timestamp": 1796145352.0
+    },
+    {
+      "title": "‘Get a Grip!’ David Fincher, Alanis Morissette, and Margaret Atwood Piss Off Their Fans With AI",
+      "link": "https://www.wired.com/story/major-artists-and-creatives-are-pissing-off-fans-with-ai/",
+      "summary": "Admissions from director David Fincher and singer Alanis Morissette that they use the contentious technology are being met with hostility from fans who feel betrayed.",
+      "image": null,
+      "source": "Wired AI",
+      "published": "Tue, 01 Dec 2026 16:08:37 +0000",
+      "timestamp": 1796141317.0
+    },
+    {
+      "title": "Google expands its tools for publishers as search traffic dries up",
+      "link": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
+      "summary": "Google is expanding its ‘Favorites’ feature and publisher profiles, while introducing more detailed analytics for AI Search traffic.",
+      "image": null,
+      "source": "TechCrunch AI",
+      "published": "Tue, 01 Dec 2026 16:01:24 +0000",
+      "timestamp": 1796140884.0
+    },
+    {
+      "title": "Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’",
+      "link": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
+      "summary": "Nvidia CEO Jensen Huang says he \"did not believe\" Alice Huang was a spy or a Chinese asset during his \"interactions\" with her. Huang shared the opening remarks today as part of his testimony on Capitol Hill, where lawmakers will question him over the national security concerns posed by his relationship with the former Megaspeed [&#8230;]",
+      "image": null,
+      "source": "The Verge AI",
+      "published": "2026-12-01T10:21:28-05:00",
+      "timestamp": 1796138488.0
+    },
+    {
+      "title": "Huang defends China chip strategy, denies national security violations",
+      "link": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
+      "summary": "Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations and addressing his relationship with a suspected Chinese intelligence asset amid national security scrutiny.",
+      "image": null,
+      "source": "TechCrunch AI",
+      "published": "Tue, 01 Dec 2026 15:10:22 +0000",
+      "timestamp": 1796137822.0
+    },
+    {
+      "title": "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year",
+      "link": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
+      "summary": "Nvidia says it worked with SpaceX to co-design a new Kyber Galaxy AI server setup that can connect 72 Nvidia Rubin GPUs and 36 Vera CPUs in space. They say it fits the same compute density of servers made to operate on the ground into a package that's one-third of the space, built for cableless, [&#8230;]",
+      "image": null,
+      "source": "The Verge AI",
+      "published": "2026-12-01T09:55:32-05:00",
+      "timestamp": 1796136932.0
+    },
+    {
+      "title": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
+      "link": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
+      "summary": "The startup offers a connected breath-testing device and app that provide users with at-home insights into how their gut responds to food, along with a clinical device used by healthcare professionals across the U.S.",
+      "image": null,
+      "source": "TechCrunch AI",
+      "published": "Tue, 01 Dec 2026 14:00:00 +0000",
+      "timestamp": 1796133600.0
+    },
+    {
+      "title": "YouTube Used AI to Make Your Year-End Recap Extremely Personal",
+      "link": "https://www.wired.com/story/youtube-year-end-recaps-generative-ai/",
+      "summary": "YouTube developers relied heavily on AI to craft narratives out of massive datasets, like uncovering patterns in your viewing history. They also tried to not make it feel creepy.",
+      "image": null,
+      "source": "Wired AI",
+      "published": "Tue, 01 Dec 2026 14:00:00 +0000",
+      "timestamp": 1796133600.0
+    },
+    {
+      "title": "Valve cancels indie game showcase amid a deluge of AI slop",
+      "link": "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
+      "summary": "Valve has canceled the Steam Next Fest event it had scheduled for February 2027, as it struggles to accommodate a \"substantial increase in games and related content\". In its announcement, Valve said it needs time to improve its build review process around a significant influx in game submissions, and is instead shifting focus to ensure [&#8230;]",
+      "image": null,
+      "source": "The Verge AI",
+      "published": "2026-12-01T06:48:41-05:00",
+      "timestamp": 1796125721.0
+    },
+    {
+      "title": "Hunter Schafer and Michelle Yeoh Are Sci-Fi’s New Favorite Duo",
+      "link": "https://www.wired.com/story/hunter-schafer-and-michelle-yeoh-blade-runner-2099/",
+      "summary": "In Blade Runner 2099, stars Hunter Schafer and Michelle Yeoh bring new energy to a science fiction classic.",
+      "image": null,
+      "source": "Wired AI",
+      "published": "Tue, 01 Dec 2026 11:00:00 +0000",
+      "timestamp": 1796122800.0
+    },
+    {
+      "title": "The Inside Story of How ‘Blade Runner 2099’ Re-Creates One of Sci-Fi’s Most Iconic Worlds",
+      "link": "https://www.wired.com/story/blade-runner-2099-behind-the-scenes/",
+      "summary": "Ridley Scott and Denis Villeneuve made two movies with very distinct visual styles. Showrunner Silka Luisa wanted Blade Runner 2099 to have a “sunshine noir” look. The secret? No AI.",
+      "image": null,
+      "source": "Wired AI",
+      "published": "Tue, 01 Dec 2026 11:00:00 +0000",
+      "timestamp": 1796122800.0
+    },
+    {
+      "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+      "link": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+      "summary": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027.",
+      "image": null,
+      "source": "TechCrunch AI",
+      "published": "Tue, 01 Dec 2026 08:30:00 +0000",
+      "timestamp": 1796113800.0
+    },
+    {
+      "title": "AI rollup startup Aries Global lands $500M in nondilutive funding from General Catalyst",
+      "link": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+      "summary": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals.",
+      "image": null,
+      "source": "TechCrunch AI",
+      "published": "Tue, 01 Dec 2026 08:00:00 +0000",
+      "timestamp": 1796112000.0
     },
     {
       "title": "Anthropic says its AI hasn’t broken current encryption standards",
@@ -264,96 +516,6 @@
       "timestamp": 1796055345.0
     },
     {
-      "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
-      "link": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
-      "summary": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.",
-      "image": null,
-      "source": "TechCrunch AI",
-      "published": "Mon, 30 Nov 2026 15:59:45 +0000",
-      "timestamp": 1796054385.0
-    },
-    {
-      "title": "Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
-      "link": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
-      "summary": "Gigabyte says an Nvidia AI servers reportedly found in China were originally shipped to a Malaysian customer.",
-      "image": null,
-      "source": "TechCrunch AI",
-      "published": "Mon, 30 Nov 2026 15:45:19 +0000",
-      "timestamp": 1796053519.0
-    },
-    {
-      "title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
-      "link": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
-      "summary": "Following companies like Meta, Anthropic, and OpenAI, today Apple also announced \"commercial partnerships\" with several news publishers with the goal of expanding Siri AI's ability to respond with \"accurate, up-to-date information from the web.\" Through these new agreements, Siri AI responses can include \"past and real-time reporting\" licensed from news publications around the world that [&#8230;]",
-      "image": null,
-      "source": "The Verge AI",
-      "published": "2026-11-30T10:15:41-05:00",
-      "timestamp": 1796051741.0
-    },
-    {
-      "title": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
-      "summary": "Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to release new frontier models at a steady pace. In a lengthy post on Monday, Amodei lays out possible legislation for regulating frontier AI, which includes a \"speed limit\" on using AI to develop next-gen models. [&#8230;]",
-      "image": null,
-      "source": "The Verge AI",
-      "published": "2026-11-30T10:10:04-05:00",
-      "timestamp": 1796051404.0
-    },
-    {
-      "title": "Apple strikes deals with news publishers to make Siri AI more useful",
-      "link": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
-      "summary": "As other AI companies face lawsuits over their use of news content, Apple is forging partnerships with major media brands and local outlets.",
-      "image": null,
-      "source": "TechCrunch AI",
-      "published": "Mon, 30 Nov 2026 15:05:53 +0000",
-      "timestamp": 1796051153.0
-    },
-    {
-      "title": "Now Jensen Huang says Nvidia will get tough on AI export controls",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
-      "summary": "Nvidia CEO Jensen Huang has announced plans for the company to \"enhance\" the compliance, training, and operations processes that are supposed to stop banned countries from getting access to its most advanced AI chips. Nvidia is creating three new roles: Chief Compliance Officer, Chief Security Officer, and Vice President of Global Intelligence/National Security (GINS). The [&#8230;]",
-      "image": null,
-      "source": "The Verge AI",
-      "published": "2026-11-30T10:03:11-05:00",
-      "timestamp": 1796050991.0
-    },
-    {
-      "title": "This startup uses AI to predict building and bridge collapses from space",
-      "link": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
-      "summary": "Caelus Space uses AI and satellite images to detect tiny structural shifts.",
-      "image": null,
-      "source": "TechCrunch AI",
-      "published": "Mon, 30 Nov 2026 14:23:06 +0000",
-      "timestamp": 1796048586.0
-    },
-    {
-      "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
-      "link": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
-      "summary": "The eight-month-old startup raised a $200 million Series A led by Coatue.",
-      "image": null,
-      "source": "TechCrunch AI",
-      "published": "Mon, 30 Nov 2026 14:11:43 +0000",
-      "timestamp": 1796047903.0
-    },
-    {
-      "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
-      "link": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
-      "summary": "AWS says the AI agents within the tools, dubbed Quick, can play an active role in these tools.",
-      "image": null,
-      "source": "TechCrunch AI",
-      "published": "Mon, 30 Nov 2026 13:47:50 +0000",
-      "timestamp": 1796046470.0
-    },
-    {
-      "title": "Amazon launches AI office apps to challenge Microsoft and Google",
-      "link": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
-      "summary": "Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows in its latest effort to challenge Microsoft 365 and Google Workspace. The Quick Docs, Quick Sheets, and Quick Slides tools announced by Amazon Web Services (AWS) on Monday are specifically designed to support people and agents working together in the cloud, [&#8230;]",
-      "image": null,
-      "source": "The Verge AI",
-      "published": "2026-11-30T08:14:30-05:00",
-      "timestamp": 1796044470.0
-    },
-    {
       "title": "An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of",
       "link": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
       "summary": "Bel-0, the first large language model to offer so-called fully homomorphic encryption, is comically slow and has limited capabilities. It also may represent a new way forward for fully private AI tools.",
@@ -372,87 +534,6 @@
       "timestamp": 1796022000.0
     },
     {
-      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
-      "link": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
-      "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
-      "image": null,
-      "source": "TechCrunch AI",
-      "published": "Sun, 29 Nov 2026 21:54:57 +0000",
-      "timestamp": 1795989297.0
-    },
-    {
-      "title": "Jensen Huang scheduled to testify before Congress this week",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
-      "summary": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different House committees, including the intelligence and foreign affairs committees, will sit Huang down [&#8230;]",
-      "image": null,
-      "source": "The Verge AI",
-      "published": "2026-11-29T16:43:48-05:00",
-      "timestamp": 1795988628.0
-    },
-    {
-      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
-      "link": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
-      "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
-      "image": null,
-      "source": "TechCrunch AI",
-      "published": "Sun, 29 Nov 2026 21:29:31 +0000",
-      "timestamp": 1795987771.0
-    },
-    {
-      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
-      "link": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
-      "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
-      "image": null,
-      "source": "TechCrunch AI",
-      "published": "Sun, 29 Nov 2026 15:36:00 +0000",
-      "timestamp": 1795966560.0
-    },
-    {
-      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-      "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
-      "image": null,
-      "source": "TechCrunch AI",
-      "published": "Sat, 28 Nov 2026 20:45:00 +0000",
-      "timestamp": 1795898700.0
-    },
-    {
-      "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
-      "link": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
-      "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move [&#8230;]",
-      "image": null,
-      "source": "The Verge AI",
-      "published": "2026-11-28T13:54:58-05:00",
-      "timestamp": 1795892098.0
-    },
-    {
-      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-      "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-      "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
-      "image": null,
-      "source": "TechCrunch AI",
-      "published": "Sat, 28 Nov 2026 17:46:47 +0000",
-      "timestamp": 1795888007.0
-    },
-    {
-      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-      "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-      "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
-      "image": null,
-      "source": "TechCrunch AI",
-      "published": "Sat, 28 Nov 2026 14:00:00 +0000",
-      "timestamp": 1795874400.0
-    },
-    {
-      "title": "Android’s DIY widgets are a bit of vibe-coding fun",
-      "link": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
-      "summary": "Aside from dealing with my calendar, there's one thing I want AI to do: tell me if I'm about to miss the bus. What I need is a widget. It needs to tell me real-time arrivals for the bus stop near my house. Tapping around on my phone screen to open the right app and [&#8230;]",
-      "image": null,
-      "source": "The Verge AI",
-      "published": "2026-11-27T09:00:00-05:00",
-      "timestamp": 1795788000.0
-    },
-    {
       "title": "A New Breed of Chip Runs AI Models Using Waves of Light",
       "link": "https://www.wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light/",
       "summary": "German company Q.ANT is trying to cut the amount of energy required to run AI models by using light to perform the toughest calculations.",
@@ -460,87 +541,6 @@
       "source": "Wired AI",
       "published": "Fri, 27 Nov 2026 07:00:00 +0000",
       "timestamp": 1795762800.0
-    },
-    {
-      "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-      "link": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-      "summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand, and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
-      "image": null,
-      "source": "TechCrunch AI",
-      "published": "Thu, 26 Nov 2026 20:03:54 +0000",
-      "timestamp": 1795723434.0
-    },
-    {
-      "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
-      "link": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
-      "summary": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time.",
-      "image": null,
-      "source": "TechCrunch AI",
-      "published": "Thu, 26 Nov 2026 16:00:00 +0000",
-      "timestamp": 1795708800.0
-    },
-    {
-      "title": "Meta Refused to Share Muse for Testing, UK Financial Watchdog Complains",
-      "link": "https://www.wired.com/story/meta-refused-to-share-muse-for-testing-uk-financial-watchdog-complains/",
-      "summary": "The FCA warned against “another force of attack” from agents after the company declined a request to work on joint testing ahead of rolling out its personal agent in the UK on Tuesday.",
-      "image": null,
-      "source": "Wired AI",
-      "published": "Thu, 26 Nov 2026 10:51:27 +0000",
-      "timestamp": 1795690287.0
-    },
-    {
-      "title": "S&P considers Nvidia credit downgrade over governance and ‘key man’ risks",
-      "link": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/",
-      "summary": "The credit rating agency may lower Nvidia's credit rating to AA-, the fourth-highest rating.",
-      "image": null,
-      "source": "TechCrunch AI",
-      "published": "Wed, 25 Nov 2026 22:44:32 +0000",
-      "timestamp": 1795646672.0
-    },
-    {
-      "title": "Airplane Turbulence Is Extremely Hard to Predict, but Maybe Not for Long",
-      "link": "https://www.wired.com/story/airplane-turbulence-is-extremely-hard-to-predict-and-avoid/",
-      "summary": "The “hardest remaining problem in classical physics” gets a boost from terabytes of crowdsourced data and new ways of using machine learning and AI.",
-      "image": null,
-      "source": "Wired AI",
-      "published": "Wed, 25 Nov 2026 11:30:00 +0000",
-      "timestamp": 1795606200.0
-    },
-    {
-      "title": "Jensen Huang’s Return Shows Nvidia Is Too Big to Police",
-      "link": "https://www.wired.com/story/jensen-huang-nvidia-us-national-security-risks/",
-      "summary": "Nvidia’s place at the center of the US economy may have outweighed concerns about its CEO’s ties to a suspected Chinese intelligence asset, national security and foreign policy experts say.",
-      "image": null,
-      "source": "Wired AI",
-      "published": "Tue, 24 Nov 2026 23:39:04 +0000",
-      "timestamp": 1795563544.0
-    },
-    {
-      "title": "Jensen Huang Apologizes to Nvidia Employees in First All-Hands Since His Return",
-      "link": "https://www.wired.com/story/jensen-huang-apologizes-to-nvidia-employees-in-first-all-hands-since-his-return/",
-      "summary": "The Nvidia CEO opened up about his personal life, defended his reinstatement, and acknowledged that his intense management style had hurt his staff.",
-      "image": null,
-      "source": "Wired AI",
-      "published": "Tue, 24 Nov 2026 17:44:53 +0000",
-      "timestamp": 1795542293.0
-    },
-    {
-      "title": "Anthropic Created a Honeypot to Lure AI Agents Into Misbehaving",
-      "link": "https://www.wired.com/story/ai-agents-can-get-honeypotted-too-aw/",
-      "summary": "A new test assumes AI agents can go rogue—and asks whether they can resist temptation.",
-      "image": null,
-      "source": "Wired AI",
-      "published": "Tue, 24 Nov 2026 16:00:00 +0000",
-      "timestamp": 1795536000.0
-    },
-    {
-      "title": "Don’t Bring Up AI if You Want to Enjoy Your Thanksgiving",
-      "link": "https://www.wired.com/story/dont-bring-up-ai-if-you-want-to-enjoy-your-thanksgiving/",
-      "summary": "Young people anxious about their futures say they’re increasingly frustrated with their pro-AI parents. They’re worried it’s going to make holiday gatherings very tense.",
-      "image": null,
-      "source": "Wired AI",
-      "published": "Tue, 24 Nov 2026 10:45:00 +0000",
-      "timestamp": 1795517100.0
     }
   ]
 }
