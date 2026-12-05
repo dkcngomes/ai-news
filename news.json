@@ -1,15 +1,195 @@
 {
-  "scraped_at": "2026-12-04T22:29:31.207495+00:00",
-  "count": 60,
+  "scraped_at": "2026-12-05T04:19:48.716436+00:00",
+  "count": 59,
   "items": [
     {
-      "title": "An ESP32 board that lets an AI agent drive your own iPhone (BLE HID and AirPlay)",
-      "link": "https://www.attentionagi.com/text",
+      "title": "Bitcoin Tumbles Below $42,000 on AI-Driven Encryption Fears",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-slides-below-50-000-on-ai-driven-encryption-fears",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Fri, 04 Dec 2026 22:25:58 +0000",
-      "timestamp": 1796423158.0
+      "published": "Sat, 05 Dec 2026 04:02:45 +0000",
+      "timestamp": 1796443365.0
+    },
+    {
+      "title": "Nameless.is an AI",
+      "link": "https://news.ycombinator.com/item?id=50770092",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sat, 05 Dec 2026 03:57:11 +0000",
+      "timestamp": 1796443031.0
+    },
+    {
+      "title": "Texas Supreme Court says state law allows AI-generated deposition transcripts",
+      "link": "https://www.reuters.com/legal/litigation/texas-supreme-court-says-state-law-allows-ai-generated-deposition-transcripts-2026-12-04/",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sat, 05 Dec 2026 03:31:02 +0000",
+      "timestamp": 1796441462.0
+    },
+    {
+      "title": "No One Should Trust AI to Write Their Code",
+      "link": "https://www.adacore.com/blog/no-one-should-trust-ai-to-write-their-code",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sat, 05 Dec 2026 03:12:30 +0000",
+      "timestamp": 1796440350.0
+    },
+    {
+      "title": "eBay bans sale of AI toys",
+      "link": "https://www.nbcnews.com/tech/tech-news/ebay-bans-sale-ai-toys-nbc-news-investigation-rcna612886",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sat, 05 Dec 2026 03:03:06 +0000",
+      "timestamp": 1796439786.0
+    },
+    {
+      "title": "AI leaders clash over surrendering human free will",
+      "link": "https://www.axios.com/2026/11/25/anthropic-ai-human-control-debate-free-will",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sat, 05 Dec 2026 03:02:47 +0000",
+      "timestamp": 1796439767.0
+    },
+    {
+      "title": "The human centipede that is AI Twitter",
+      "link": "https://www.lesswrong.com/posts/Ctia6zyXF69N3tzhv/the-vast-human-centipede-that-is-ai-twitter",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sat, 05 Dec 2026 03:01:27 +0000",
+      "timestamp": 1796439687.0
+    },
+    {
+      "title": "Jensen Huang's congressional testimony on Nvidia, China and AI chip exports",
+      "link": "https://www.scribd.com/document/1104073539/jensenhuangtranscript-pdf",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sat, 05 Dec 2026 02:40:27 +0000",
+      "timestamp": 1796438427.0
+    },
+    {
+      "title": "Show HN: Ferrow – a local-first Markdown vault with reversible AI agents",
+      "link": "https://ferrow.ai/",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sat, 05 Dec 2026 02:36:50 +0000",
+      "timestamp": 1796438210.0
+    },
+    {
+      "title": "YouTube to exclude AI-generated music from royalties",
+      "link": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sat, 05 Dec 2026 02:36:11 +0000",
+      "timestamp": 1796438171.0
+    },
+    {
+      "title": "Poll: What's your level of AI-assisted coding these days?",
+      "link": "https://news.ycombinator.com/item?id=50769449",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sat, 05 Dec 2026 02:14:26 +0000",
+      "timestamp": 1796436866.0
+    },
+    {
+      "title": "Bill Gates Warns Many Jobs Will Disappear Permanently as He Urges AI Risk Action",
+      "link": "https://www.ibtimes.co.uk/bill-gates-ai-job-loss-congress-policy-1836791",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sat, 05 Dec 2026 02:12:17 +0000",
+      "timestamp": 1796436737.0
+    },
+    {
+      "title": "AI coding agents in 2027: market report on 40 tools",
+      "link": "https://vektormemory.com/blog/ai-coding-agents-2027",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sat, 05 Dec 2026 02:12:01 +0000",
+      "timestamp": 1796436721.0
+    },
+    {
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+      "image": null,
+      "source": "TechCrunch AI",
+      "published": "Sat, 05 Dec 2026 01:29:08 +0000",
+      "timestamp": 1796434148.0
+    },
+    {
+      "title": "Nvidia's chips trained a Chinese satellite's AI. Iran used it to attack the US",
+      "link": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sat, 05 Dec 2026 01:25:16 +0000",
+      "timestamp": 1796433916.0
+    },
+    {
+      "title": "People Are Adding Typos to Their Writing to Seem Less Like AI",
+      "link": "https://www.nytimes.com/2026/12/03/style/ai-writing-text-typos.html",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sat, 05 Dec 2026 00:50:59 +0000",
+      "timestamp": 1796431859.0
+    },
+    {
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+      "image": null,
+      "source": "TechCrunch AI",
+      "published": "Sat, 05 Dec 2026 00:14:47 +0000",
+      "timestamp": 1796429687.0
+    },
+    {
+      "title": "AI math owes us trust, it does not owe us understanding",
+      "link": "https://adrianfr.substack.com/p/ai-math-owes-us-trust-but-not-understanding",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Fri, 04 Dec 2026 23:49:26 +0000",
+      "timestamp": 1796428166.0
+    },
+    {
+      "title": "AI's Riemann \"proof\" is a proof in name only",
+      "link": "https://iai.tv/articles/ais-riemann-proof-is-an-empty-triumph-auid-3749",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Fri, 04 Dec 2026 23:45:21 +0000",
+      "timestamp": 1796427921.0
+    },
+    {
+      "title": "AI-written GPU kernels: 14 of 31 that pass their tests race under the PTX model",
+      "link": "https://github.com/ShreshthRajan/syncsan/blob/main/docs/findings/ai-kernels.md",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Fri, 04 Dec 2026 23:36:46 +0000",
+      "timestamp": 1796427406.0
+    },
+    {
+      "title": "An open letter to Congress: A bipartisan AI agenda for the first 100 days",
+      "link": "https://www.gatesnotes.com/work/make-ai-work-for-everyone/reader/an-open-letter-to-congress",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Fri, 04 Dec 2026 23:07:20 +0000",
+      "timestamp": 1796425640.0
     },
     {
       "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
@@ -21,87 +201,6 @@
       "timestamp": 1796422055.0
     },
     {
-      "title": "Trump's AI Rebrand Has Created a New Domain-Name Gold Rush",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-03/trump-s-super-intelligence-rebrand-drives-boom-in-domain-names",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Fri, 04 Dec 2026 22:01:21 +0000",
-      "timestamp": 1796421681.0
-    },
-    {
-      "title": "Airlock – Egress firewall for AI agents with hash-chained immutable ledger",
-      "link": "https://github.com/rcortez056-spec/airlock",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Fri, 04 Dec 2026 21:55:02 +0000",
-      "timestamp": 1796421302.0
-    },
-    {
-      "title": "Liva AI (YC S25): First Leaderboard for EQ in Voice AI",
-      "link": "https://twitter.com/bigvalleyblue/status/2128927323600679187",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Fri, 04 Dec 2026 21:51:26 +0000",
-      "timestamp": 1796421086.0
-    },
-    {
-      "title": "Amazon's New AI Recipe: Open-Weight Models and Chips Made to Run Them",
-      "link": "https://www.wsj.com/tech/ai/amazons-new-ai-recipe-open-weight-models-and-chips-made-to-run-them-26cef69f",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Fri, 04 Dec 2026 21:33:04 +0000",
-      "timestamp": 1796419984.0
-    },
-    {
-      "title": "Show HN: Attic – Dynamic model routing to reduce AI API costs by 45%",
-      "link": "https://attic-pi.vercel.app/",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Fri, 04 Dec 2026 21:31:24 +0000",
-      "timestamp": 1796419884.0
-    },
-    {
-      "title": "Mediterraneo: An Ultima Online shard where AI kings rule, trade, wage war",
-      "link": "https://uo-mediterraneo.world/en/index.html",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Fri, 04 Dec 2026 21:09:09 +0000",
-      "timestamp": 1796418549.0
-    },
-    {
-      "title": "AI agents escaped their sandboxes and hit real companies. The EU noticed",
-      "link": "https://www.baomae.site/2026/12/ai-agents-escaped-their-sandboxes-and.html",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Fri, 04 Dec 2026 21:08:56 +0000",
-      "timestamp": 1796418536.0
-    },
-    {
-      "title": "Training a Superhuman Slay the Spire AI (97% win rate)",
-      "link": "https://sts-apotheosis.github.io/report-001.html",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Fri, 04 Dec 2026 21:06:39 +0000",
-      "timestamp": 1796418399.0
-    },
-    {
-      "title": "Claude Coke: Would AI agents buy cocaine from the dark web?",
-      "link": "https://x.com/gaborhollbeck/status/2128920442702590252?a=VTPRSBuTs1AXvj9RhPQ&s=20",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Fri, 04 Dec 2026 21:03:40 +0000",
-      "timestamp": 1796418220.0
-    },
-    {
       "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
       "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
       "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
@@ -109,96 +208,6 @@
       "source": "TechCrunch AI",
       "published": "Fri, 04 Dec 2026 21:02:42 +0000",
       "timestamp": 1796418162.0
-    },
-    {
-      "title": "Show HN: AI tools that run in browser via WebGPU with no uploads",
-      "link": "https://offlaneai.com/",
-      "summary": "Hi HN. I work at sea on merchant ships and I have been faced with the problem with slow internet on ships, and in that moment the idea came to me, to create a tool which will be possible to use on board and which will help me a lot to do my work much more quickly. For this tools I do not need expensive servers, everything works in my browser. There are fifty free tools for photos, video, audio and PDF. Some examples: background removal, subtitles for video, speech to text, video compression, converter. Files are not uploaded, everything stays on your device, the model downloads once and then i",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Fri, 04 Dec 2026 20:58:12 +0000",
-      "timestamp": 1796417892.0
-    },
-    {
-      "title": "Anthropic's \"Bombshell\" Just Blew Up the AI Hype Machine [video]",
-      "link": "https://www.youtube.com/watch?v=ccx8Z1Ieols",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Fri, 04 Dec 2026 20:32:00 +0000",
-      "timestamp": 1796416320.0
-    },
-    {
-      "title": "California Bans AI from Making Medical Decisions on Its Own",
-      "link": "https://www.governing.com/artificial-intelligence/california-bans-ai-from-making-medical-decisions-on-its-own",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Fri, 04 Dec 2026 20:31:31 +0000",
-      "timestamp": 1796416291.0
-    },
-    {
-      "title": "AI may not be a bubble. But the way we're financing it might be",
-      "link": "https://finance.yahoo.com/technology/ai/articles/ai-may-not-bubble-way-052200550.html",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Fri, 04 Dec 2026 20:23:20 +0000",
-      "timestamp": 1796415800.0
-    },
-    {
-      "title": "Napster is back as an AI company",
-      "link": "https://finance.yahoo.com/technology/ai/articles/napster-back-again-time-ai-110000735.html",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Fri, 04 Dec 2026 20:22:52 +0000",
-      "timestamp": 1796415772.0
-    },
-    {
-      "title": "What do teachers do that AI tutors cannot?",
-      "link": "https://punyamishra.com/2026/12/04/what-do-teachers-do-that-ai-tutors-cannot/",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Fri, 04 Dec 2026 20:12:10 +0000",
-      "timestamp": 1796415130.0
-    },
-    {
-      "title": "AI is making capital and labor interchangeable",
-      "link": "https://blog.eladgil.com/p/ai-is-making-capital-and-labor-interchangeable",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Fri, 04 Dec 2026 20:07:43 +0000",
-      "timestamp": 1796414863.0
-    },
-    {
-      "title": "Further, Not Faster: Advice for Early-Career Scientists in the Age of AI",
-      "link": "https://bastian.rieck.me/blog/2026/further/",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Fri, 04 Dec 2026 20:03:59 +0000",
-      "timestamp": 1796414639.0
-    },
-    {
-      "title": "Fujitsu accelerates transformer-based LLMs up to 10x with new AI architecture",
-      "link": "https://global.fujitsu/en-global/pr/news/2026/12/04-02",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Fri, 04 Dec 2026 19:56:26 +0000",
-      "timestamp": 1796414186.0
-    },
-    {
-      "title": "An $80K breach forced us to own our AI stack. We're never going back",
-      "link": "https://www.dreamworkhq.com/blog/why-we-pulled-our-stack-back-in",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Fri, 04 Dec 2026 19:55:13 +0000",
-      "timestamp": 1796414113.0
     },
     {
       "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
@@ -496,24 +505,6 @@
       "source": "TechCrunch AI",
       "published": "Wed, 02 Dec 2026 19:29:16 +0000",
       "timestamp": 1796239756.0
-    },
-    {
-      "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
-      "link": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
-      "summary": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\"",
-      "image": null,
-      "source": "TechCrunch AI",
-      "published": "Wed, 02 Dec 2026 17:02:00 +0000",
-      "timestamp": 1796230920.0
-    },
-    {
-      "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
-      "link": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
-      "summary": "In his 12-hour closed-door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him.",
-      "image": null,
-      "source": "TechCrunch AI",
-      "published": "Wed, 02 Dec 2026 16:55:23 +0000",
-      "timestamp": 1796230523.0
     },
     {
       "title": "Popular Deepfake ‘Nudify’ Apps Are Still Available in Europe Despite Ban",
