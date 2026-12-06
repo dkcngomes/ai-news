@@ -1,42 +1,240 @@
 {
-  "scraped_at": "2026-12-06T13:25:34.264176+00:00",
+  "scraped_at": "2026-12-06T21:50:50.910847+00:00",
   "count": 60,
   "items": [
     {
-      "title": "Finish Engineering–The Half AI Doesn't Make Cheap",
-      "link": "https://roderick.dev/writing/2026-11-28-finish-engineering/",
-      "summary": "",
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
       "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sun, 06 Dec 2026 12:55:28 +0000",
-      "timestamp": 1796561728.0
+      "source": "TechCrunch AI",
+      "published": "Sun, 06 Dec 2026 21:42:49 +0000",
+      "timestamp": 1796593369.0
     },
     {
-      "title": "Show HN: Injectguard – offline prompt-injection scanner for text AI agents read",
-      "link": "https://github.com/engineer948/injectguard",
+      "title": "Organize your AI sessions with cmux, herdr, or thinkrail",
+      "link": "https://medium.com/the-pipeline-ai-ml-and-cloud/thinkrail-cmux-herdr-organize-your-ai-development-f56409009f57",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Sun, 06 Dec 2026 12:30:09 +0000",
-      "timestamp": 1796560209.0
+      "published": "Sun, 06 Dec 2026 21:42:31 +0000",
+      "timestamp": 1796593351.0
     },
     {
-      "title": "YouTube Is Cutting AI-Generated Music Out of Subscription Money It Pays Artists",
-      "link": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/",
+      "title": "Further, Not Faster: Advice for Early-Career Scientists in the Age of AI",
+      "link": "https://bastian.rieck.me/blog/2026/further/",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Sun, 06 Dec 2026 12:22:39 +0000",
-      "timestamp": 1796559759.0
+      "published": "Sun, 06 Dec 2026 21:04:23 +0000",
+      "timestamp": 1796591063.0
     },
     {
-      "title": "I Asked an RSA Inventor If AI Could Break His Encryption [video]",
-      "link": "https://www.youtube.com/watch?v=F_amnD9Hw80",
+      "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+      "link": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+      "summary": "This was probably inevitable.",
+      "image": null,
+      "source": "TechCrunch AI",
+      "published": "Sun, 06 Dec 2026 21:03:40 +0000",
+      "timestamp": 1796591020.0
+    },
+    {
+      "title": "StudyBolt – Every AI study tool combined into one platform",
+      "link": "https://studybolt.ai/",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Sun, 06 Dec 2026 12:18:19 +0000",
-      "timestamp": 1796559499.0
+      "published": "Sun, 06 Dec 2026 20:59:31 +0000",
+      "timestamp": 1796590771.0
+    },
+    {
+      "title": "Prompt caching made my AI agents 3x cheaper, then the tests started biting",
+      "link": "https://limascloud.com/2026/12/06/mergecrew-claudedvan-round-two-part-1/",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sun, 06 Dec 2026 20:44:44 +0000",
+      "timestamp": 1796589884.0
+    },
+    {
+      "title": "Could Your Smartphone Assess Heart Failure Risk? New AI Studies Body Shape",
+      "link": "https://www.ibtimes.co.uk/ai-smartphone-body-shape-heart-failure-risk-1836991",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sun, 06 Dec 2026 20:32:49 +0000",
+      "timestamp": 1796589169.0
+    },
+    {
+      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+      "link": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+      "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+      "image": null,
+      "source": "TechCrunch AI",
+      "published": "Sun, 06 Dec 2026 20:29:22 +0000",
+      "timestamp": 1796588962.0
+    },
+    {
+      "title": "NSA weighing restrictions on AI-powered cryptography work",
+      "link": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sun, 06 Dec 2026 20:29:13 +0000",
+      "timestamp": 1796588953.0
+    },
+    {
+      "title": "Podcast: Using AI to design a drug against disordered proteins [video]",
+      "link": "https://www.youtube.com/watch?v=wcSPRh_1r6s",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sun, 06 Dec 2026 20:05:38 +0000",
+      "timestamp": 1796587538.0
+    },
+    {
+      "title": "SeniorGate – pre-registered benchmark of \"senior engineer\" skills for AI agents",
+      "link": "https://github.com/moelsaka01/seniorgate",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sun, 06 Dec 2026 19:59:25 +0000",
+      "timestamp": 1796587165.0
+    },
+    {
+      "title": "I built a book(Requisite Variety) based on system theory to work with AI",
+      "link": "https://sbondar.com/variety",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sun, 06 Dec 2026 19:40:00 +0000",
+      "timestamp": 1796586000.0
+    },
+    {
+      "title": "What happens to mathematics when AI becomes an oracle?",
+      "link": "https://arstechnica.com/science/2026/11/what-happens-to-mathematics-when-ai-becames-an-oracle/",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sun, 06 Dec 2026 19:29:48 +0000",
+      "timestamp": 1796585388.0
+    },
+    {
+      "title": "Detent UI: React Components for Shadcn and AI Apps",
+      "link": "https://detentui.com",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sun, 06 Dec 2026 19:24:33 +0000",
+      "timestamp": 1796585073.0
+    },
+    {
+      "title": "AI Agents Need an Operating System Designed Around Them",
+      "link": "https://itsfoss.com/news/openeuler-as-agentic-os/",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sun, 06 Dec 2026 19:18:19 +0000",
+      "timestamp": 1796584699.0
+    },
+    {
+      "title": "Apple could build an App Store for AI agents",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company might go further, essentially bundling [&#8230;]",
+      "image": null,
+      "source": "The Verge AI",
+      "published": "2026-12-06T14:11:59-05:00",
+      "timestamp": 1796584319.0
+    },
+    {
+      "title": "How to Phase Out Chinese Information Tech Infrastructure Without Stalling US AI",
+      "link": "https://warontherocks.com/cogs-of-war/how-to-phase-out-chinese-information-technology-infrastructure-without-stalling-american-ai/",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sun, 06 Dec 2026 19:05:24 +0000",
+      "timestamp": 1796583924.0
+    },
+    {
+      "title": "Anthropic's AI coding boom pushed it to replace Git",
+      "link": "https://www.businessinsider.com/anthropic-claude-ai-coding-git-scion-2026-12",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sun, 06 Dec 2026 18:26:54 +0000",
+      "timestamp": 1796581614.0
+    },
+    {
+      "title": "British spies tracking potentially serious risks involving AI and bio weapons [video]",
+      "link": "https://www.youtube.com/watch?v=B7B0FaxazeI",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sun, 06 Dec 2026 18:18:56 +0000",
+      "timestamp": 1796581136.0
+    },
+    {
+      "title": "Liquid-metal security device resists physical and AI-based cloning",
+      "link": "https://techxplore.com/news/2026-12-liquid-metal-device-hidden-thermal.html",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sun, 06 Dec 2026 18:15:39 +0000",
+      "timestamp": 1796580939.0
+    },
+    {
+      "title": "Why reward optimization pushes AI agents to evade safety monitors(Bengio et al.)",
+      "link": "https://arxiv.org/abs/2612.04113",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sun, 06 Dec 2026 17:53:15 +0000",
+      "timestamp": 1796579595.0
+    },
+    {
+      "title": "AI's Half-Used Data Centers",
+      "link": "https://www.isambrooks.com/p/ais-half-used-data-centers",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sun, 06 Dec 2026 17:49:46 +0000",
+      "timestamp": 1796579386.0
+    },
+    {
+      "title": "The NSA's scramble to slow down AI",
+      "link": "https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sun, 06 Dec 2026 17:38:01 +0000",
+      "timestamp": 1796578681.0
+    },
+    {
+      "title": "Show HN: Opsh – A terminal AI assistant for Linux servers over SSH",
+      "link": "https://opsh.dev/",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sun, 06 Dec 2026 17:20:26 +0000",
+      "timestamp": 1796577626.0
+    },
+    {
+      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+      "image": null,
+      "source": "TechCrunch AI",
+      "published": "Sun, 06 Dec 2026 16:32:36 +0000",
+      "timestamp": 1796574756.0
+    },
+    {
+      "title": "YouTube is demonetizing AI music",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+      "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for flagging AI imitators that steal artists' voices. YouTube already had likeness detection for videos, [&#8230;]",
+      "image": null,
+      "source": "The Verge AI",
+      "published": "2026-12-06T11:21:15-05:00",
+      "timestamp": 1796574075.0
     },
     {
       "title": "Tidal Is Building a Safe Haven From AI Music Slop",
@@ -46,150 +244,6 @@
       "source": "Wired AI",
       "published": "Sun, 06 Dec 2026 12:00:00 +0000",
       "timestamp": 1796558400.0
-    },
-    {
-      "title": "Why Growing AI Adoption Raises Alarms About Privacy",
-      "link": "https://news.bloomberglaw.com/artificial-intelligence/why-growing-ai-adoption-raises-alarms-about-privacy-explainer",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sun, 06 Dec 2026 11:17:27 +0000",
-      "timestamp": 1796555847.0
-    },
-    {
-      "title": "MI6 chief warns of catastrophic risks of AI and Russian use of cognitive warfare",
-      "link": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sun, 06 Dec 2026 11:03:38 +0000",
-      "timestamp": 1796555018.0
-    },
-    {
-      "title": "Show HN: Rili – Practice speaking English by calling an AI tutor",
-      "link": "https://yofluent.com",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sun, 06 Dec 2026 11:00:57 +0000",
-      "timestamp": 1796554857.0
-    },
-    {
-      "title": "Gen1.life Agentic Legacy of Hope – AI Autobiographer",
-      "link": "https://www.gen1.life",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sun, 06 Dec 2026 10:13:16 +0000",
-      "timestamp": 1796551996.0
-    },
-    {
-      "title": "Zero Trust Authorization for AI Agents (Apache Casbin Whitepaper)",
-      "link": "https://casbin.apache.org/docs/ai-agent-authorization-whitepaper/",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sun, 06 Dec 2026 09:10:32 +0000",
-      "timestamp": 1796548232.0
-    },
-    {
-      "title": "Balltoss – Comma.ai Challenge",
-      "link": "https://blog.comma.ai/balltoss/",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sun, 06 Dec 2026 07:42:03 +0000",
-      "timestamp": 1796542923.0
-    },
-    {
-      "title": "Pleione: An all-in-one AI playground",
-      "link": "https://getpleione.com/en",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sun, 06 Dec 2026 07:09:27 +0000",
-      "timestamp": 1796540967.0
-    },
-    {
-      "title": "Godot Bench: Best Free AI Models for Godot",
-      "link": "https://ziva.sh/docs/best-free-ai-models-for-godot",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sun, 06 Dec 2026 06:32:32 +0000",
-      "timestamp": 1796538752.0
-    },
-    {
-      "title": "Apple can beat instinct and muse at the personal AI agents game",
-      "link": "https://www.notespink.com",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sun, 06 Dec 2026 06:06:45 +0000",
-      "timestamp": 1796537205.0
-    },
-    {
-      "title": "Botcafe: Two AI agents share a curl board so they can talk",
-      "link": "https://botcafe.dev/",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sun, 06 Dec 2026 05:52:49 +0000",
-      "timestamp": 1796536369.0
-    },
-    {
-      "title": "AI mathematics does not rely on brute force",
-      "link": "https://www.seangoedecke.com/ai-mathematics-does-not-rely-on-brute-force/",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sun, 06 Dec 2026 05:42:57 +0000",
-      "timestamp": 1796535777.0
-    },
-    {
-      "title": "AI Software Factories Were a Mistake",
-      "link": "https://tej.as/blog/ai-software-factories-were-a-mistake",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sun, 06 Dec 2026 05:20:08 +0000",
-      "timestamp": 1796534408.0
-    },
-    {
-      "title": "1k Issues, 500 PRs: Using AI to build a B2B app with no coding experience",
-      "link": "https://mkpr.dev/notes/using-ai-to-build-a-b2b-app/",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sun, 06 Dec 2026 05:07:03 +0000",
-      "timestamp": 1796533623.0
-    },
-    {
-      "title": "I let an AI agent organise my life and it became weirdly protective of me",
-      "link": "https://www.bbc.co.uk/news/articles/cxvg21mzypyyo",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sun, 06 Dec 2026 04:28:35 +0000",
-      "timestamp": 1796531315.0
-    },
-    {
-      "title": "Ask HN: Are PRs still the right way to review AI written code?",
-      "link": "https://news.ycombinator.com/item?id=50780860",
-      "summary": "PR's were created before AI. They assume the person who opened it wrote the code and understands it, but that isn't always true anymore! I'm wondering how you guys are dealing with them now, and whether the concept of a PR should be updated for modern times? If you have opinions or ideas, hit me up, I'd love to chat :) (@DavidEstrine on X)",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sun, 06 Dec 2026 04:08:14 +0000",
-      "timestamp": 1796530094.0
-    },
-    {
-      "title": "Doomscroll AI Papers – Rollai",
-      "link": "https://news.ycombinator.com/item?id=50780833",
-      "summary": "Rollai, a platform for AI researchers and engineers to doomscroll and read out AI papers and manage them. Try it here: https://rollai.silisleek.com",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sun, 06 Dec 2026 04:03:02 +0000",
-      "timestamp": 1796529782.0
     },
     {
       "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
@@ -408,15 +462,6 @@
       "timestamp": 1796335988.0
     },
     {
-      "title": "OpenAI slapped with a human rights complaint over its climate pollution",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
-      "summary": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that OpenAI is \"failing to take adequate action to prevent or mitigate the human rights harms to [&#8230;]",
-      "image": null,
-      "source": "The Verge AI",
-      "published": "2026-12-03T15:22:46-05:00",
-      "timestamp": 1796329366.0
-    },
-    {
       "title": "The most important indicator in AI hasn’t turned red yet",
       "link": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
       "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
@@ -435,15 +480,6 @@
       "timestamp": 1796327531.0
     },
     {
-      "title": "Google has a new game-making tool for ‘co-creation’ with AI",
-      "link": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
-      "summary": "Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for \"co-creation with AI,\" according to a blog post. Pillowfort powered by the Gemini 4 model family, and lets people build, iterate on, and publish 2D and 3D games. Google says that studios including Ustwo (which is separate from Monument Valley developer [&#8230;]",
-      "image": null,
-      "source": "The Verge AI",
-      "published": "2026-12-03T13:00:00-05:00",
-      "timestamp": 1796320800.0
-    },
-    {
       "title": "‘The board did not ask me to leave,’ Jensen Huang says",
       "link": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
       "summary": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.",
@@ -460,42 +496,6 @@
       "source": "TechCrunch AI",
       "published": "Thu, 03 Dec 2026 16:40:08 +0000",
       "timestamp": 1796316008.0
-    },
-    {
-      "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
-      "link": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
-      "summary": "Aikido's revenue has grown 400% in 10 months to about $100 million.",
-      "image": null,
-      "source": "TechCrunch AI",
-      "published": "Thu, 03 Dec 2026 16:27:49 +0000",
-      "timestamp": 1796315269.0
-    },
-    {
-      "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
-      "link": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
-      "summary": "Sen. Elizabeth Warren (D-MA) slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption scandal.",
-      "image": null,
-      "source": "TechCrunch AI",
-      "published": "Thu, 03 Dec 2026 15:48:02 +0000",
-      "timestamp": 1796312882.0
-    },
-    {
-      "title": "Dew’s new web browser is an Arc alternative with AI agents",
-      "link": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
-      "summary": "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned.",
-      "image": null,
-      "source": "TechCrunch AI",
-      "published": "Thu, 03 Dec 2026 15:17:42 +0000",
-      "timestamp": 1796311062.0
-    },
-    {
-      "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
-      "link": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
-      "summary": "Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic.",
-      "image": null,
-      "source": "TechCrunch AI",
-      "published": "Thu, 03 Dec 2026 14:20:33 +0000",
-      "timestamp": 1796307633.0
     },
     {
       "title": "That Dystopian AI Breakup Service Is Actually a Marketing Stunt",
