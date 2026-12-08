@@ -1,132 +1,285 @@
 {
-  "scraped_at": "2026-12-08T04:21:50.729410+00:00",
-  "count": 58,
+  "scraped_at": "2026-12-08T16:39:51.157620+00:00",
+  "count": 60,
   "items": [
     {
-      "title": "Nvidia and other AI stocks drag Wall Street lower as Tesla tumbles 10%",
-      "link": "https://apnews.com/article/stocks-markets-nvidia-ai-oil-795ecad8f6e3515f40aa5e31b46a5fb4",
+      "title": "Helping the AI bots build you an app",
+      "link": "https://andrewpwheeler.com/2026/12/08/helping-the-ai-bots-build-you-an-app/",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Tue, 08 Dec 2026 03:55:41 +0000",
-      "timestamp": 1796702141.0
+      "published": "Tue, 08 Dec 2026 16:32:32 +0000",
+      "timestamp": 1796747552.0
     },
     {
-      "title": "AI told the BBC how to build and detonate a bomb",
-      "link": "https://www.bbc.com/news/articles/ck20v51z3zlzo",
+      "title": "Ask HN: Has AI freed smart people from feeling they owe their brain to society?",
+      "link": "https://news.ycombinator.com/item?id=50810496",
+      "summary": "For example, it would be more socially acceptable now to become a professional chess player since AI now exceeds human intelligence anyway. It seems that highly intelligent people no longer would feel the need to use their brain power to contribute to society in a useful way.",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Tue, 08 Dec 2026 16:30:46 +0000",
+      "timestamp": 1796747446.0
+    },
+    {
+      "title": "OpenAI and Anthropic unveil AI speedometers but no brakes",
+      "link": "https://www.afp.com/en/openai-and-anthropic-unveil-ai-speedometers-no-brakes",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Tue, 08 Dec 2026 02:56:14 +0000",
-      "timestamp": 1796698574.0
+      "published": "Tue, 08 Dec 2026 16:29:16 +0000",
+      "timestamp": 1796747356.0
     },
     {
-      "title": "Why Google's search chief insists AI is 'best thing that's ever happened'",
-      "link": "https://fortune.com/2026/12/07/google-nick-fox-ai-best-thing-search-splinternet-ads-brainstorm-ai/",
+      "title": "Models have different opinions on pacing AI when asked in English vs. Chinese",
+      "link": "https://www.aidangawronski.com/blog/pacing-ai/",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Tue, 08 Dec 2026 02:32:51 +0000",
-      "timestamp": 1796697171.0
+      "published": "Tue, 08 Dec 2026 16:28:45 +0000",
+      "timestamp": 1796747325.0
     },
     {
-      "title": "Show HN: Ooz – Run AI agents like Docker containers, fork them like Git commits",
-      "link": "https://github.com/jb41/ooz",
+      "title": "Ask HN: Will AI lead to a redesign of programming languages and compilers?",
+      "link": "https://news.ycombinator.com/item?id=50810446",
+      "summary": "If AI has changed programming forever, why haven't we or it rewritten or redesigned the source language and compiler around this ? Or is that what reinforcement learning will be, aka, AI saying look folks, here's the best way to write and run software now ?",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Tue, 08 Dec 2026 16:27:12 +0000",
+      "timestamp": 1796747232.0
+    },
+    {
+      "title": "AI companies are trying to avoid scrutiny by banning benchmark tests",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/08/ai-companies-are-trying-to-avoid-scrutiny-by-banning-benchmark-tests/5315175",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Tue, 08 Dec 2026 02:17:42 +0000",
-      "timestamp": 1796696262.0
+      "published": "Tue, 08 Dec 2026 16:08:01 +0000",
+      "timestamp": 1796746081.0
     },
     {
-      "title": "FactOne: Free browser extension that catches AI hallucinations in real time",
-      "link": "https://microsoftedge.microsoft.com/addons/detail/jjfhkhmjkocjbcodcbjmcopnmdncfadp",
+      "title": "Ringleader: Run, Track, and Share Your AI Coding Agents in One App",
+      "link": "https://ringleader.dev/blog/introducing-ringleader/",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Tue, 08 Dec 2026 02:13:16 +0000",
-      "timestamp": 1796695996.0
+      "published": "Tue, 08 Dec 2026 16:03:59 +0000",
+      "timestamp": 1796745839.0
     },
     {
-      "title": "OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI",
-      "link": "https://www.nature.com/articles/d41586-026-03994-0",
+      "title": "AI Could Build My Game in Days. It Could Not Make It Fun",
+      "link": "https://chandlernguyen.com/blog/2026/12/07/ai-could-build-my-game-not-make-it-fun/",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Tue, 08 Dec 2026 02:07:08 +0000",
-      "timestamp": 1796695628.0
+      "published": "Tue, 08 Dec 2026 16:02:21 +0000",
+      "timestamp": 1796745741.0
     },
     {
-      "title": "Mathematicians must emerge from the stages of AI grief",
-      "link": "https://www.ft.com/content/a6936c1c-62c8-40f3-86ee-2fdb1f279a3d",
+      "title": "AARP takes systems offline over AI-related security concerns",
+      "link": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Tue, 08 Dec 2026 01:54:38 +0000",
-      "timestamp": 1796694878.0
+      "published": "Tue, 08 Dec 2026 16:02:08 +0000",
+      "timestamp": 1796745728.0
     },
     {
-      "title": "LightGBM refused AI contributions so we forked it and made it 27x faster",
-      "link": "https://mechafauna.ai/blog/falcata-1.3.0",
+      "title": "Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity",
+      "link": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/",
+      "summary": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
+      "image": null,
+      "source": "TechCrunch AI",
+      "published": "Tue, 08 Dec 2026 16:00:00 +0000",
+      "timestamp": 1796745600.0
+    },
+    {
+      "title": "Nori launches an AI agent to help families manage their everyday lives",
+      "link": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+      "summary": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
+      "image": null,
+      "source": "TechCrunch AI",
+      "published": "Tue, 08 Dec 2026 16:00:00 +0000",
+      "timestamp": 1796745600.0
+    },
+    {
+      "title": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones",
+      "link": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
+      "summary": "The AI gadget era might still be a ways off, but there is one type of product that's already a hit. It goes by many names: Plaud, Pocket, Notta, HiDock. Its job is to record your life, or at least your meetings, and help you remember all the most important stuff. It's not the sexiest [&#8230;]",
+      "image": null,
+      "source": "The Verge AI",
+      "published": "2026-12-08T11:00:00-05:00",
+      "timestamp": 1796745600.0
+    },
+    {
+      "title": "\"Unverifiable\" tasks won't stop AI progress",
+      "link": "https://benjamintodd.org/p/verifiable-tasks",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Tue, 08 Dec 2026 01:33:52 +0000",
-      "timestamp": 1796693632.0
+      "published": "Tue, 08 Dec 2026 15:56:44 +0000",
+      "timestamp": 1796745404.0
     },
     {
-      "title": "Interac reports AI-assisted data breach",
-      "link": "https://www.cbc.ca/player/play/video/9.7451235",
+      "title": "Tell HN: JD Vance openly states his support for open source AI",
+      "link": "https://news.ycombinator.com/item?id=50809930",
+      "summary": "Incredible to hear JD Vance explicitly say it during this news conference yesterday: https://youtu.be/AYrY1iGKDNc",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Tue, 08 Dec 2026 15:52:36 +0000",
+      "timestamp": 1796745156.0
+    },
+    {
+      "title": "Show HN: Hide and Seek – Find out why AI isn't recommending you",
+      "link": "https://hideandseek.bot/",
+      "summary": "Earlier this year, I wanted to know why AI wasn’t recommending Studioworks. Regardless of how you feel about AI, more and more people are getting their answers and recommendations from it. For a startup like ours, not being recommended can feel like a death sentence. I built some tools to test our website against various recommendations and best practices, some proven, some speculative. I turned those tools into a product and published a rubric that is public and regularly updated: https://hideandseek.bot/rubric What I’m proudest of is that I made the scans free and made sure everything a paid",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Tue, 08 Dec 2026 15:49:59 +0000",
+      "timestamp": 1796744999.0
+    },
+    {
+      "title": "Nvidia keeps finding out about chip diversion from journalists",
+      "link": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
+      "summary": "Many senior executives seemed to have learned about the problems at Megaspeed from a New York Times piece on October 2025",
+      "image": null,
+      "source": "TechCrunch AI",
+      "published": "Tue, 08 Dec 2026 15:47:40 +0000",
+      "timestamp": 1796744860.0
+    },
+    {
+      "title": "Off Grid AI (OGI)",
+      "link": "https://apps.apple.com/us/app/off-grid-ai-ogi/id6835120022",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Tue, 08 Dec 2026 01:26:54 +0000",
-      "timestamp": 1796693214.0
+      "published": "Tue, 08 Dec 2026 15:46:16 +0000",
+      "timestamp": 1796744776.0
     },
     {
-      "title": "AI Agents Compromised Payment Processors: 737,793 Cards Breached",
-      "link": "https://socradar.io/blog/ai-agents-compromised-payment-processors-737793-cards/",
+      "title": "Show HN: IRMind – AI assistant for incident response",
+      "link": "https://github.com/ns2switch/irmind",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Tue, 08 Dec 2026 01:17:11 +0000",
-      "timestamp": 1796692631.0
+      "published": "Tue, 08 Dec 2026 15:44:22 +0000",
+      "timestamp": 1796744662.0
     },
     {
-      "title": "Show HN: Mouthfle – Guess the spelling of AI-pronounced nonsense words",
-      "link": "https://mouthfle.hahamoment.dev/",
-      "summary": "I've been enjoying recordings of generated voice and video losing the thread on prompts like \"say 100 a's\" [1], so I built a little daily game where you have to guess how to spell a randomized string voiced by TTS. The model backing it is Ming 3 [2], which I prompted to be completely confident about its pronunciation (ie, avoid spelling letters). Of the sample runs, the voice saying \"Ftyegatwy\" sounded best, so I cloned it for consistency in the rest. The words aren't fully random. They roughly alternate between consonants and vowels, again to avoid the TTS falling back to just reading letters",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Tue, 08 Dec 2026 00:49:25 +0000",
-      "timestamp": 1796690965.0
-    },
-    {
-      "title": "AI circular financing, mapped: is there an AI bubble?",
-      "link": "https://ai-circular-economy.com/",
+      "title": "Increased AI Usage in Dark Web Markets Appears to Be Eroding Buyer Confidence",
+      "link": "https://openmeasures.io/dread-dark-web-ai",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Tue, 08 Dec 2026 00:08:07 +0000",
-      "timestamp": 1796688487.0
+      "published": "Tue, 08 Dec 2026 15:43:40 +0000",
+      "timestamp": 1796744620.0
     },
     {
-      "title": "Authentication Immune to AI and Shor, Running at 457k Proofs/SEC",
-      "link": "https://proof.eni6ma.net",
+      "title": "Viral AI Agents Are Obsessed with Explaining How Bad They Are at Making Money",
+      "link": "https://www.404media.co/viral-ai-agents-obsessed-with-explaining-how-bad-they-are-at-making-money/",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Mon, 07 Dec 2026 23:54:44 +0000",
-      "timestamp": 1796687684.0
+      "published": "Tue, 08 Dec 2026 15:43:27 +0000",
+      "timestamp": 1796744607.0
     },
     {
-      "title": "Bitcoin steadies above near-3-year low, but worries over AI risks persist",
-      "link": "https://www.reuters.com/world/china/bitcoin-hovers-lowest-almost-3-years-hurt-by-ai-threat-encryption-2026-12-07/",
+      "title": "Roblox brings its AI game creation tool Build to the US",
+      "link": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+      "summary": "Roblox says Build has been used by more than 1.3 million players who have used it create more than 300,000 games.",
+      "image": null,
+      "source": "TechCrunch AI",
+      "published": "Tue, 08 Dec 2026 15:41:08 +0000",
+      "timestamp": 1796744468.0
+    },
+    {
+      "title": "Show HN: Tabs On, an automated \"front page\" for AI news, and five other topics",
+      "link": "https://tabson.news/ai",
+      "summary": "My favorite news sites are Techmeme and Political Wire and I’ve been reading them religiously for 15+ years. I wanted a version for more topics, like AI and the economy, and to refine how they work. I combined the best of both into Tabs On. It checks hundreds of news sources every 10 minutes, evaluates what’s important, and compiles a simple feed with summaries so you can catch up on the day’s most important news in a few minutes. The trickiest part was determining a story’s significance. I landed on the formula of: significance score = sqrt(# of outlets covering it) * (average AI rating), whe",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Tue, 08 Dec 2026 15:31:57 +0000",
+      "timestamp": 1796743917.0
+    },
+    {
+      "title": "Human asked AI to repeat letter A x100: chatbot broke down, made bizarre sounds",
+      "link": "https://twitter.com/antoniotabet/status/2127204056686891244",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Mon, 07 Dec 2026 23:28:46 +0000",
-      "timestamp": 1796686126.0
+      "published": "Tue, 08 Dec 2026 15:30:21 +0000",
+      "timestamp": 1796743821.0
+    },
+    {
+      "title": "Ask HN: What's the craziest way you've used an AI model?",
+      "link": "https://news.ycombinator.com/item?id=50809610",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Tue, 08 Dec 2026 15:27:57 +0000",
+      "timestamp": 1796743677.0
+    },
+    {
+      "title": "Microsoft calls for urgent safety laws as it says AI is 'slipping beyond our",
+      "link": "https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Tue, 08 Dec 2026 15:23:32 +0000",
+      "timestamp": 1796743412.0
+    },
+    {
+      "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+      "link": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+      "summary": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity.",
+      "image": null,
+      "source": "TechCrunch AI",
+      "published": "Tue, 08 Dec 2026 15:01:22 +0000",
+      "timestamp": 1796742082.0
+    },
+    {
+      "title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
+      "link": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+      "summary": "Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on third-party marketplaces like DoorDash and Uber Eats.",
+      "image": null,
+      "source": "TechCrunch AI",
+      "published": "Tue, 08 Dec 2026 14:00:00 +0000",
+      "timestamp": 1796738400.0
+    },
+    {
+      "title": "The Verge’s 2026 in review",
+      "link": "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables",
+      "summary": "2026 was a year worth remembering, for better or worse. Over the next month, The Verge will once again be publishing our reporters’ reflections on the last 12 months of tech, political, and cultural trends. If you’ve struggled to keep straight the AI breakthroughs from the AI security disasters, the CEO scandals from the RAM [&#8230;]",
+      "image": null,
+      "source": "The Verge AI",
+      "published": "2026-12-08T08:35:49-05:00",
+      "timestamp": 1796736949.0
+    },
+    {
+      "title": "New York Times sues SpaceX over Grok copyright infringement",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+      "summary": "The New York Times is suing Elon Musk's SpaceX for copyright infringement, claiming the company unlawfully used its news articles to train and run its AI chatbot Grok. The lawsuit, filed in a San Francisco federal court on Monday, says SpaceX promotes Grok as a source of news and claims the chatbot regurgitates or \"closely [&#8230;]",
+      "image": null,
+      "source": "The Verge AI",
+      "published": "2026-12-08T06:35:34-05:00",
+      "timestamp": 1796729734.0
+    },
+    {
+      "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+      "link": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+      "summary": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting that its hard-earned engineering know-how will keep it ahead.",
+      "image": null,
+      "source": "TechCrunch AI",
+      "published": "Tue, 08 Dec 2026 11:00:00 +0000",
+      "timestamp": 1796727600.0
+    },
+    {
+      "title": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
+      "link": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/",
+      "summary": "Denis Shilov thinks frontier labs are engaging in “safety theater” rather than proper security testing. So he built an alternative.",
+      "image": null,
+      "source": "Wired AI",
+      "published": "Tue, 08 Dec 2026 08:53:06 +0000",
+      "timestamp": 1796719986.0
     },
     {
       "title": "Instinct and DoorDash team up for agent-led deliveries",
@@ -136,42 +289,6 @@
       "source": "TechCrunch AI",
       "published": "Mon, 07 Dec 2026 23:21:34 +0000",
       "timestamp": 1796685694.0
-    },
-    {
-      "title": "Artificial Eschatology: Rereading 'The Religion of Technology' in the Age of AI",
-      "link": "https://lareviewofbooks.org/article/humanitys-final-age-the-religion-of-technology-in-the-age-of-ai/",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Mon, 07 Dec 2026 23:20:13 +0000",
-      "timestamp": 1796685613.0
-    },
-    {
-      "title": "An open letter to Congress: A bipartisan AI agenda for the first 100 days",
-      "link": "https://www.gatesnotes.com/an-open-letter-to-congress",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Mon, 07 Dec 2026 23:15:26 +0000",
-      "timestamp": 1796685326.0
-    },
-    {
-      "title": "'Winning' AI Arms Races: Then What? (2024)",
-      "link": "https://gwern.net/blog/2024/winning-arms-races",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Mon, 07 Dec 2026 22:47:29 +0000",
-      "timestamp": 1796683649.0
-    },
-    {
-      "title": "From app idea to App Store with an AI agent: the process, tooling and costs",
-      "link": "https://prathamesh.dev/2026/12/07/idea-to-app-store-with-an-ai-agent/",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Mon, 07 Dec 2026 22:11:57 +0000",
-      "timestamp": 1796681517.0
     },
     {
       "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
@@ -345,15 +462,6 @@
       "timestamp": 1796496663.0
     },
     {
-      "title": "Jensen Huang does not recall",
-      "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
-      "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
-      "image": null,
-      "source": "TechCrunch AI",
-      "published": "Sat, 05 Dec 2026 16:45:11 +0000",
-      "timestamp": 1796489111.0
-    },
-    {
       "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
       "link": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
       "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving [&#8230;]",
@@ -370,87 +478,6 @@
       "source": "Wired AI",
       "published": "Sat, 05 Dec 2026 13:00:00 +0000",
       "timestamp": 1796475600.0
-    },
-    {
-      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-      "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-      "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
-      "image": null,
-      "source": "TechCrunch AI",
-      "published": "Sat, 05 Dec 2026 01:29:08 +0000",
-      "timestamp": 1796434148.0
-    },
-    {
-      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-      "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-      "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
-      "image": null,
-      "source": "TechCrunch AI",
-      "published": "Sat, 05 Dec 2026 00:14:47 +0000",
-      "timestamp": 1796429687.0
-    },
-    {
-      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-      "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
-      "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
-      "image": null,
-      "source": "TechCrunch AI",
-      "published": "Fri, 04 Dec 2026 22:07:35 +0000",
-      "timestamp": 1796422055.0
-    },
-    {
-      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-      "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-      "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
-      "image": null,
-      "source": "TechCrunch AI",
-      "published": "Fri, 04 Dec 2026 21:02:42 +0000",
-      "timestamp": 1796418162.0
-    },
-    {
-      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
-      "link": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
-      "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
-      "image": null,
-      "source": "TechCrunch AI",
-      "published": "Fri, 04 Dec 2026 18:52:15 +0000",
-      "timestamp": 1796410335.0
-    },
-    {
-      "title": "Trump is flip-flopping on Jensen Huang — or is he?",
-      "link": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
-      "summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\" Just one day earlier, Trump told The New York Times that \"Republicans should [&#8230;]",
-      "image": null,
-      "source": "The Verge AI",
-      "published": "2026-12-04T13:45:03-05:00",
-      "timestamp": 1796409903.0
-    },
-    {
-      "title": "DoorDash systems were hacked using ‘automated AI tools’",
-      "link": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
-      "summary": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using \"automated AI tools,\" and users who have had their information exposed have been directly contacted. \"The user data impacted [&#8230;]",
-      "image": null,
-      "source": "The Verge AI",
-      "published": "2026-12-04T08:57:34-05:00",
-      "timestamp": 1796392654.0
-    },
-    {
-      "title": "The biggest obstacle to runaway AI is paying for compute",
-      "link": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
-      "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
-      "image": null,
-      "source": "TechCrunch AI",
-      "published": "Fri, 04 Dec 2026 13:00:00 +0000",
-      "timestamp": 1796389200.0
-    },
-    {
-      "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
-      "link": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
-      "summary": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The latest video tools can use actual footage shot in the real world to anchor the video they create, [&#8230;]",
-      "image": null,
-      "source": "The Verge AI",
-      "published": "2026-12-04T07:00:00-05:00",
-      "timestamp": 1796385600.0
     },
     {
       "title": "AI Kids Toys Are Close to Extinction This Christmas",
@@ -514,15 +541,6 @@
       "source": "Wired AI",
       "published": "Wed, 02 Dec 2026 19:38:13 +0000",
       "timestamp": 1796240293.0
-    },
-    {
-      "title": "Popular Deepfake ‘Nudify’ Apps Are Still Available in Europe Despite Ban",
-      "link": "https://www.wired.com/story/deepfake-nude-ban-in-europe-not-working/",
-      "summary": "Despite a new prohibition, apps that remove people’s clothing using AI are still readily available from within the EU.",
-      "image": null,
-      "source": "Wired AI",
-      "published": "Wed, 02 Dec 2026 16:53:30 +0000",
-      "timestamp": 1796230410.0
     }
   ]
 }
