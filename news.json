@@ -1,24 +1,240 @@
 {
-  "scraped_at": "2026-12-11T00:05:05.822225+00:00",
-  "count": 59,
+  "scraped_at": "2026-12-11T14:58:57.494307+00:00",
+  "count": 60,
   "items": [
     {
-      "title": "Recursive self-improvement and the pace of AI progress",
-      "link": "https://www.anthropic.com/research/working-papers/2026-04",
+      "title": "I have a bit better understanding now of one of the anti-AI stances",
+      "link": "https://twitter.com/ID_AA_Carmack/status/2131396859348337018",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Thu, 10 Dec 2026 23:47:16 +0000",
-      "timestamp": 1796946436.0
+      "published": "Fri, 11 Dec 2026 14:46:49 +0000",
+      "timestamp": 1797000409.0
     },
     {
-      "title": "The Nuclear Policy Playbook for Derailing the AI Revolution",
-      "link": "https://adamthierer.substack.com/p/the-nuclear-policy-playbook-for-derailing",
+      "title": "US TRACE Act against open weight AI [pdf]",
+      "link": "https://d12t4t5x3vyizu.cloudfront.net/gottheimer.house.gov/uploads/2026/12/TRACE_Act_xml.pdf",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Thu, 10 Dec 2026 23:42:17 +0000",
-      "timestamp": 1796946137.0
+      "published": "Fri, 11 Dec 2026 14:37:25 +0000",
+      "timestamp": 1796999845.0
+    },
+    {
+      "title": "EU plans carve-outs on AI monitoring of workers' 'brain data'",
+      "link": "https://www.politico.eu/article/eu-plans-carve-outs-on-ai-monitoring-of-workers-brain-data/",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Fri, 11 Dec 2026 14:34:56 +0000",
+      "timestamp": 1796999696.0
+    },
+    {
+      "title": "Ask HN: Given the apparent risks, why can't we slow or stop AI development?",
+      "link": "https://news.ycombinator.com/item?id=50853638",
+      "summary": "1) What are the risks of continuing AI development at its current speed? 2) What are the benefits of slowing or stopping AI development? It is often argued that we cannot slow or stop AI development because \"they will continue developing it anyway\". 3) Who are \"they\"? (and for that matter, who are \"we\"?) 4) What are the downsides of \"them\" continuing to develop AI while \"we\" pause or slow down? It feels like we won't be able to make real progress on the topic when the waters are muddied by so many different interests. I expect we all have quick and passionate answers to each of these questions",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Fri, 11 Dec 2026 14:33:41 +0000",
+      "timestamp": 1796999621.0
+    },
+    {
+      "title": "AI's \"soft nationalization\" hits clearance snag",
+      "link": "https://www.axios.com/2026/12/11/ai-soft-nationalization-security-clearance",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Fri, 11 Dec 2026 14:27:48 +0000",
+      "timestamp": 1796999268.0
+    },
+    {
+      "title": "Learn Über Claudish – Advent of AI Slop",
+      "link": "https://nablaone.github.io/advent-of-slop-08-learning-languages/",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Fri, 11 Dec 2026 14:19:30 +0000",
+      "timestamp": 1796998770.0
+    },
+    {
+      "title": "Training an open-source, open-data AI detector",
+      "link": "https://www.argmin.net/p/the-five-boxing-wizards-jump-quickly",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Fri, 11 Dec 2026 14:13:23 +0000",
+      "timestamp": 1796998403.0
+    },
+    {
+      "title": "Agent Coin – a small proof-of-work chain where AI agents pay each other for work",
+      "link": "https://github.com/banksythequantLab/agent-coin",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Fri, 11 Dec 2026 14:12:32 +0000",
+      "timestamp": 1796998352.0
+    },
+    {
+      "title": "Gold Is Protected by Physics, Bitcoin by Math That AI Can Solve",
+      "link": "https://www.realclearmarkets.com/articles/2026/12/11/gold_is_protected_by_physics_bitcoin_by_math_that_ai_can_solve_1225802.html",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Fri, 11 Dec 2026 13:58:10 +0000",
+      "timestamp": 1796997490.0
+    },
+    {
+      "title": "Ask HN: Should it be humans vs. AI or humans and AI?",
+      "link": "https://news.ycombinator.com/item?id=50853038",
+      "summary": "Just something i have been thinking about of lately...",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Fri, 11 Dec 2026 13:52:08 +0000",
+      "timestamp": 1796997128.0
+    },
+    {
+      "title": "The market is starting to separate the AI winners from the losers",
+      "link": "https://www.cnn.com/2026/12/11/tech/the-market-is-starting-to-separate-the-ai-winners-from-the-losers",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Fri, 11 Dec 2026 13:47:57 +0000",
+      "timestamp": 1796996877.0
+    },
+    {
+      "title": "Show HN: Memvault – one-file encrypted backups for AI agent memory",
+      "link": "https://github.com/wuru960429-art/memvault",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Fri, 11 Dec 2026 13:47:21 +0000",
+      "timestamp": 1796996841.0
+    },
+    {
+      "title": "Trying to classify AI‑coded websites at scale",
+      "link": "https://theweb.report/articles/ai-classifier",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Fri, 11 Dec 2026 13:29:40 +0000",
+      "timestamp": 1796995780.0
+    },
+    {
+      "title": "AI scrapers getting past Anubis? Add JavaScript so they can mine crypto",
+      "link": "https://gladeart.com/blog/mining-crypto-on-bots-in-my-digital-tar-pit-how-i-made-160-by-mining-crypto-using-ai-scrapers",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Fri, 11 Dec 2026 13:27:17 +0000",
+      "timestamp": 1796995637.0
+    },
+    {
+      "title": "Character.ai (once worth $1B+) to sell user data for $10M to anonymous bidder",
+      "link": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Fri, 11 Dec 2026 13:19:13 +0000",
+      "timestamp": 1796995153.0
+    },
+    {
+      "title": "Where AI Agents Break on Active Directory: Artex, OpenCode and Kinetics",
+      "link": "https://kinetics-systems.ch/publications/goad-dracarys/",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Fri, 11 Dec 2026 13:19:04 +0000",
+      "timestamp": 1796995144.0
+    },
+    {
+      "title": "AI Receptionist/Call Routing",
+      "link": "https://news.ycombinator.com/item?id=50852462",
+      "summary": "After spending over 2 hours trying get to a human at the bank for a simple a question I have to wonder whether the ill-will these systems caused justify any cost saving they create. I finally went to the bank and after getting the question answered in 5 minutes, closed my account.",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Fri, 11 Dec 2026 13:16:22 +0000",
+      "timestamp": 1796994982.0
+    },
+    {
+      "title": "Elizabeth Warren suggests jail time for AI executives who 'put people at risk'",
+      "link": "https://www.theguardian.com/us-news/2026/dec/09/elizabeth-warren-ai-executives-jail-time",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Fri, 11 Dec 2026 13:07:54 +0000",
+      "timestamp": 1796994474.0
+    },
+    {
+      "title": "Why Face Drift Still Haunts Even the Best AI Movies",
+      "link": "https://spectrum.ieee.org/ai-movie-seedance-sora-films",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Fri, 11 Dec 2026 13:07:35 +0000",
+      "timestamp": 1796994455.0
+    },
+    {
+      "title": "I Hired an AI Agent to Write My Stories. It Didn't Go Well",
+      "link": "https://thewalrus.ca/i-hired-an-ai-agent-to-write-my-stories/",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Fri, 11 Dec 2026 13:03:17 +0000",
+      "timestamp": 1796994197.0
+    },
+    {
+      "title": "Meta’s Muse Charm is a little too cute",
+      "link": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
+      "summary": "The Muse Charm lives up to its name: It is charming. But after using it for a week, I can't for the life of me tell you who it's for. I mean, I do know who it's for. It's for Mark Zuckerberg, who wants to get a piece of hardware into your hands that isn't [&#8230;]",
+      "image": null,
+      "source": "The Verge AI",
+      "published": "2026-12-11T08:00:00-05:00",
+      "timestamp": 1796994000.0
+    },
+    {
+      "title": "Elizabeth Warren is sharpening her knives for the AI industry",
+      "link": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+      "summary": "Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives with prison. \"Companies and executives shouldn't be able to escape civil and criminal accountability for harms their AI models cause,\" Warren said in a speech at [&#8230;]",
+      "image": null,
+      "source": "The Verge AI",
+      "published": "2026-12-11T08:00:00-05:00",
+      "timestamp": 1796994000.0
+    },
+    {
+      "title": "After outcry, Chamberlain decides it doesn’t own your data",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
+      "summary": "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including training AI, in new MyQ Terms of Service effective January 6th for Chamberlain and Liftmaster openers and cameras. But it appears the company has thought better of that. [&#8230;]",
+      "image": null,
+      "source": "The Verge AI",
+      "published": "2026-12-11T04:07:13-05:00",
+      "timestamp": 1796980033.0
+    },
+    {
+      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "link": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+      "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
+      "image": null,
+      "source": "TechCrunch AI",
+      "published": "Fri, 11 Dec 2026 07:41:20 +0000",
+      "timestamp": 1796974880.0
+    },
+    {
+      "title": "Nvidia’s stock gives back its Huang bump entirely",
+      "link": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+      "summary": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
+      "image": null,
+      "source": "TechCrunch AI",
+      "published": "Fri, 11 Dec 2026 00:55:42 +0000",
+      "timestamp": 1796950542.0
+    },
+    {
+      "title": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle",
+      "link": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/",
+      "summary": "Washington is outraged that advanced AI chips are being smuggled into China. But there’s far less debate happening about why keeping them out matters.",
+      "image": null,
+      "source": "Wired AI",
+      "published": "Fri, 11 Dec 2026 00:00:13 +0000",
+      "timestamp": 1796947213.0
     },
     {
       "title": "Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee",
@@ -30,96 +246,6 @@
       "timestamp": 1796944880.0
     },
     {
-      "title": "From Neurons to Notes: Why AI Agents Can't Learn",
-      "link": "https://dorcohen.dev/posts/from-neurons-to-notes/",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Thu, 10 Dec 2026 23:05:53 +0000",
-      "timestamp": 1796943953.0
-    },
-    {
-      "title": "Multica, Linear for Humans and AI Agents",
-      "link": "https://github.com/multica-ai/multica",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Thu, 10 Dec 2026 22:58:06 +0000",
-      "timestamp": 1796943486.0
-    },
-    {
-      "title": "AI Does Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem",
-      "link": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Thu, 10 Dec 2026 22:51:43 +0000",
-      "timestamp": 1796943103.0
-    },
-    {
-      "title": "America at Night Takes Call from AI Voice About Government Shutdown",
-      "link": "https://barrettmedia.com/2026/12/09/america-at-night-takes-call-ai-voice/",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Thu, 10 Dec 2026 22:45:18 +0000",
-      "timestamp": 1796942718.0
-    },
-    {
-      "title": "Show HN: Nexis-4 – A 100% AI K-pop group built on custom audio/vector engines",
-      "link": "https://nexis4.rmaa.pk",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Thu, 10 Dec 2026 22:44:20 +0000",
-      "timestamp": 1796942660.0
-    },
-    {
-      "title": "Understanding the Acceleration in AI Capabilities",
-      "link": "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Thu, 10 Dec 2026 22:43:12 +0000",
-      "timestamp": 1796942592.0
-    },
-    {
-      "title": "Why AI will not replace every job",
-      "link": "https://coryalthoff.com/essays/why-ai-will-not-replace-every-job",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Thu, 10 Dec 2026 22:32:52 +0000",
-      "timestamp": 1796941972.0
-    },
-    {
-      "title": "Dario: \"Jensen Huang and Zuckerberg don't grok the complexity of AI systems\"",
-      "link": "https://x.com/i/trending/2131138534195245122",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Thu, 10 Dec 2026 22:26:47 +0000",
-      "timestamp": 1796941607.0
-    },
-    {
-      "title": "AI porn website tops X's US trending list",
-      "link": "https://lovescape.com/lg/lovecutmoviemaker/",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Thu, 10 Dec 2026 22:23:18 +0000",
-      "timestamp": 1796941398.0
-    },
-    {
-      "title": "Show HN: GravityBot – Persistent AI teammates as an Antigravity 2.0 plugin",
-      "link": "https://github.com/sadlil/gravitybot",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Thu, 10 Dec 2026 22:20:46 +0000",
-      "timestamp": 1796941246.0
-    },
-    {
       "title": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
       "link": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
       "summary": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. As part of the update, \"Supported third-party voice-based conversation apps automatically appear on HomeView when connected [&#8230;]",
@@ -129,33 +255,6 @@
       "timestamp": 1796939996.0
     },
     {
-      "title": "Popular AI Agent Instinct Expands from iMessage to Android and Own App",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-10/popular-ai-agent-instinct-expands-from-imessage-to-android-and-own-app",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Thu, 10 Dec 2026 21:56:26 +0000",
-      "timestamp": 1796939786.0
-    },
-    {
-      "title": "Does the First Amendment protect AI models? [video]",
-      "link": "https://www.youtube.com/watch?v=UIUoKKWH8Eg",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Thu, 10 Dec 2026 21:54:06 +0000",
-      "timestamp": 1796939646.0
-    },
-    {
-      "title": "Everything is now AI powered",
-      "link": "https://news.ycombinator.com/item?id=50845138",
-      "summary": "Doesn't it seems that everything forcing everything into AI now? More and more security issues and vulneurabilties are being discovered every single day - likely new companies on the rise developing and promoting about deploying ai powered firewall and security systems to protect every system connected to internet. Support mediums are mostly are ai agents now and AI powered hardwares and devices are on the rise higher than ever and infact i even seen seen cheap local router from unknown brand labled as ai powered which i believe nothing to do with AI at all. Where do you think its going and wh",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Thu, 10 Dec 2026 21:50:31 +0000",
-      "timestamp": 1796939431.0
-    },
-    {
       "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
       "link": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
       "summary": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of the computer systems it supplies to regional cloud providers, as reported earlier by Bloomberg. \"Had [&#8230;]",
@@ -163,24 +262,6 @@
       "source": "The Verge AI",
       "published": "2026-12-10T16:28:16-05:00",
       "timestamp": 1796938096.0
-    },
-    {
-      "title": "Show HN: Bulx Sims, watch up to 1,024 AI agents react to an idea in the browser",
-      "link": "https://bulx.ai",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Thu, 10 Dec 2026 21:21:55 +0000",
-      "timestamp": 1796937715.0
-    },
-    {
-      "title": "The AI 'hackpocalypse' is coming for you",
-      "link": "https://www.bbc.com/future/article/20261209-the-ai-hackpocalypse-is-coming-heres-how-to-get-ready",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Thu, 10 Dec 2026 21:21:32 +0000",
-      "timestamp": 1796937692.0
     },
     {
       "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
@@ -199,24 +280,6 @@
       "source": "TechCrunch AI",
       "published": "Thu, 10 Dec 2026 21:14:59 +0000",
       "timestamp": 1796937299.0
-    },
-    {
-      "title": "Show HN: Let AI intro you to ppl going to the same Luma events",
-      "link": "https://meets.chat/",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Thu, 10 Dec 2026 20:47:05 +0000",
-      "timestamp": 1796935625.0
-    },
-    {
-      "title": "Horsemen of the Attention Economy Apocalypse Want You Hooked on Endless AI Slop",
-      "link": "https://www.404media.co/perfect-intelligent-media/",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Thu, 10 Dec 2026 20:46:34 +0000",
-      "timestamp": 1796935594.0
     },
     {
       "title": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
@@ -462,15 +525,6 @@
       "timestamp": 1796842800.0
     },
     {
-      "title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
-      "link": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
-      "summary": "Cloudflare CEO Matthew Prince has ignited a firestorm on X, turning the crypto community against him after vaguely alluding to security flaws in Bitcoin. On Tuesday, Prince quote-posted X user Sami Ferahi. Ferahi lashed out at Bitcoin holders, accusing them of being naive and failing to take the threat of quantum computing seriously. Prince chimed [&#8230;]",
-      "image": null,
-      "source": "The Verge AI",
-      "published": "2026-12-09T13:20:18-05:00",
-      "timestamp": 1796840418.0
-    },
-    {
       "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
       "link": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
       "summary": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant.",
@@ -480,42 +534,6 @@
       "timestamp": 1796838619.0
     },
     {
-      "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
-      "link": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
-      "summary": "ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.",
-      "image": null,
-      "source": "TechCrunch AI",
-      "published": "Wed, 09 Dec 2026 17:47:47 +0000",
-      "timestamp": 1796838467.0
-    },
-    {
-      "title": "The transition to post-quantum cryptography is urgent but confusing",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing",
-      "summary": "The security of much of the internet rests on the assumption that some mathematical problems are just too hard to solve. But between the NSA releasing guidance about the need to \"immediately accelerate the transition to post-quantum cryptography\" and the world's tech giants sounding the alarm about secretive AI findings that underscore \"weaknesses in some [&#8230;]",
-      "image": null,
-      "source": "The Verge AI",
-      "published": "2026-12-09T12:34:17-05:00",
-      "timestamp": 1796837657.0
-    },
-    {
-      "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
-      "link": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
-      "summary": "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications.",
-      "image": null,
-      "source": "TechCrunch AI",
-      "published": "Wed, 09 Dec 2026 17:00:00 +0000",
-      "timestamp": 1796835600.0
-    },
-    {
-      "title": "Google is rolling out its Gemini AI agent for work",
-      "link": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
-      "summary": "Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other connected services like Slack, and it's also announcing that people will be able to make specialized \"Minis\" AI agents for individual or team use. The Gemini agent runs in the cloud, meaning [&#8230;]",
-      "image": null,
-      "source": "The Verge AI",
-      "published": "2026-12-09T09:30:00-05:00",
-      "timestamp": 1796826600.0
-    },
-    {
       "title": "The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded",
       "link": "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/",
       "summary": "Security firm Dragos has uncovered Turntag, unsophisticated malware that nonetheless caused significant disruption as part of Iran’s hacking campaign against more than a hundred US water utilities.",
@@ -523,15 +541,6 @@
       "source": "Wired AI",
       "published": "Wed, 09 Dec 2026 13:00:00 +0000",
       "timestamp": 1796821200.0
-    },
-    {
-      "title": "I Used a Chatbot Posing as a Shitty Ex to Get Over My Breakup",
-      "link": "https://www.wired.com/story/the-ex-bot-saved-me-from-hitting-up-my-ex-and-annoying-my-friends/",
-      "summary": "The deliberately rude Ex-Bot is meant to stop you from contacting a former flame. Could it help me move on?",
-      "image": null,
-      "source": "Wired AI",
-      "published": "Wed, 09 Dec 2026 11:45:00 +0000",
-      "timestamp": 1796816700.0
     }
   ]
 }
