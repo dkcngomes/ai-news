@@ -1,51 +1,204 @@
 {
-  "scraped_at": "2026-12-17T00:55:18.357925+00:00",
-  "count": 59,
+  "scraped_at": "2026-12-17T07:15:00.492820+00:00",
+  "count": 60,
   "items": [
     {
-      "title": "Why haven't I warmed up to AI (coding) agents?",
-      "link": "https://medium.com/@rvprasad/why-havent-i-warmed-up-to-ai-coding-agents-79a4d61a3662",
+      "title": "AI-Powered Research Intelligence",
+      "link": "https://paper.nowosoft.ai/web/",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Thu, 17 Dec 2026 00:43:46 +0000",
-      "timestamp": 1797468226.0
+      "published": "Thu, 17 Dec 2026 07:01:32 +0000",
+      "timestamp": 1797490892.0
     },
     {
-      "title": "AI Partially Solving Quantum Field Theory: Yang-Mills Millennium Problem",
-      "link": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/",
+      "title": "Show HN: Dx it, increasing Accuracy and Saving tokens for AI based coding tools",
+      "link": "https://github.com/mrsachindixit/dxit",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Thu, 17 Dec 2026 00:43:44 +0000",
-      "timestamp": 1797468224.0
+      "published": "Thu, 17 Dec 2026 06:50:53 +0000",
+      "timestamp": 1797490253.0
     },
     {
-      "title": "I built a $29 AI cybersecurity pen testing tool",
-      "link": "https://ispostquantumready.com/",
+      "title": "AI Isn't Ending Jobs. It's Doing Something Weird",
+      "link": "https://www.youtube.com/watch?v=PXoNEuMOKks",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Thu, 17 Dec 2026 00:38:36 +0000",
-      "timestamp": 1797467916.0
+      "published": "Thu, 17 Dec 2026 06:35:41 +0000",
+      "timestamp": 1797489341.0
     },
     {
-      "title": "Artex to shut itself down (making an AI hacking agent stop its own attack)",
-      "link": "https://blog.thinkst.com/2026/12/ask-artex-to-shut-itself-down.html",
+      "title": "Help AI agents find the right investors",
+      "link": "https://fundspec.org/",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Thu, 17 Dec 2026 00:35:32 +0000",
-      "timestamp": 1797467732.0
+      "published": "Thu, 17 Dec 2026 06:26:46 +0000",
+      "timestamp": 1797488806.0
     },
     {
-      "title": "Meta planned to scan and destroy books to train AI systems, documents show",
-      "link": "https://www.theguardian.com/technology/2026/dec/16/meta-planned-to-scan-and-destroy-books-to-train-ai-systems-documents-show",
+      "title": "Chinese companies hunt for access to AI chips in cat-and-mouse game with US",
+      "link": "https://www.reuters.com/legal/litigation/chinese-companies-hunt-access-ai-chips-cat-and-mouse-game-with-us-2026-12-17/",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Thu, 17 Dec 2026 00:22:49 +0000",
-      "timestamp": 1797466969.0
+      "published": "Thu, 17 Dec 2026 06:26:26 +0000",
+      "timestamp": 1797488786.0
+    },
+    {
+      "title": "Ireland 'extremely exposed' to risks of AI bubble – ESRI",
+      "link": "https://www.rte.ie/news/business/2026/1217/1603158-esri-economy-ai-bubble/",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Thu, 17 Dec 2026 05:59:38 +0000",
+      "timestamp": 1797487178.0
+    },
+    {
+      "title": "Hundreds of parliamentary speeches likely written with AI, analysis finds",
+      "link": "https://www.cbc.ca/news/politics/artificial-intelligence-mp-speeches-parliament-9.7453581",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Thu, 17 Dec 2026 05:55:59 +0000",
+      "timestamp": 1797486959.0
+    },
+    {
+      "title": "Ask HN: What's the new paradigm for AI-native Cloud Computing Infrastructure?",
+      "link": "https://news.ycombinator.com/item?id=50931036",
+      "summary": "Now I noticed new cloud companies like CoreWeave, Modal, E2B, etc. Over the past few decades, the cloud has been used by humans, but now agents are using the cloud. How will cloud computing evolve? Is the most important abstraction security and permissions? Will more interfaces be provided via CLI rather than GUI?",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Thu, 17 Dec 2026 05:13:58 +0000",
+      "timestamp": 1797484438.0
+    },
+    {
+      "title": "Local-first calls where each character is a distinct AI inference",
+      "link": "https://imperialdaily.com",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Thu, 17 Dec 2026 05:12:49 +0000",
+      "timestamp": 1797484369.0
+    },
+    {
+      "title": "How Higgsfield built a fast-growing business around AI video",
+      "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+      "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
+      "image": null,
+      "source": "TechCrunch AI",
+      "published": "Thu, 17 Dec 2026 04:53:24 +0000",
+      "timestamp": 1797483204.0
+    },
+    {
+      "title": "States Sue AI Developers over 'Increasingly Dangerous' Models",
+      "link": "https://www.wsj.com/tech/ai/states-sue-ai-developers-over-increasingly-dangerous-models-9f2c96c3",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Thu, 17 Dec 2026 04:29:35 +0000",
+      "timestamp": 1797481775.0
+    },
+    {
+      "title": "Edit Image Text AI: replace text in existing photos, screenshots, and posters",
+      "link": "https://editimagetextai.com/",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Thu, 17 Dec 2026 04:28:49 +0000",
+      "timestamp": 1797481729.0
+    },
+    {
+      "title": "PayTree – All your payment links, AI invoicing, and budget in one place",
+      "link": "https://paytree.to",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Thu, 17 Dec 2026 04:26:37 +0000",
+      "timestamp": 1797481597.0
+    },
+    {
+      "title": "Ask HN: Is all AI work \"slop\"? Is solving mathematics conjectures \"slop\"?",
+      "link": "https://news.ycombinator.com/item?id=50930676",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Thu, 17 Dec 2026 04:21:06 +0000",
+      "timestamp": 1797481266.0
+    },
+    {
+      "title": "Show HN: Kram Relay – open-source AI agent harness in the browser tab",
+      "link": "https://github.com/Kram-Org/relay",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Thu, 17 Dec 2026 04:14:56 +0000",
+      "timestamp": 1797480896.0
+    },
+    {
+      "title": "So when AI generates 1M Oscar-worthy movies a day, what then?",
+      "link": "https://ivanca.github.io/ai/2026/12/16/when-ai-generates-1-million-oscar-worthy-movies-a-day-what-then/",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Thu, 17 Dec 2026 04:04:43 +0000",
+      "timestamp": 1797480283.0
+    },
+    {
+      "title": "New AI orchestrator:Peer-bridge. and I would appreciate your feedback and help",
+      "link": "https://github.com/hwanyong/peer-bridge",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Thu, 17 Dec 2026 04:01:58 +0000",
+      "timestamp": 1797480118.0
+    },
+    {
+      "title": "Cloudflare signs $8.6B AI deal, raises revenue forecasts",
+      "link": "https://www.reuters.com/technology/cloudflare-signs-86-billion-ai-deal-raises-revenue-forecasts-2026-12-14/",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Thu, 17 Dec 2026 04:00:23 +0000",
+      "timestamp": 1797480023.0
+    },
+    {
+      "title": "Nvidia Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents",
+      "link": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Thu, 17 Dec 2026 03:37:37 +0000",
+      "timestamp": 1797478657.0
+    },
+    {
+      "title": "From Prompt to Solution: The Platform Behind 30k AI-Built Apps at Uber",
+      "link": "https://www.uber.com/us/en/blog/ai-vibe-coding/",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Thu, 17 Dec 2026 03:36:12 +0000",
+      "timestamp": 1797478572.0
+    },
+    {
+      "title": "AI free tier will be abused. Here's what we did about it",
+      "link": "https://trytex.ai/blog/free-credit-is-cash",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Thu, 17 Dec 2026 03:06:26 +0000",
+      "timestamp": 1797476786.0
+    },
+    {
+      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+      "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+      "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+      "image": null,
+      "source": "TechCrunch AI",
+      "published": "Thu, 17 Dec 2026 01:09:22 +0000",
+      "timestamp": 1797469762.0
     },
     {
       "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
@@ -55,132 +208,6 @@
       "source": "TechCrunch AI",
       "published": "Thu, 17 Dec 2026 00:21:58 +0000",
       "timestamp": 1797466918.0
-    },
-    {
-      "title": "Teens using educational AI trail peers by nearly 9 cognitive points",
-      "link": "https://www.psypost.org/teens-using-homework-ai-trail-peers-by-nearly-9-cognitive-points-and-two-specific-thinking-skills-stand-out-researchers-find/",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Thu, 17 Dec 2026 00:14:54 +0000",
-      "timestamp": 1797466494.0
-    },
-    {
-      "title": "AI and the Practical Scientist",
-      "link": "https://scholarlyfutures.substack.com/p/ai-and-the-practical-scientist",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Thu, 17 Dec 2026 00:10:52 +0000",
-      "timestamp": 1797466252.0
-    },
-    {
-      "title": "House Democrats Target AI with New Taxes and Regulations",
-      "link": "https://www.wsj.com/tech/ai/house-democrats-target-ai-with-new-taxes-and-regulations-425a3250",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Wed, 16 Dec 2026 23:56:44 +0000",
-      "timestamp": 1797465404.0
-    },
-    {
-      "title": "The centaur phase is over. The AI labs have set Talos in motion",
-      "link": "https://scholarlyfutures.substack.com/p/the-centaur-phase-is-over-the-ai",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Wed, 16 Dec 2026 23:54:12 +0000",
-      "timestamp": 1797465252.0
-    },
-    {
-      "title": "Dejpeg – AI JPEG/WebP/AVIF artifact removal, saved as lossless PNG",
-      "link": "https://enhancer.englyk.com/",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Wed, 16 Dec 2026 23:46:02 +0000",
-      "timestamp": 1797464762.0
-    },
-    {
-      "title": "The Future of AI Billing: How Metering and Billing Will Work in 2027",
-      "link": "https://getlago.com/future-of-ai-billing",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Wed, 16 Dec 2026 23:31:01 +0000",
-      "timestamp": 1797463861.0
-    },
-    {
-      "title": "Developers build an open-source OS that runs AI agents inside an Nvidia GPU",
-      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/developers-build-an-open-source-os-that-runs-ai-agents-inside-an-nvidia-gpu-gcpu-ditches-cpu-round-trips-to-run-bash-git-and-python-in-vram-claims-sandboxes-130x-faster-than-on-a-cpu",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Wed, 16 Dec 2026 23:16:54 +0000",
-      "timestamp": 1797463014.0
-    },
-    {
-      "title": "Four States Sue OpenAI, Anthropic and More over 'Catastrophic' AI Risks",
-      "link": "https://www.macrumors.com/2026/12/16/ai-risk-lawsuit-states/",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Wed, 16 Dec 2026 23:13:47 +0000",
-      "timestamp": 1797462827.0
-    },
-    {
-      "title": "AI-Driven Attacks Are Here. Governance Is Not",
-      "link": "https://epyhia.com/ai-driven-attacks-are-here-governance-is-not",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Wed, 16 Dec 2026 23:13:33 +0000",
-      "timestamp": 1797462813.0
-    },
-    {
-      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
-      "link": "https://wisdomtable.ai/",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Wed, 16 Dec 2026 23:02:25 +0000",
-      "timestamp": 1797462145.0
-    },
-    {
-      "title": "One dev, a new \"AI native\" language, three months: the story of Exact",
-      "link": "https://newsletter.pragmaticengineer.com/p/exact-deepdive",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Wed, 16 Dec 2026 22:53:56 +0000",
-      "timestamp": 1797461636.0
-    },
-    {
-      "title": "Why good AI support makes human support more important",
-      "link": "https://sevalla.com/blog/why-good-ai-support-makes-human-support-more-important/",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Wed, 16 Dec 2026 22:49:33 +0000",
-      "timestamp": 1797461373.0
-    },
-    {
-      "title": "XQc's Rage Coding Session Shows Why AI Prompt Engineering Is Officially Dead",
-      "link": "https://decrypt.co/385215/xqc-rage-coding-ai-prompt-engineering-officially-dead",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Wed, 16 Dec 2026 22:29:50 +0000",
-      "timestamp": 1797460190.0
-    },
-    {
-      "title": "AI Agents Create Painting with Human-Like Brushwork",
-      "link": "https://spectrum.ieee.org/ai-painting-dynamic-brushstroke",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Wed, 16 Dec 2026 22:20:02 +0000",
-      "timestamp": 1797459602.0
     },
     {
       "title": "Google launches Titanium, its first dedicated frontier cyber model",
@@ -194,7 +221,7 @@
     {
       "title": "State AGs say they don’t need new laws to rein in frontier AI",
       "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
-      "summary": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+      "summary": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
       "image": null,
       "source": "TechCrunch AI",
       "published": "Wed, 16 Dec 2026 20:48:54 +0000",
@@ -451,24 +478,6 @@
       "source": "The Verge AI",
       "published": "2026-12-15T14:00:00-05:00",
       "timestamp": 1797361200.0
-    },
-    {
-      "title": "Nvidia reportedly pauses AI chip shipments to China",
-      "link": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
-      "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.",
-      "image": null,
-      "source": "TechCrunch AI",
-      "published": "Tue, 15 Dec 2026 15:11:14 +0000",
-      "timestamp": 1797347474.0
-    },
-    {
-      "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
-      "link": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
-      "summary": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
-      "image": null,
-      "source": "TechCrunch AI",
-      "published": "Tue, 15 Dec 2026 14:00:00 +0000",
-      "timestamp": 1797343200.0
     },
     {
       "title": "Google’s Latest AI Model Let Me Strip My Selfie—and Yank the Briefs Down",
