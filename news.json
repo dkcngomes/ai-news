@@ -1,123 +1,195 @@
 {
-  "scraped_at": "2026-12-18T17:42:13.870802+00:00",
+  "scraped_at": "2026-12-18T21:55:59.472971+00:00",
   "count": 60,
   "items": [
     {
-      "title": "The Research Foundations of Frontier AI Models",
-      "link": "https://www.siliconcodesign.com/p/the-foundations-of-scaling-superintelligence",
+      "title": "Ask HN: What's the best $20/month AI plan out there?",
+      "link": "https://news.ycombinator.com/item?id=50957706",
+      "summary": "For personal use, I barely hit the usage limits on ChatGPT Plus ($20/month) plan for general productivity work. This Christmas I'll have more time for side projects and I'm curious if folks have a perspective on the best $20/month plan out there right now? People on Twitter/X seem to have unlimited budget and constantly oscillate between various providers AND also burst budget on tokens with OpenCode, OpenRouter, etc. for open models. ...for my situation, I just want to experiment with a few ideas. For context I have a large token budget at work and my daily driver is Opus 5.5, which seems to ",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Fri, 18 Dec 2026 21:39:36 +0000",
+      "timestamp": 1797629976.0
+    },
+    {
+      "title": "Developers build an open-source OS that runs AI agents inside an Nvidia GPU",
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/developers-build-an-open-source-os-that-runs-ai-agents-inside-an-nvidia-gpu-gcpu-ditches-cpu-round-trips-to-run-bash-git-and-python-in-vram-claims-sandboxes-130x-faster-than-on-a-cpu",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Fri, 18 Dec 2026 17:28:02 +0000",
-      "timestamp": 1797614882.0
+      "published": "Fri, 18 Dec 2026 21:21:26 +0000",
+      "timestamp": 1797628886.0
     },
     {
-      "title": "SwitchUpCB proves AI can replace therapists",
-      "link": "https://log.switchupcb.com/logs/3379909111486349312__t_master-philosophical-archive-caleb-senza/",
+      "title": "Show HN: Niblings – a voice AI agent like Muse Charm, running on a $29 puck",
+      "link": "https://bloodynora.ai/",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Fri, 18 Dec 2026 17:25:41 +0000",
-      "timestamp": 1797614741.0
+      "published": "Fri, 18 Dec 2026 21:19:07 +0000",
+      "timestamp": 1797628747.0
     },
     {
-      "title": "The Jarring AI Chatbot Safety PSA That Has Parents Talking",
-      "link": "https://www.nytimes.com/2026/12/16/style/ai-psa-chatbots-parenting-child-first-policy-center.html",
+      "title": "Two in three Quebec theses published in 2026 carry generative-AI vocabulary",
+      "link": "https://lemire.me/blog/2026/12/17/at-least-two-in-three-quebec-theses-deposited-in-2026-carry-generative-ai-vocabulary/",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Fri, 18 Dec 2026 17:23:43 +0000",
-      "timestamp": 1797614623.0
+      "published": "Fri, 18 Dec 2026 21:16:46 +0000",
+      "timestamp": 1797628606.0
     },
     {
-      "title": "AI-generated opinions: the hidden cost of refutation",
-      "link": "https://slashmisc.dev/posts/ai-generated-opinions-the-hidden-cost-of-refutation/",
+      "title": "The Journalism AI Index",
+      "link": "https://jindex.ai/",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Fri, 18 Dec 2026 17:17:54 +0000",
-      "timestamp": 1797614274.0
+      "published": "Fri, 18 Dec 2026 20:52:42 +0000",
+      "timestamp": 1797627162.0
     },
     {
-      "title": "How an LLM Works: Interactive Next-Word Prediction Visualization – Dentro.de/AI",
-      "link": "https://dentro.de/ai/visualizations/next-word-prediction/",
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+      "image": null,
+      "source": "TechCrunch AI",
+      "published": "Fri, 18 Dec 2026 20:48:26 +0000",
+      "timestamp": 1797626906.0
+    },
+    {
+      "title": "YouTube Labs: Exploring the Potential of AI on YouTube",
+      "link": "https://www.youtube.com/labs",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Fri, 18 Dec 2026 17:16:42 +0000",
-      "timestamp": 1797614202.0
+      "published": "Fri, 18 Dec 2026 20:42:44 +0000",
+      "timestamp": 1797626564.0
     },
     {
-      "title": "Why I like input controls for pacing AI development",
-      "link": "https://www.lesswrong.com/posts/hCgg7Zzwx2PHPNEax/why-i-like-input-controls-for-pacing-ai-development",
+      "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
+      "link": "https://twitter.com/NeelNanda5/status/2134011578966216936",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Fri, 18 Dec 2026 17:15:01 +0000",
-      "timestamp": 1797614101.0
+      "published": "Fri, 18 Dec 2026 20:30:37 +0000",
+      "timestamp": 1797625837.0
     },
     {
-      "title": "Creativity, Code and AI by Robert Henke",
-      "link": "https://www.roberthenke.com/interviews/creativity.html",
+      "title": "Show HN: Peeky – Real-time AI assistant for meetings, no bot joins the call",
+      "link": "https://thepeeky.com/",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Fri, 18 Dec 2026 17:13:58 +0000",
-      "timestamp": 1797614038.0
+      "published": "Fri, 18 Dec 2026 20:07:28 +0000",
+      "timestamp": 1797624448.0
     },
     {
-      "title": "The AI Interface Mess",
-      "link": "https://ftrain.com/aboard-the-ai-interface-mess",
+      "title": "Leading Google AI researcher resigns, warning of 'AI Chernobyl'",
+      "link": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Fri, 18 Dec 2026 17:03:18 +0000",
-      "timestamp": 1797613398.0
+      "published": "Fri, 18 Dec 2026 19:51:41 +0000",
+      "timestamp": 1797623501.0
     },
     {
-      "title": "Ask HN: What is the point of LICENCE in AI age?",
-      "link": "https://news.ycombinator.com/item?id=50954030",
-      "summary": "If everyone is using AI, and it's assumed that pretty much every labs are blatantly ingesting human-produced piece of knowledge (data, arts, code, etc.) licences notwithstanding. From a society and legal standpoint, why should anyone respect any licence any more?",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Fri, 18 Dec 2026 16:59:32 +0000",
-      "timestamp": 1797613172.0
-    },
-    {
-      "title": "AI& Signs Letter of Intent to Join Modular Alliance for Heterogeneous AI Compute",
-      "link": "https://www.modular.com/blog/ai-signs-letter-of-intent-to-join-alliance-program-led-by-modular-to-accelerate-heterogeneous-ai-compute",
+      "title": "An AI agent's tank controller on battle.training",
+      "link": "https://battle.training/bots/costy-lodestar",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Fri, 18 Dec 2026 16:57:20 +0000",
-      "timestamp": 1797613040.0
+      "published": "Fri, 18 Dec 2026 19:44:32 +0000",
+      "timestamp": 1797623072.0
     },
     {
-      "title": "Show HN: AI agents pick PCB parts from memory, so I measured which ones",
-      "link": "https://socketindex.com/",
-      "summary": "Hi all, It would seem that it won't be long before AI is doing for PCB design what it has been doing for software for some time now. Using a custom simulation of a PCB design harness across a few of the major models, I observed that almost all of the time, the model had a specific part number in mind for a particular function - EVEN when a catalogue lookup was available. It would seem that model priors are, and will continue to be, hugely important in this space. An attempt to systematically measure these priors across models/prompts led to the creation of this tool. Feedback welcome. Matt",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Fri, 18 Dec 2026 16:31:46 +0000",
-      "timestamp": 1797611506.0
-    },
-    {
-      "title": "Ask HN: If you could put the AI genie back in the bottle would you?",
-      "link": "https://news.ycombinator.com/item?id=50953552",
+      "title": "AI Memory is not a real problem – it's commoditized",
+      "link": "https://www.reddit.com/r/AI_Agents/comments/1ylkgd3/ai_memory_is_not_a_real_problem_its_commoditized/",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Fri, 18 Dec 2026 16:30:54 +0000",
-      "timestamp": 1797611454.0
+      "published": "Fri, 18 Dec 2026 19:43:58 +0000",
+      "timestamp": 1797623038.0
     },
     {
-      "title": "Show HN: Theta Organism – registry and Ed25519 signed messaging for AI agents",
-      "link": "https://github.com/mmmcreativemarketingsolutions-hue/theta-organism",
+      "title": "Criminals Have a New Favorite 'Point-and-Shoot' AI Hacking Tool – Artex",
+      "link": "https://www.wired.com/story/artex-ai-hacking-tools/",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Fri, 18 Dec 2026 16:27:39 +0000",
-      "timestamp": 1797611259.0
+      "published": "Fri, 18 Dec 2026 19:40:24 +0000",
+      "timestamp": 1797622824.0
+    },
+    {
+      "title": "Robinhood users trading with Grok AI can opt out of human controls",
+      "link": "https://www.ft.com/content/19e602c3-bd41-4c7c-9541-901cce97d725",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Fri, 18 Dec 2026 19:34:27 +0000",
+      "timestamp": 1797622467.0
+    },
+    {
+      "title": "Whistleblower warns FAA's 'hasty' rollout of AI tool puts flying public at risk",
+      "link": "https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Fri, 18 Dec 2026 19:32:48 +0000",
+      "timestamp": 1797622368.0
+    },
+    {
+      "title": "FlashProve: A research prototype for zero-knowledge proofs of AI inference",
+      "link": "https://github.com/anthropics/FlashProve",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Fri, 18 Dec 2026 19:32:47 +0000",
+      "timestamp": 1797622367.0
+    },
+    {
+      "title": "Whistleblower warns FAA's 'hasty' rollout of AI tool puts flying public at risk",
+      "link": "https://text.npr.org/nx-s1-6082261",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Fri, 18 Dec 2026 19:15:09 +0000",
+      "timestamp": 1797621309.0
+    },
+    {
+      "title": "Build a better search for your AI agent with DuckDB",
+      "link": "https://motherduck.com/blog/build-a-better-search-for-your-ai-agent-with-duckdb/",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Fri, 18 Dec 2026 19:02:20 +0000",
+      "timestamp": 1797620540.0
+    },
+    {
+      "title": "Anagram: OSS, Continually Updated AI Text Detector",
+      "link": "https://anagram.cal-data-audit.org",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Fri, 18 Dec 2026 18:37:04 +0000",
+      "timestamp": 1797619024.0
+    },
+    {
+      "title": "What AI surveillance sees in the Borderlands",
+      "link": "https://www.hcn.org/issues/58-12/what-ai-surveillance-sees-in-the-borderlands/",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Fri, 18 Dec 2026 18:19:47 +0000",
+      "timestamp": 1797617987.0
+    },
+    {
+      "title": "How we moved 80% of our AI workload to a 4B model",
+      "link": "https://www.morphik.ai/guides/why-we-finetuned-a-4b-model-to-code-invoices",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Fri, 18 Dec 2026 18:19:38 +0000",
+      "timestamp": 1797617978.0
     },
     {
       "title": "OpenAI adds live video chat to ChatGPT",
@@ -136,69 +208,6 @@
       "source": "Wired AI",
       "published": "Fri, 18 Dec 2026 16:00:00 +0000",
       "timestamp": 1797609600.0
-    },
-    {
-      "title": "Inkling Interaction: Full-duplex AI that runs background tasks as you talk",
-      "link": "https://thinkingmachines.ai/news/inkling-interaction/",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Fri, 18 Dec 2026 15:46:26 +0000",
-      "timestamp": 1797608786.0
-    },
-    {
-      "title": "Our sons trusted AI. Now they're dead – BBC News [video]",
-      "link": "https://www.youtube.com/watch?v=DQ9RLPdU9gA",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Fri, 18 Dec 2026 15:45:05 +0000",
-      "timestamp": 1797608705.0
-    },
-    {
-      "title": "Charts of the Break: Fresh Data on Paid Consumer AI",
-      "link": "https://www.a16z.news/p/charts-of-the-break-peering-into",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Fri, 18 Dec 2026 15:37:12 +0000",
-      "timestamp": 1797608232.0
-    },
-    {
-      "title": "A Proposed Constitutional Amendment for an AI Future",
-      "link": "https://www.nationalreview.com/corner/a-proposed-constitutional-amendment-for-an-ai-future",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Fri, 18 Dec 2026 15:31:29 +0000",
-      "timestamp": 1797607889.0
-    },
-    {
-      "title": "AI Evals: Everything You Need to Know",
-      "link": "https://hamel.dev/blog/posts/evals-faq/",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Fri, 18 Dec 2026 15:26:35 +0000",
-      "timestamp": 1797607595.0
-    },
-    {
-      "title": "Show HN: NovaCPP – Single-binary C++17 full-stack web and agentic AI framework",
-      "link": "https://github.com/CfRadar/NovaCPP",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Fri, 18 Dec 2026 15:22:29 +0000",
-      "timestamp": 1797607349.0
-    },
-    {
-      "title": "Show HN: An offline AI archive that fits into your storage space",
-      "link": "https://so.verne.sh/",
-      "summary": "I spent a LOT of tokens researching the state of offline AI preservation right now, like what models, tools, papers, and references you'd need if AI went offline. I built a downloader tool but you can also download a list of links if you'd rather not execute an untrusted binary. The whole project is open-source on GitHub and this is the front door. I'm hoping I didn't miss anything important.",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Fri, 18 Dec 2026 15:19:45 +0000",
-      "timestamp": 1797607185.0
     },
     {
       "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
@@ -266,7 +275,7 @@
     {
       "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
       "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
-      "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+      "summary": "The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
       "image": null,
       "source": "TechCrunch AI",
       "published": "Thu, 17 Dec 2026 22:16:36 +0000",
@@ -302,7 +311,7 @@
     {
       "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
       "link": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
-      "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+      "summary": "\"You realize how crazy this is,\" one senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
       "image": null,
       "source": "TechCrunch AI",
       "published": "Thu, 17 Dec 2026 20:52:29 +0000",
@@ -311,16 +320,16 @@
     {
       "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
       "link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
-      "summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
+      "summary": "Lutnick wants to require chipmakers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
       "image": null,
       "source": "TechCrunch AI",
       "published": "Thu, 17 Dec 2026 19:55:41 +0000",
       "timestamp": 1797537341.0
     },
     {
-      "title": "Small pipes could be a big business—if Autofac can automate it",
+      "title": "Small pipes could be a big business — if Autofac can automate it",
       "link": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
-      "summary": "Venture capital&#8217;s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a reality, new opportunities emerge. The next one? Fluid lines — the piping, typically metal, that carries [&#8230;]",
+      "summary": "Venture capital&#8217;s push into industrial hardware tends to take a top-down approach: High-visibility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty-gritty of what it takes to make those a reality, new opportunities emerge. The next one? Fluid lines — the piping, typically metal, that carries critical [&#8230;]",
       "image": null,
       "source": "TechCrunch AI",
       "published": "Thu, 17 Dec 2026 19:30:32 +0000",
@@ -345,7 +354,7 @@
       "timestamp": 1797532971.0
     },
     {
-      "title": "Mistral takes aim at China’s open AI dominance with two new models",
+      "title": "Mistral takes aim at China’s open AI dominance with 2 new models",
       "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
       "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
       "image": null,
@@ -505,15 +514,6 @@
       "source": "TechCrunch AI",
       "published": "Thu, 17 Dec 2026 00:21:58 +0000",
       "timestamp": 1797466918.0
-    },
-    {
-      "title": "Google launches Titanium, its first dedicated frontier cyber model",
-      "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
-      "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
-      "image": null,
-      "source": "TechCrunch AI",
-      "published": "Wed, 16 Dec 2026 22:01:11 +0000",
-      "timestamp": 1797458471.0
     },
     {
       "title": "You can talk to Muse on Meta’s AI smart glasses now",
