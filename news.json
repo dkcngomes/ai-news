@@ -1,33 +1,213 @@
 {
-  "scraped_at": "2026-12-17T23:36:34.207393+00:00",
+  "scraped_at": "2026-12-18T05:16:02.304532+00:00",
   "count": 60,
   "items": [
     {
-      "title": "Sophie Rain Made $120M on OnlyFans. Will AI Take Her Job?",
-      "link": "https://www.nytimes.com/2026/12/17/arts/sophie-rain-onlyfans-ai-sex-bots.html",
+      "title": "Creating an AI Opponent with CSS",
+      "link": "https://blog.triplelog.com/a-game-ai-written-in-z-index/",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Thu, 17 Dec 2026 22:59:46 +0000",
-      "timestamp": 1797548386.0
+      "published": "Fri, 18 Dec 2026 05:09:08 +0000",
+      "timestamp": 1797570548.0
     },
     {
-      "title": "Checkpoint Forensics 2: Blackwell Clusters, Disguised B300s, 6 Chinese AI Labs",
-      "link": "https://unemploymentlabs.com/checkpoint-forensics-2",
+      "title": "How one AI tool is supercharging hacking",
+      "link": "https://www.bbc.com/news/articles/cm879zv1v791o",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Thu, 17 Dec 2026 22:41:26 +0000",
-      "timestamp": 1797547286.0
+      "published": "Fri, 18 Dec 2026 04:16:22 +0000",
+      "timestamp": 1797567382.0
     },
     {
-      "title": "Show HN: A free starter kit for getting real use from AI at work (no coding)",
-      "link": "https://aiautomationforbeginners.com",
+      "title": "Show HN: Patzer – self-hosted Chess.com with an AI coach on your own Ollama",
+      "link": "https://github.com/SikamikanikoBG/patzer",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Thu, 17 Dec 2026 22:29:19 +0000",
-      "timestamp": 1797546559.0
+      "published": "Fri, 18 Dec 2026 03:59:41 +0000",
+      "timestamp": 1797566381.0
+    },
+    {
+      "title": "ServiceNow AI Platform unauthenticated sandbox escape to RCE (CVSS 9.3)",
+      "link": "https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241765",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Fri, 18 Dec 2026 03:40:42 +0000",
+      "timestamp": 1797565242.0
+    },
+    {
+      "title": "Banks Facing AI-Fueled Cyberattacks from State Actors",
+      "link": "https://www.wsj.com/finance/banking/banks-facing-ai-fueled-cyberattacks-suspected-from-china-state-actors-043d9930",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Fri, 18 Dec 2026 03:39:26 +0000",
+      "timestamp": 1797565166.0
+    },
+    {
+      "title": "Open Bot: AI Coworkers Ready for the Enterprise",
+      "link": "https://open.bot",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Fri, 18 Dec 2026 03:38:58 +0000",
+      "timestamp": 1797565138.0
+    },
+    {
+      "title": "The day AI saves you is where your sense of what's real came from",
+      "link": "https://pilgrima.ge/p/where-the-feel-comes-from",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Fri, 18 Dec 2026 03:26:23 +0000",
+      "timestamp": 1797564383.0
+    },
+    {
+      "title": "The AI revolution in math is Science's 2026 Breakthrough of the Year",
+      "link": "https://www.science.org/content/article/breakthrough-2026",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Fri, 18 Dec 2026 03:23:53 +0000",
+      "timestamp": 1797564233.0
+    },
+    {
+      "title": "US drafting rule to require location trackers inside AI chips",
+      "link": "https://www.reuters.com/world/lutnick-says-chip-tracking-requirement-works-2026-12-17/",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Fri, 18 Dec 2026 03:11:20 +0000",
+      "timestamp": 1797563480.0
+    },
+    {
+      "title": "The path to an AI-native SDLC: where and how to start",
+      "link": "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Fri, 18 Dec 2026 02:39:50 +0000",
+      "timestamp": 1797561590.0
+    },
+    {
+      "title": "Show HN: AI Code Review – open-source PR reviewer where a verifier argues back",
+      "link": "https://hemanth1999k.github.io/ai-code-review/",
+      "summary": "A self-hosted PR reviewer for GitHub and Bitbucket. You comment /ai-review on a pull request; four agents (security, correctness, reliability, bloat) review it, then a separate model tries to prove each finding wrong before anything is posted. It also learns from your replies: answer a finding with \"by design\" or \"won't fix\" and it isn't raised again, on that pull request or (with a database) on later ones. Repeated findings from different agents are merged into one comment. Works with Claude, GPT, Gemini or a local model via Ollama. MIT. Early release, so feedback is very welcome. Github: htt",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Fri, 18 Dec 2026 02:37:38 +0000",
+      "timestamp": 1797561458.0
+    },
+    {
+      "title": "The AI Native Dictionary for 2027",
+      "link": "https://keithbrown.com/ai-native-dictionary-2027",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Fri, 18 Dec 2026 02:35:35 +0000",
+      "timestamp": 1797561335.0
+    },
+    {
+      "title": "We audited 30 major websites for /llms.txt, robots.txt, and AI bot WAF blocks",
+      "link": "https://geoseotest.com/en/guides/ai-crawler-llms-txt-benchmark-2026",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Fri, 18 Dec 2026 02:12:41 +0000",
+      "timestamp": 1797559961.0
+    },
+    {
+      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+      "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The Louisiana Public Service Commission (LPSC) approved Entergy's [&#8230;]",
+      "image": null,
+      "source": "The Verge AI",
+      "published": "2026-12-17T21:01:55-05:00",
+      "timestamp": 1797559315.0
+    },
+    {
+      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+      "image": null,
+      "source": "TechCrunch AI",
+      "published": "Fri, 18 Dec 2026 01:32:25 +0000",
+      "timestamp": 1797557545.0
+    },
+    {
+      "title": "Re: Functorial HMS for Acyclic Cluster Varieties (or professor/AI scoop postdoc)",
+      "link": "https://sites.google.com/view/josiehlavinka/statement-on-functorial-hms-for-acyclic-cluster-varieties?pli=1&authuser=0",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Fri, 18 Dec 2026 01:26:31 +0000",
+      "timestamp": 1797557191.0
+    },
+    {
+      "title": "AI Sandboxes: 120 sandboxing tools for AI agents",
+      "link": "https://github.com/jamesmurdza/awesome-ai-sandboxes/",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Fri, 18 Dec 2026 01:17:10 +0000",
+      "timestamp": 1797556630.0
+    },
+    {
+      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+      "link": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+      "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+      "image": null,
+      "source": "TechCrunch AI",
+      "published": "Fri, 18 Dec 2026 01:02:00 +0000",
+      "timestamp": 1797555720.0
+    },
+    {
+      "title": "The year AI blindsided math [video]",
+      "link": "https://www.youtube.com/watch?v=-cc1C_UGvjU",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Thu, 17 Dec 2026 23:54:03 +0000",
+      "timestamp": 1797551643.0
+    },
+    {
+      "title": "Adobe's Record Revenue Is Overshadowed by Its Awkward AI Balancing Act",
+      "link": "https://petapixel.com/2026/12/14/adobes-record-revenue-is-overshadowed-by-its-awkward-ai-balancing-act/",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Thu, 17 Dec 2026 23:53:57 +0000",
+      "timestamp": 1797551637.0
+    },
+    {
+      "title": "Great Minds Shouldn't Think Alike: Why AI Needs Many Ways of Learning",
+      "link": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7829959",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Thu, 17 Dec 2026 23:52:12 +0000",
+      "timestamp": 1797551532.0
+    },
+    {
+      "title": "Google, Don't Stop with Schools. Give Everyone a Choice over AI in Search",
+      "link": "https://www.eff.org/deeplinks/2026/12/google-dont-stop-schools-give-everyone-choice-over-ai-search",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Thu, 17 Dec 2026 23:51:32 +0000",
+      "timestamp": 1797551492.0
+    },
+    {
+      "title": "\"Using AI is mandatory. Refusing has consequences.\"",
+      "link": "https://www.verticalslice.news/using-ai-is-mandatory-refusing-has-consequences-exasperated-employees-speak-out-after-paradox-finally-shows-its-hand/",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Thu, 17 Dec 2026 23:38:19 +0000",
+      "timestamp": 1797550699.0
     },
     {
       "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
@@ -39,15 +219,6 @@
       "timestamp": 1797545796.0
     },
     {
-      "title": "Google Workspace will force outside AI agents onto its MCP servers on Feb 1,2027",
-      "link": "https://opentools.ai/news/google-workspace-mcp-requirement-february-2027-ai-agents-gmail-drive-30-day-rule-guide",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Thu, 17 Dec 2026 22:12:06 +0000",
-      "timestamp": 1797545526.0
-    },
-    {
       "title": "Congress found a guy they’re madder at than Jensen Huang",
       "link": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
       "summary": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat. Senators on both sides of the aisle questioned his fitness for the job, [&#8230;]",
@@ -55,78 +226,6 @@
       "source": "The Verge AI",
       "published": "2026-12-17T16:56:23-05:00",
       "timestamp": 1797544583.0
-    },
-    {
-      "title": "Ask HN: Is true privacy shot with AI?",
-      "link": "https://news.ycombinator.com/item?id=50943354",
-      "summary": "With some of the recent advancements of AI with the latest GPT model, is privacy even possible. It can see what we text on phones, read lips. On top of that there constant stream of vulnerabilities even if you had the most up to date software there might be a zero day lurking. What are things we can do to protect our point?",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Thu, 17 Dec 2026 21:54:39 +0000",
-      "timestamp": 1797544479.0
-    },
-    {
-      "title": "AI cyberattacks will be good for software engineers",
-      "link": "https://www.seangoedecke.com/ai-cyberattacks-will-be-good-for-software-engineers/",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Thu, 17 Dec 2026 21:53:32 +0000",
-      "timestamp": 1797544412.0
-    },
-    {
-      "title": "'Deepfake' among 100 new AI terms developed for British Sign Language (BSL)",
-      "link": "https://www.bbc.com/news/articles/c6kg7leedxvlo",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Thu, 17 Dec 2026 21:43:56 +0000",
-      "timestamp": 1797543836.0
-    },
-    {
-      "title": "Afaia: Agentic Framework for AI-Driven Analysis",
-      "link": "https://github.com/rodispantelis/AFAIA",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Thu, 17 Dec 2026 21:42:18 +0000",
-      "timestamp": 1797543738.0
-    },
-    {
-      "title": "Marshall AI",
-      "link": "https://whoismarshall.com/",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Thu, 17 Dec 2026 21:42:17 +0000",
-      "timestamp": 1797543737.0
-    },
-    {
-      "title": "Google's AI traffic light project now covers 44 Seattle intersections",
-      "link": "https://www.geekwire.com/2026/googles-ai-traffic-light-project-now-covers-44-seattle-intersections-saving-drivers-86k-hours-a-year/",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Thu, 17 Dec 2026 21:34:12 +0000",
-      "timestamp": 1797543252.0
-    },
-    {
-      "title": "AI companies said the quiet part out loud",
-      "link": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Thu, 17 Dec 2026 21:33:07 +0000",
-      "timestamp": 1797543187.0
-    },
-    {
-      "title": "Open-Source: Remove ?googsrc=AI-UK from URL Chrome extension",
-      "link": "https://github.com/michael-sumner/remove-googsrc-ai-uk-chrome-extension",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Thu, 17 Dec 2026 21:24:18 +0000",
-      "timestamp": 1797542658.0
     },
     {
       "title": "Why Do Feds Care About AI Researchers’ Sex Lives?",
@@ -156,60 +255,6 @@
       "timestamp": 1797540749.0
     },
     {
-      "title": "Justice Department Hit in AI-Powered Cyberattack Wave",
-      "link": "https://www.forbes.com/sites/thomasbrewster/2026/12/16/justice-department-hit-in-massive-ai-powered-cyberattack-wave/",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Thu, 17 Dec 2026 20:51:20 +0000",
-      "timestamp": 1797540680.0
-    },
-    {
-      "title": "AI 10x in 2027",
-      "link": "https://blog.eladgil.com/p/ai-10x-in-2027",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Thu, 17 Dec 2026 20:46:20 +0000",
-      "timestamp": 1797540380.0
-    },
-    {
-      "title": "Commerce Secretary Lutnick shifts blame over Nvidia AI chip sales",
-      "link": "https://apnews.com/article/nvidia-lutnick-ai-trump-commerce-chips-china-84cbf14c570a3165ab23866abc760a57",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Thu, 17 Dec 2026 20:44:01 +0000",
-      "timestamp": 1797540241.0
-    },
-    {
-      "title": "Could There Be Just Six Months Before the AI Takeover Begins?",
-      "link": "https://www.theatlantic.com/technology/2026/12/last-normal-year-ai-2027/689809/",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Thu, 17 Dec 2026 20:18:32 +0000",
-      "timestamp": 1797538712.0
-    },
-    {
-      "title": "How AI can revolutionize historical research",
-      "link": "https://www.ggd.world/p/how-ai-can-revolutionize-historical",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Thu, 17 Dec 2026 20:16:46 +0000",
-      "timestamp": 1797538606.0
-    },
-    {
-      "title": "AI can make you 1k ads, but not the connection to your customer",
-      "link": "https://twitter.com/ecombreaker/status/2133408846182060323",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Thu, 17 Dec 2026 19:56:56 +0000",
-      "timestamp": 1797537416.0
-    },
-    {
       "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
       "link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
       "summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
@@ -217,24 +262,6 @@
       "source": "TechCrunch AI",
       "published": "Thu, 17 Dec 2026 19:55:41 +0000",
       "timestamp": 1797537341.0
-    },
-    {
-      "title": "Show HN: Mythra – Open-Source AI Production Studio Demo",
-      "link": "https://demo.mythra.tech/login",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Thu, 17 Dec 2026 19:55:27 +0000",
-      "timestamp": 1797537327.0
-    },
-    {
-      "title": "Perplexity for Engineering – AI Coding Agents for Your Stack",
-      "link": "https://www.perplexity.ai/hub/solutions/engineering",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Thu, 17 Dec 2026 19:46:37 +0000",
-      "timestamp": 1797536797.0
     },
     {
       "title": "Small pipes could be a big business—if Autofac can automate it",
@@ -453,24 +480,6 @@
       "timestamp": 1797453900.0
     },
     {
-      "title": "The unfolding Jensen Huang scandal: a timeline",
-      "link": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-      "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
-      "image": null,
-      "source": "TechCrunch AI",
-      "published": "Wed, 16 Dec 2026 20:40:00 +0000",
-      "timestamp": 1797453600.0
-    },
-    {
-      "title": "Muse arrives on Meta AI glasses in the US",
-      "link": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
-      "summary": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
-      "image": null,
-      "source": "TechCrunch AI",
-      "published": "Wed, 16 Dec 2026 20:38:07 +0000",
-      "timestamp": 1797453487.0
-    },
-    {
       "title": "You can talk to Muse on Meta’s AI smart glasses now",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
       "summary": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a sale reminder for something you see while you're shopping, asking for [&#8230;]",
@@ -505,15 +514,6 @@
       "source": "The Verge AI",
       "published": "2026-12-16T10:45:27-05:00",
       "timestamp": 1797435927.0
-    },
-    {
-      "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
-      "summary": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety. The lawsuit, first reported by The New York Times, comes amid mounting concerns that AI companies [&#8230;]",
-      "image": null,
-      "source": "The Verge AI",
-      "published": "2026-12-16T08:13:06-05:00",
-      "timestamp": 1797426786.0
     },
     {
       "title": "Meta’s Big Data Center Push Is Off to a Rocky Start",
