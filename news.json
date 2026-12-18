@@ -1,123 +1,204 @@
 {
-  "scraped_at": "2026-12-18T05:16:02.304532+00:00",
+  "scraped_at": "2026-12-18T11:22:16.675422+00:00",
   "count": 60,
   "items": [
     {
-      "title": "Creating an AI Opponent with CSS",
-      "link": "https://blog.triplelog.com/a-game-ai-written-in-z-index/",
+      "title": "20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
+      "link": "https://www.wired.com/story/the-20-most-wired-books-of-all-time/",
+      "summary": "Books force us to engage with the power conflicts of our world—and urge us to come up with ways to solve them. Judging by the current moment, we’ve got all the incentive we need to keep reading.",
+      "image": null,
+      "source": "Wired AI",
+      "published": "Fri, 18 Dec 2026 11:00:00 +0000",
+      "timestamp": 1797591600.0
+    },
+    {
+      "title": "Show HN: Zero-dep CLI/browser audit for AI agent retry and failed-trace spend",
+      "link": "https://norynta.github.io/agent-cost-audit/",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Fri, 18 Dec 2026 05:09:08 +0000",
-      "timestamp": 1797570548.0
+      "published": "Fri, 18 Dec 2026 10:57:38 +0000",
+      "timestamp": 1797591458.0
     },
     {
-      "title": "How one AI tool is supercharging hacking",
-      "link": "https://www.bbc.com/news/articles/cm879zv1v791o",
+      "title": "\"Using AI is mandatory. Refusing has consequences\". Paradox employees speak out",
+      "link": "https://www.verticalslice.news/using-ai-is-mandatory-refusing-has-consequences-exasperated-employees-speak-out-after-paradox-finally-shows-its-hand/",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Fri, 18 Dec 2026 04:16:22 +0000",
-      "timestamp": 1797567382.0
+      "published": "Fri, 18 Dec 2026 10:52:02 +0000",
+      "timestamp": 1797591122.0
     },
     {
-      "title": "Show HN: Patzer – self-hosted Chess.com with an AI coach on your own Ollama",
-      "link": "https://github.com/SikamikanikoBG/patzer",
+      "title": "I Split My Personal AI Stack Instead of Using OpenAI Dots",
+      "link": "https://languageops.com/blog/splitting-my-personal-ai-stack-with-pi-durable/",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Fri, 18 Dec 2026 03:59:41 +0000",
-      "timestamp": 1797566381.0
+      "published": "Fri, 18 Dec 2026 10:46:12 +0000",
+      "timestamp": 1797590772.0
     },
     {
-      "title": "ServiceNow AI Platform unauthenticated sandbox escape to RCE (CVSS 9.3)",
-      "link": "https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241765",
+      "title": "Show HN: XTeam – A task board where the devs are AI agents",
+      "link": "https://github.com/odosui/xteam/",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Fri, 18 Dec 2026 03:40:42 +0000",
-      "timestamp": 1797565242.0
+      "published": "Fri, 18 Dec 2026 10:44:32 +0000",
+      "timestamp": 1797590672.0
     },
     {
-      "title": "Banks Facing AI-Fueled Cyberattacks from State Actors",
-      "link": "https://www.wsj.com/finance/banking/banks-facing-ai-fueled-cyberattacks-suspected-from-china-state-actors-043d9930",
+      "title": "WSP MCP: AI-Powered WordPress Website Management",
+      "link": "https://github.com/bilalnaseer/wsp-wordpress-mcp",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Fri, 18 Dec 2026 03:39:26 +0000",
-      "timestamp": 1797565166.0
+      "published": "Fri, 18 Dec 2026 10:44:14 +0000",
+      "timestamp": 1797590654.0
     },
     {
-      "title": "Open Bot: AI Coworkers Ready for the Enterprise",
-      "link": "https://open.bot",
+      "title": "Show HN: Long-term memory for AI agents in 70 MB of RAM (Go port of Hindsight)",
+      "link": "https://github.com/nkopylov/hindsight-go-port/",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Fri, 18 Dec 2026 03:38:58 +0000",
-      "timestamp": 1797565138.0
+      "published": "Fri, 18 Dec 2026 10:38:57 +0000",
+      "timestamp": 1797590337.0
     },
     {
-      "title": "The day AI saves you is where your sense of what's real came from",
-      "link": "https://pilgrima.ge/p/where-the-feel-comes-from",
+      "title": "Show HN: AI Ratings Request for Comment",
+      "link": "https://news.ycombinator.com/item?id=50949563",
+      "summary": "AI SLOP — Untouched or barely edited AI output. AI DIRECTED — Human vision and control; AI used to maximize outcomes. AI ZERO — Pure human work, zero generative AI used. GUARANTEED.",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Fri, 18 Dec 2026 10:38:09 +0000",
+      "timestamp": 1797590289.0
+    },
+    {
+      "title": "Show HN: Interactive map of who's funding whom in AI boom. Rabbit hole goes deep",
+      "link": "https://valuationvertigo.com/map",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Fri, 18 Dec 2026 03:26:23 +0000",
-      "timestamp": 1797564383.0
+      "published": "Fri, 18 Dec 2026 10:33:35 +0000",
+      "timestamp": 1797590015.0
     },
     {
-      "title": "The AI revolution in math is Science's 2026 Breakthrough of the Year",
-      "link": "https://www.science.org/content/article/breakthrough-2026",
+      "title": "You Can Be a Polyamorous AI Researcher With a Top-Secret Clearance, Experts Say",
+      "link": "https://www.wired.com/story/you-can-be-a-polyamorous-ai-researcher-with-a-top-secret-clearance-experts-say/",
+      "summary": "As Long as You’re Honest About Your Polycule and Don’t Care if Your Mom Finds Out",
+      "image": null,
+      "source": "Wired AI",
+      "published": "Fri, 18 Dec 2026 10:30:00 +0000",
+      "timestamp": 1797589800.0
+    },
+    {
+      "title": "Vaadin 25.4: Production-ready AI, video and audio",
+      "link": "https://vaadin.com/blog/vaadin-25-4-release",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Fri, 18 Dec 2026 03:23:53 +0000",
-      "timestamp": 1797564233.0
+      "published": "Fri, 18 Dec 2026 10:25:30 +0000",
+      "timestamp": 1797589530.0
     },
     {
-      "title": "US drafting rule to require location trackers inside AI chips",
-      "link": "https://www.reuters.com/world/lutnick-says-chip-tracking-requirement-works-2026-12-17/",
+      "title": "When the U.S. Military Implemented AI, Civilian Deaths Rose",
+      "link": "https://theintercept.com/2026/11/18/ai-strikes-project-maven-civilian-deaths/",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Fri, 18 Dec 2026 03:11:20 +0000",
-      "timestamp": 1797563480.0
+      "published": "Fri, 18 Dec 2026 09:50:47 +0000",
+      "timestamp": 1797587447.0
     },
     {
-      "title": "The path to an AI-native SDLC: where and how to start",
-      "link": "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start",
+      "title": "Ask HN: Does AI unblock research on EM-field interaction with Proteins?",
+      "link": "https://news.ycombinator.com/item?id=50949081",
+      "summary": "I asked LLMs about it but would prefer POVs of humans on this broad, interdisciplinary topic. Why interesting: EEG is very low resolution, capturing synchronized firing of many neurons. We have great understanding of molecular level polarizations & neuron electrical dynamics. However, might there be effects of electro-magnetic field interactions of proteins as well? E.g. if a neuron is in a place with certain EEG activity - might this have an influence on its activity besides dedicated firing of synapses? e.g. tuning its sensitivity selectively for certain dendritic inputs? Aparently this requ",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Fri, 18 Dec 2026 09:38:28 +0000",
+      "timestamp": 1797586708.0
+    },
+    {
+      "title": "Liminode – Pioneering Noetic AI",
+      "link": "https://liminode.com/",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Fri, 18 Dec 2026 02:39:50 +0000",
-      "timestamp": 1797561590.0
+      "published": "Fri, 18 Dec 2026 09:31:10 +0000",
+      "timestamp": 1797586270.0
     },
     {
-      "title": "Show HN: AI Code Review – open-source PR reviewer where a verifier argues back",
-      "link": "https://hemanth1999k.github.io/ai-code-review/",
-      "summary": "A self-hosted PR reviewer for GitHub and Bitbucket. You comment /ai-review on a pull request; four agents (security, correctness, reliability, bloat) review it, then a separate model tries to prove each finding wrong before anything is posted. It also learns from your replies: answer a finding with \"by design\" or \"won't fix\" and it isn't raised again, on that pull request or (with a database) on later ones. Repeated findings from different agents are merged into one comment. Works with Claude, GPT, Gemini or a local model via Ollama. MIT. Early release, so feedback is very welcome. Github: htt",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Fri, 18 Dec 2026 02:37:38 +0000",
-      "timestamp": 1797561458.0
-    },
-    {
-      "title": "The AI Native Dictionary for 2027",
-      "link": "https://keithbrown.com/ai-native-dictionary-2027",
+      "title": "Evaluating long-horizon AI forecasting without waiting",
+      "link": "https://blog.mantic.com/p/evaluating-long-horizon-ai-forecasting",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Fri, 18 Dec 2026 02:35:35 +0000",
-      "timestamp": 1797561335.0
+      "published": "Fri, 18 Dec 2026 09:10:22 +0000",
+      "timestamp": 1797585022.0
     },
     {
-      "title": "We audited 30 major websites for /llms.txt, robots.txt, and AI bot WAF blocks",
-      "link": "https://geoseotest.com/en/guides/ai-crawler-llms-txt-benchmark-2026",
+      "title": "Ask HN: What is AI not good at?",
+      "link": "https://news.ycombinator.com/item?id=50948807",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Fri, 18 Dec 2026 02:12:41 +0000",
-      "timestamp": 1797559961.0
+      "published": "Fri, 18 Dec 2026 09:04:18 +0000",
+      "timestamp": 1797584658.0
+    },
+    {
+      "title": "Show HN: AI Tank Arena – Free Online Tank Game vs. AI Bots",
+      "link": "https://aitankarena.com/",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Fri, 18 Dec 2026 09:00:23 +0000",
+      "timestamp": 1797584423.0
+    },
+    {
+      "title": "Show HN: CodeSculpt – 3D modelling for AI agents in 4.6 MB instead of Blender",
+      "link": "https://github.com/AmChuri/codesculpt",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Fri, 18 Dec 2026 08:59:11 +0000",
+      "timestamp": 1797584351.0
+    },
+    {
+      "title": "Lies, Damned Lies, and AI Benchmarks",
+      "link": "https://hamel.dev/blog/posts/benchmarks/",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Fri, 18 Dec 2026 08:44:07 +0000",
+      "timestamp": 1797583447.0
+    },
+    {
+      "title": "Open-source org manifesto: a dev's slide into prose after too much AI",
+      "link": "https://p10node.org/manifesto/",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Fri, 18 Dec 2026 08:36:56 +0000",
+      "timestamp": 1797583016.0
+    },
+    {
+      "title": "Show HN: Local AI assistant blueprint – build one on your own PC",
+      "link": "https://github.com/prokurorus/local-ai-assistant-blueprint",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Fri, 18 Dec 2026 08:24:00 +0000",
+      "timestamp": 1797582240.0
+    },
+    {
+      "title": "Why AI's Near-Term Impact Concentrates Where Bits Go in and Bits Come Out",
+      "link": "http://dx.doi.org/10.2139/ssrn.7799579",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Fri, 18 Dec 2026 08:11:25 +0000",
+      "timestamp": 1797581485.0
     },
     {
       "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
@@ -138,24 +219,6 @@
       "timestamp": 1797557545.0
     },
     {
-      "title": "Re: Functorial HMS for Acyclic Cluster Varieties (or professor/AI scoop postdoc)",
-      "link": "https://sites.google.com/view/josiehlavinka/statement-on-functorial-hms-for-acyclic-cluster-varieties?pli=1&authuser=0",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Fri, 18 Dec 2026 01:26:31 +0000",
-      "timestamp": 1797557191.0
-    },
-    {
-      "title": "AI Sandboxes: 120 sandboxing tools for AI agents",
-      "link": "https://github.com/jamesmurdza/awesome-ai-sandboxes/",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Fri, 18 Dec 2026 01:17:10 +0000",
-      "timestamp": 1797556630.0
-    },
-    {
       "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
       "link": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
       "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
@@ -163,51 +226,6 @@
       "source": "TechCrunch AI",
       "published": "Fri, 18 Dec 2026 01:02:00 +0000",
       "timestamp": 1797555720.0
-    },
-    {
-      "title": "The year AI blindsided math [video]",
-      "link": "https://www.youtube.com/watch?v=-cc1C_UGvjU",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Thu, 17 Dec 2026 23:54:03 +0000",
-      "timestamp": 1797551643.0
-    },
-    {
-      "title": "Adobe's Record Revenue Is Overshadowed by Its Awkward AI Balancing Act",
-      "link": "https://petapixel.com/2026/12/14/adobes-record-revenue-is-overshadowed-by-its-awkward-ai-balancing-act/",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Thu, 17 Dec 2026 23:53:57 +0000",
-      "timestamp": 1797551637.0
-    },
-    {
-      "title": "Great Minds Shouldn't Think Alike: Why AI Needs Many Ways of Learning",
-      "link": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7829959",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Thu, 17 Dec 2026 23:52:12 +0000",
-      "timestamp": 1797551532.0
-    },
-    {
-      "title": "Google, Don't Stop with Schools. Give Everyone a Choice over AI in Search",
-      "link": "https://www.eff.org/deeplinks/2026/12/google-dont-stop-schools-give-everyone-choice-over-ai-search",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Thu, 17 Dec 2026 23:51:32 +0000",
-      "timestamp": 1797551492.0
-    },
-    {
-      "title": "\"Using AI is mandatory. Refusing has consequences.\"",
-      "link": "https://www.verticalslice.news/using-ai-is-mandatory-refusing-has-consequences-exasperated-employees-speak-out-after-paradox-finally-shows-its-hand/",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Thu, 17 Dec 2026 23:38:19 +0000",
-      "timestamp": 1797550699.0
     },
     {
       "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
@@ -354,7 +372,7 @@
       "timestamp": 1797529377.0
     },
     {
-      "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+      "title": "Pocket says it has sold 600K devices as it preps to launch an agent for work automation",
       "link": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
       "summary": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
       "image": null,
@@ -523,24 +541,6 @@
       "source": "Wired AI",
       "published": "Wed, 16 Dec 2026 11:45:00 +0000",
       "timestamp": 1797421500.0
-    },
-    {
-      "title": "‘I Didn’t Betray Anyone’: Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal",
-      "link": "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/",
-      "summary": "The Thinking Machines cofounder discusses her bid to build an open-weight AI powerhouse, her startup’s latest, humbler fundraising ambitions, and Artificial.",
-      "image": null,
-      "source": "Wired AI",
-      "published": "Wed, 16 Dec 2026 11:00:00 +0000",
-      "timestamp": 1797418800.0
-    },
-    {
-      "title": "Google’s Latest AI Model Let Me Strip My Selfie—and Yank the Briefs Down",
-      "link": "https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/",
-      "summary": "With Google’s Nano Banana 3, I easily removed my pants in a photo, sliding down the briefs to expose part of my pubic area—all while never typing a single prompt.",
-      "image": null,
-      "source": "Wired AI",
-      "published": "Tue, 15 Dec 2026 10:00:00 +0000",
-      "timestamp": 1797328800.0
     }
   ]
 }
