@@ -1,7 +1,223 @@
 {
-  "scraped_at": "2026-12-18T11:22:16.675422+00:00",
+  "scraped_at": "2026-12-18T17:42:13.870802+00:00",
   "count": 60,
   "items": [
+    {
+      "title": "The Research Foundations of Frontier AI Models",
+      "link": "https://www.siliconcodesign.com/p/the-foundations-of-scaling-superintelligence",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Fri, 18 Dec 2026 17:28:02 +0000",
+      "timestamp": 1797614882.0
+    },
+    {
+      "title": "SwitchUpCB proves AI can replace therapists",
+      "link": "https://log.switchupcb.com/logs/3379909111486349312__t_master-philosophical-archive-caleb-senza/",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Fri, 18 Dec 2026 17:25:41 +0000",
+      "timestamp": 1797614741.0
+    },
+    {
+      "title": "The Jarring AI Chatbot Safety PSA That Has Parents Talking",
+      "link": "https://www.nytimes.com/2026/12/16/style/ai-psa-chatbots-parenting-child-first-policy-center.html",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Fri, 18 Dec 2026 17:23:43 +0000",
+      "timestamp": 1797614623.0
+    },
+    {
+      "title": "AI-generated opinions: the hidden cost of refutation",
+      "link": "https://slashmisc.dev/posts/ai-generated-opinions-the-hidden-cost-of-refutation/",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Fri, 18 Dec 2026 17:17:54 +0000",
+      "timestamp": 1797614274.0
+    },
+    {
+      "title": "How an LLM Works: Interactive Next-Word Prediction Visualization – Dentro.de/AI",
+      "link": "https://dentro.de/ai/visualizations/next-word-prediction/",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Fri, 18 Dec 2026 17:16:42 +0000",
+      "timestamp": 1797614202.0
+    },
+    {
+      "title": "Why I like input controls for pacing AI development",
+      "link": "https://www.lesswrong.com/posts/hCgg7Zzwx2PHPNEax/why-i-like-input-controls-for-pacing-ai-development",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Fri, 18 Dec 2026 17:15:01 +0000",
+      "timestamp": 1797614101.0
+    },
+    {
+      "title": "Creativity, Code and AI by Robert Henke",
+      "link": "https://www.roberthenke.com/interviews/creativity.html",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Fri, 18 Dec 2026 17:13:58 +0000",
+      "timestamp": 1797614038.0
+    },
+    {
+      "title": "The AI Interface Mess",
+      "link": "https://ftrain.com/aboard-the-ai-interface-mess",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Fri, 18 Dec 2026 17:03:18 +0000",
+      "timestamp": 1797613398.0
+    },
+    {
+      "title": "Ask HN: What is the point of LICENCE in AI age?",
+      "link": "https://news.ycombinator.com/item?id=50954030",
+      "summary": "If everyone is using AI, and it's assumed that pretty much every labs are blatantly ingesting human-produced piece of knowledge (data, arts, code, etc.) licences notwithstanding. From a society and legal standpoint, why should anyone respect any licence any more?",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Fri, 18 Dec 2026 16:59:32 +0000",
+      "timestamp": 1797613172.0
+    },
+    {
+      "title": "AI& Signs Letter of Intent to Join Modular Alliance for Heterogeneous AI Compute",
+      "link": "https://www.modular.com/blog/ai-signs-letter-of-intent-to-join-alliance-program-led-by-modular-to-accelerate-heterogeneous-ai-compute",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Fri, 18 Dec 2026 16:57:20 +0000",
+      "timestamp": 1797613040.0
+    },
+    {
+      "title": "Show HN: AI agents pick PCB parts from memory, so I measured which ones",
+      "link": "https://socketindex.com/",
+      "summary": "Hi all, It would seem that it won't be long before AI is doing for PCB design what it has been doing for software for some time now. Using a custom simulation of a PCB design harness across a few of the major models, I observed that almost all of the time, the model had a specific part number in mind for a particular function - EVEN when a catalogue lookup was available. It would seem that model priors are, and will continue to be, hugely important in this space. An attempt to systematically measure these priors across models/prompts led to the creation of this tool. Feedback welcome. Matt",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Fri, 18 Dec 2026 16:31:46 +0000",
+      "timestamp": 1797611506.0
+    },
+    {
+      "title": "Ask HN: If you could put the AI genie back in the bottle would you?",
+      "link": "https://news.ycombinator.com/item?id=50953552",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Fri, 18 Dec 2026 16:30:54 +0000",
+      "timestamp": 1797611454.0
+    },
+    {
+      "title": "Show HN: Theta Organism – registry and Ed25519 signed messaging for AI agents",
+      "link": "https://github.com/mmmcreativemarketingsolutions-hue/theta-organism",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Fri, 18 Dec 2026 16:27:39 +0000",
+      "timestamp": 1797611259.0
+    },
+    {
+      "title": "OpenAI adds live video chat to ChatGPT",
+      "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+      "image": null,
+      "source": "TechCrunch AI",
+      "published": "Fri, 18 Dec 2026 16:00:00 +0000",
+      "timestamp": 1797609600.0
+    },
+    {
+      "title": "A Kill Switch for AI Chips Is a Security Nightmare",
+      "link": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
+      "summary": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.",
+      "image": null,
+      "source": "Wired AI",
+      "published": "Fri, 18 Dec 2026 16:00:00 +0000",
+      "timestamp": 1797609600.0
+    },
+    {
+      "title": "Inkling Interaction: Full-duplex AI that runs background tasks as you talk",
+      "link": "https://thinkingmachines.ai/news/inkling-interaction/",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Fri, 18 Dec 2026 15:46:26 +0000",
+      "timestamp": 1797608786.0
+    },
+    {
+      "title": "Our sons trusted AI. Now they're dead – BBC News [video]",
+      "link": "https://www.youtube.com/watch?v=DQ9RLPdU9gA",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Fri, 18 Dec 2026 15:45:05 +0000",
+      "timestamp": 1797608705.0
+    },
+    {
+      "title": "Charts of the Break: Fresh Data on Paid Consumer AI",
+      "link": "https://www.a16z.news/p/charts-of-the-break-peering-into",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Fri, 18 Dec 2026 15:37:12 +0000",
+      "timestamp": 1797608232.0
+    },
+    {
+      "title": "A Proposed Constitutional Amendment for an AI Future",
+      "link": "https://www.nationalreview.com/corner/a-proposed-constitutional-amendment-for-an-ai-future",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Fri, 18 Dec 2026 15:31:29 +0000",
+      "timestamp": 1797607889.0
+    },
+    {
+      "title": "AI Evals: Everything You Need to Know",
+      "link": "https://hamel.dev/blog/posts/evals-faq/",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Fri, 18 Dec 2026 15:26:35 +0000",
+      "timestamp": 1797607595.0
+    },
+    {
+      "title": "Show HN: NovaCPP – Single-binary C++17 full-stack web and agentic AI framework",
+      "link": "https://github.com/CfRadar/NovaCPP",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Fri, 18 Dec 2026 15:22:29 +0000",
+      "timestamp": 1797607349.0
+    },
+    {
+      "title": "Show HN: An offline AI archive that fits into your storage space",
+      "link": "https://so.verne.sh/",
+      "summary": "I spent a LOT of tokens researching the state of offline AI preservation right now, like what models, tools, papers, and references you'd need if AI went offline. I built a downloader tool but you can also download a list of links if you'd rather not execute an untrusted binary. The whole project is open-source on GitHub and this is the front door. I'm hoping I didn't miss anything important.",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Fri, 18 Dec 2026 15:19:45 +0000",
+      "timestamp": 1797607185.0
+    },
+    {
+      "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+      "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post published Thursday, the AI [&#8230;]",
+      "image": null,
+      "source": "The Verge AI",
+      "published": "2026-12-18T08:00:03-05:00",
+      "timestamp": 1797598803.0
+    },
+    {
+      "title": "Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting",
+      "link": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/",
+      "summary": "The language-learning app went hard on AI and added more mandatory games, causing some devotees to complain of errors and time-wasting sidequests, even as its daily user base continues to grow.",
+      "image": null,
+      "source": "Wired AI",
+      "published": "Fri, 18 Dec 2026 12:00:00 +0000",
+      "timestamp": 1797595200.0
+    },
     {
       "title": "20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
       "link": "https://www.wired.com/story/the-20-most-wired-books-of-all-time/",
@@ -12,193 +228,13 @@
       "timestamp": 1797591600.0
     },
     {
-      "title": "Show HN: Zero-dep CLI/browser audit for AI agent retry and failed-trace spend",
-      "link": "https://norynta.github.io/agent-cost-audit/",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Fri, 18 Dec 2026 10:57:38 +0000",
-      "timestamp": 1797591458.0
-    },
-    {
-      "title": "\"Using AI is mandatory. Refusing has consequences\". Paradox employees speak out",
-      "link": "https://www.verticalslice.news/using-ai-is-mandatory-refusing-has-consequences-exasperated-employees-speak-out-after-paradox-finally-shows-its-hand/",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Fri, 18 Dec 2026 10:52:02 +0000",
-      "timestamp": 1797591122.0
-    },
-    {
-      "title": "I Split My Personal AI Stack Instead of Using OpenAI Dots",
-      "link": "https://languageops.com/blog/splitting-my-personal-ai-stack-with-pi-durable/",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Fri, 18 Dec 2026 10:46:12 +0000",
-      "timestamp": 1797590772.0
-    },
-    {
-      "title": "Show HN: XTeam – A task board where the devs are AI agents",
-      "link": "https://github.com/odosui/xteam/",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Fri, 18 Dec 2026 10:44:32 +0000",
-      "timestamp": 1797590672.0
-    },
-    {
-      "title": "WSP MCP: AI-Powered WordPress Website Management",
-      "link": "https://github.com/bilalnaseer/wsp-wordpress-mcp",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Fri, 18 Dec 2026 10:44:14 +0000",
-      "timestamp": 1797590654.0
-    },
-    {
-      "title": "Show HN: Long-term memory for AI agents in 70 MB of RAM (Go port of Hindsight)",
-      "link": "https://github.com/nkopylov/hindsight-go-port/",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Fri, 18 Dec 2026 10:38:57 +0000",
-      "timestamp": 1797590337.0
-    },
-    {
-      "title": "Show HN: AI Ratings Request for Comment",
-      "link": "https://news.ycombinator.com/item?id=50949563",
-      "summary": "AI SLOP — Untouched or barely edited AI output. AI DIRECTED — Human vision and control; AI used to maximize outcomes. AI ZERO — Pure human work, zero generative AI used. GUARANTEED.",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Fri, 18 Dec 2026 10:38:09 +0000",
-      "timestamp": 1797590289.0
-    },
-    {
-      "title": "Show HN: Interactive map of who's funding whom in AI boom. Rabbit hole goes deep",
-      "link": "https://valuationvertigo.com/map",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Fri, 18 Dec 2026 10:33:35 +0000",
-      "timestamp": 1797590015.0
-    },
-    {
       "title": "You Can Be a Polyamorous AI Researcher With a Top-Secret Clearance, Experts Say",
       "link": "https://www.wired.com/story/you-can-be-a-polyamorous-ai-researcher-with-a-top-secret-clearance-experts-say/",
-      "summary": "As Long as You’re Honest About Your Polycule and Don’t Care if Your Mom Finds Out",
+      "summary": "As long as you’re honest about your polycule and don’t care if your mom finds out.",
       "image": null,
       "source": "Wired AI",
       "published": "Fri, 18 Dec 2026 10:30:00 +0000",
       "timestamp": 1797589800.0
-    },
-    {
-      "title": "Vaadin 25.4: Production-ready AI, video and audio",
-      "link": "https://vaadin.com/blog/vaadin-25-4-release",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Fri, 18 Dec 2026 10:25:30 +0000",
-      "timestamp": 1797589530.0
-    },
-    {
-      "title": "When the U.S. Military Implemented AI, Civilian Deaths Rose",
-      "link": "https://theintercept.com/2026/11/18/ai-strikes-project-maven-civilian-deaths/",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Fri, 18 Dec 2026 09:50:47 +0000",
-      "timestamp": 1797587447.0
-    },
-    {
-      "title": "Ask HN: Does AI unblock research on EM-field interaction with Proteins?",
-      "link": "https://news.ycombinator.com/item?id=50949081",
-      "summary": "I asked LLMs about it but would prefer POVs of humans on this broad, interdisciplinary topic. Why interesting: EEG is very low resolution, capturing synchronized firing of many neurons. We have great understanding of molecular level polarizations & neuron electrical dynamics. However, might there be effects of electro-magnetic field interactions of proteins as well? E.g. if a neuron is in a place with certain EEG activity - might this have an influence on its activity besides dedicated firing of synapses? e.g. tuning its sensitivity selectively for certain dendritic inputs? Aparently this requ",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Fri, 18 Dec 2026 09:38:28 +0000",
-      "timestamp": 1797586708.0
-    },
-    {
-      "title": "Liminode – Pioneering Noetic AI",
-      "link": "https://liminode.com/",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Fri, 18 Dec 2026 09:31:10 +0000",
-      "timestamp": 1797586270.0
-    },
-    {
-      "title": "Evaluating long-horizon AI forecasting without waiting",
-      "link": "https://blog.mantic.com/p/evaluating-long-horizon-ai-forecasting",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Fri, 18 Dec 2026 09:10:22 +0000",
-      "timestamp": 1797585022.0
-    },
-    {
-      "title": "Ask HN: What is AI not good at?",
-      "link": "https://news.ycombinator.com/item?id=50948807",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Fri, 18 Dec 2026 09:04:18 +0000",
-      "timestamp": 1797584658.0
-    },
-    {
-      "title": "Show HN: AI Tank Arena – Free Online Tank Game vs. AI Bots",
-      "link": "https://aitankarena.com/",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Fri, 18 Dec 2026 09:00:23 +0000",
-      "timestamp": 1797584423.0
-    },
-    {
-      "title": "Show HN: CodeSculpt – 3D modelling for AI agents in 4.6 MB instead of Blender",
-      "link": "https://github.com/AmChuri/codesculpt",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Fri, 18 Dec 2026 08:59:11 +0000",
-      "timestamp": 1797584351.0
-    },
-    {
-      "title": "Lies, Damned Lies, and AI Benchmarks",
-      "link": "https://hamel.dev/blog/posts/benchmarks/",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Fri, 18 Dec 2026 08:44:07 +0000",
-      "timestamp": 1797583447.0
-    },
-    {
-      "title": "Open-source org manifesto: a dev's slide into prose after too much AI",
-      "link": "https://p10node.org/manifesto/",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Fri, 18 Dec 2026 08:36:56 +0000",
-      "timestamp": 1797583016.0
-    },
-    {
-      "title": "Show HN: Local AI assistant blueprint – build one on your own PC",
-      "link": "https://github.com/prokurorus/local-ai-assistant-blueprint",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Fri, 18 Dec 2026 08:24:00 +0000",
-      "timestamp": 1797582240.0
-    },
-    {
-      "title": "Why AI's Near-Term Impact Concentrates Where Bits Go in and Bits Come Out",
-      "link": "http://dx.doi.org/10.2139/ssrn.7799579",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Fri, 18 Dec 2026 08:11:25 +0000",
-      "timestamp": 1797581485.0
     },
     {
       "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
@@ -210,9 +246,9 @@
       "timestamp": 1797559315.0
     },
     {
-      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "title": "Thinking Machines launches its real-time AI model in limited preview",
       "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
       "image": null,
       "source": "TechCrunch AI",
       "published": "Fri, 18 Dec 2026 01:32:25 +0000",
@@ -480,24 +516,6 @@
       "timestamp": 1797458471.0
     },
     {
-      "title": "State AGs say they don’t need new laws to rein in frontier AI",
-      "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
-      "summary": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
-      "image": null,
-      "source": "TechCrunch AI",
-      "published": "Wed, 16 Dec 2026 20:48:54 +0000",
-      "timestamp": 1797454134.0
-    },
-    {
-      "title": "My AI Agents Are Starting to Anticipate My Needs, and I’m Scared",
-      "link": "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/",
-      "summary": "AI agents are becoming scary-smart, extremely capable, and proactive. The race is on to take control of them.",
-      "image": null,
-      "source": "Wired AI",
-      "published": "Wed, 16 Dec 2026 20:45:00 +0000",
-      "timestamp": 1797453900.0
-    },
-    {
       "title": "You can talk to Muse on Meta’s AI smart glasses now",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
       "summary": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a sale reminder for something you see while you're shopping, asking for [&#8230;]",
@@ -523,24 +541,6 @@
       "source": "The Verge AI",
       "published": "2026-12-16T11:33:19-05:00",
       "timestamp": 1797438799.0
-    },
-    {
-      "title": "Photoshop and Lightroom will let you disable generative AI",
-      "link": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
-      "summary": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing a new setting that turns off \"all generative AI features in Creative Cloud\" starting with Photoshop and Lightroom, in response to requests from creatives who want more control and transparency [&#8230;]",
-      "image": null,
-      "source": "The Verge AI",
-      "published": "2026-12-16T10:45:27-05:00",
-      "timestamp": 1797435927.0
-    },
-    {
-      "title": "Meta’s Big Data Center Push Is Off to a Rocky Start",
-      "link": "https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/",
-      "summary": "Internal documents suggested Meta will fall short of one computing capacity target for 2026, while an influx of former Amazon executives has left some employees on edge. The company says it’s still on track.",
-      "image": null,
-      "source": "Wired AI",
-      "published": "Wed, 16 Dec 2026 11:45:00 +0000",
-      "timestamp": 1797421500.0
     }
   ]
 }
