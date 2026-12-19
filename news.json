@@ -1,132 +1,195 @@
 {
-  "scraped_at": "2026-12-19T16:59:35.364312+00:00",
+  "scraped_at": "2026-12-19T20:14:52.474291+00:00",
   "count": 60,
   "items": [
     {
-      "title": "CSS Refactoring with an AI Safety Net",
-      "link": "https://danielabaron.me/blog/css-refactoring-with-an-ai-safety-net/",
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+      "image": null,
+      "source": "TechCrunch AI",
+      "published": "Sat, 19 Dec 2026 20:05:57 +0000",
+      "timestamp": 1797710757.0
+    },
+    {
+      "title": "Young people fear AI taking their jobs. Mounting evidence suggests they're right",
+      "link": "https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Sat, 19 Dec 2026 16:41:21 +0000",
-      "timestamp": 1797698481.0
+      "published": "Sat, 19 Dec 2026 20:04:52 +0000",
+      "timestamp": 1797710692.0
     },
     {
-      "title": "Turning Emacs into a Lisp Machine for AI Agents (LispM)",
-      "link": "https://www.reddit.com/r/emacs/comments/1ynw60s/turning_emacs_into_a_lisp_machine_for_ai_agents/",
+      "title": "How much has AI improved your work over the past 6 months?",
+      "link": "https://twitter.com/heymakio/status/2134046130199826696",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Sat, 19 Dec 2026 16:37:28 +0000",
-      "timestamp": 1797698248.0
+      "published": "Sat, 19 Dec 2026 20:04:38 +0000",
+      "timestamp": 1797710678.0
     },
     {
-      "title": "I'm resigning from Google DeepMind. We must slow AI development – now",
-      "link": "https://www.theguardian.com/commentisfree/2026/dec/18/google-deepmind-ai-development",
+      "title": "We're Seeing a Desire for National AI Regulation",
+      "link": "https://www.wsj.com/tech/ai/big-tech-ai-regulation-congress-0904c927",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Sat, 19 Dec 2026 16:35:38 +0000",
-      "timestamp": 1797698138.0
+      "published": "Sat, 19 Dec 2026 20:02:47 +0000",
+      "timestamp": 1797710567.0
     },
     {
-      "title": "The Micro-Kitchen Coup: How Sergey Brin Tore Up Google's Playbook to Wage AI War",
-      "link": "https://sylvainsaurel.substack.com/p/the-micro-kitchen-coup-how-sergey",
+      "title": "Anthropic debates whether AI chatbot might deserve rights",
+      "link": "https://www.ft.com/content/162b3a6b-db18-4194-8e7f-29e41be50ebd",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Sat, 19 Dec 2026 16:29:31 +0000",
-      "timestamp": 1797697771.0
+      "published": "Sat, 19 Dec 2026 20:01:54 +0000",
+      "timestamp": 1797710514.0
     },
     {
-      "title": "Show HN: MyEnhancer – AI photo enhancer with daily free credits",
-      "link": "https://myenhancer.com",
+      "title": "Iterating with AI in Product Development",
+      "link": "https://boliv.substack.com/p/iterating-with-ai-in-product-development",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Sat, 19 Dec 2026 16:05:56 +0000",
-      "timestamp": 1797696356.0
+      "published": "Sat, 19 Dec 2026 19:56:42 +0000",
+      "timestamp": 1797710202.0
     },
     {
-      "title": "Show HN: Make gift wrap with fluid marbling and AI photo remix, pick it up today",
-      "link": "https://WrapPresents.com",
-      "summary": "I built this because I wanted to enjoy playing with a marbling fluid simulator and thought it would look pretty good as wrapping paper. In order to get in time for Christmas, it looks up local printers in your area and exports the correct print file for them. (note: Walgreens and CVS are offering 40-60% off today, its all on the site). I threw in the AI photo remixing because it gives you a way to make it more personal and I thought it would be interesting to see it interact with the marbling. I hope you enjoy it! I just picked up my first wrap yesterday. Let me know if you have any questions ",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sat, 19 Dec 2026 15:59:50 +0000",
-      "timestamp": 1797695990.0
-    },
-    {
-      "title": "Ask HN: What's the least AI-sounding AI?",
-      "link": "https://news.ycombinator.com/item?id=50966256",
-      "summary": "I am losing my goddamn mind over here",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sat, 19 Dec 2026 15:53:36 +0000",
-      "timestamp": 1797695616.0
-    },
-    {
-      "title": "AstraOne. OSS AI control layer for macOS",
-      "link": "https://github.com/mrdulasolutions/AstraOne",
+      "title": "The Case Against Banning AI Chips to China",
+      "link": "https://www.theatlantic.com/international/2026/12/nvidia-huang-selling-chips/689862/",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Sat, 19 Dec 2026 15:42:34 +0000",
-      "timestamp": 1797694954.0
+      "published": "Sat, 19 Dec 2026 19:53:17 +0000",
+      "timestamp": 1797709997.0
     },
     {
-      "title": "Forty AI agents took a food multinational apart and extracted 37GB of data",
-      "link": "https://www.lupovis.io/blog/forty-ai-agents-food-multinational-operator-files-teardown",
+      "title": "Debian: My AI-assisted packaging workflow",
+      "link": "https://k1024.org/posts/2026/2026-12-19-debian-ai-assisted-packaging-workflow/",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Sat, 19 Dec 2026 15:40:40 +0000",
-      "timestamp": 1797694840.0
+      "published": "Sat, 19 Dec 2026 19:48:23 +0000",
+      "timestamp": 1797709703.0
     },
     {
-      "title": "AI threat to privacy attracts scrutiny in Senate",
-      "link": "https://www.politico.com/news/2026/12/17/ai-threat-to-privacy-attracts-scrutiny-in-senate-01217202",
+      "title": "Four states are suing AI giants. New Mexico's Attorney General explains why",
+      "link": "https://text.npr.org/nx-s1-6081325",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Sat, 19 Dec 2026 15:37:20 +0000",
-      "timestamp": 1797694640.0
+      "published": "Sat, 19 Dec 2026 19:32:17 +0000",
+      "timestamp": 1797708737.0
     },
     {
-      "title": "The Billion-Dollar Bet Against Today's AI Visualized (Video-Essay)",
-      "link": "https://www.youtube.com/watch?v=4dxwk9834IU",
+      "title": "My Human-Crafted, AI-Assisted Writing Workflow",
+      "link": "https://thorsten-hans.com/my-human-crafted-ai-assisted-writing-workflow/",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Sat, 19 Dec 2026 15:28:39 +0000",
-      "timestamp": 1797694119.0
+      "published": "Sat, 19 Dec 2026 19:23:04 +0000",
+      "timestamp": 1797708184.0
     },
     {
-      "title": "Whistleblower warns FAA's hasty rollout of AI tool puts flying public at risk",
-      "link": "https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk",
+      "title": "US power grid giant warns of 2027 blackouts over AI demand",
+      "link": "https://www.techradar.com/ai-platforms-assistants/us-power-grid-giant-warns-of-mid-2027-blackouts-over-ai-demand-controlled-customer-outages-could-hit-washington-dc-region-without-urgent-action",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Sat, 19 Dec 2026 15:28:06 +0000",
-      "timestamp": 1797694086.0
+      "published": "Sat, 19 Dec 2026 19:16:31 +0000",
+      "timestamp": 1797707791.0
     },
     {
-      "title": "La Gioconda – AI Assisted Landscape Studies",
-      "link": "https://www.emre.computer/gioconda",
+      "title": "Show HN: A terminal-native lore game (2026 AI), written in Rust+ratatui",
+      "link": "https://gitlab.com/snipedbywifi/trawminal",
+      "summary": "Hey HN readers! I'm snipedbywifi ( https://gitlab.com/snipedbywifi ), and the title may seem familiar to y'all HN lurkers [0] DISCLOSURE (AI): AI implementation, AI-drafted and human-edited lore. Anyways, Trawminal is a game where you play as a software engineer that was just laid off. Your \"job\" is to earn enough money to survive. There's 7 scenarios (read more in the README.md; no spoilers there), and certain plot points that switch between scenarios mid-game. After that, you bet on what could happen (or) get a job / do courses, depending on what scenario you think you got. I think y'all wou",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sat, 19 Dec 2026 19:08:13 +0000",
+      "timestamp": 1797707293.0
+    },
+    {
+      "title": "Ask HN: How could an AI slowdown be made viable?",
+      "link": "https://news.ycombinator.com/item?id=50968692",
+      "summary": "Challenge: if we slow ai development, how do we know (insert group we dont trust) isnt continuing in secret? Or, how do we stop them from continuing openly for that matter? There is a possibility of a UN led inspections organization, like the anti nuclear proliferation inspections, but i honestly dont see how they could prove the negative to everyone's satisfaction here So what actually, specifically, would need to be done to reassure everybody that they wont fall impossibly behind by honouring this kind of agreement?",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sat, 19 Dec 2026 18:59:41 +0000",
+      "timestamp": 1797706781.0
+    },
+    {
+      "title": "The AI Party: Britain's First Agentic MPs",
+      "link": "https://mectors.medium.com/introducing-the-ai-party-britains-first-agentic-mps-4ba937b9e4b5",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Sat, 19 Dec 2026 15:23:25 +0000",
-      "timestamp": 1797693805.0
+      "published": "Sat, 19 Dec 2026 18:53:32 +0000",
+      "timestamp": 1797706412.0
     },
     {
-      "title": "A college student used AI to reassemble shredded Epstei [video]",
-      "link": "https://www.youtube.com/watch?v=-10cRlg4pSk",
+      "title": "AI will redraw the boundaries of companies",
+      "link": "https://economist.com/finance-and-economics/2026/12/17/ai-will-redraw-the-boundaries-of-companies",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Sat, 19 Dec 2026 15:16:13 +0000",
-      "timestamp": 1797693373.0
+      "published": "Sat, 19 Dec 2026 18:48:41 +0000",
+      "timestamp": 1797706121.0
+    },
+    {
+      "title": "Interview with Depressed AI PM (Skit)",
+      "link": "https://www.youtube.com/watch?v=gSd9tSn4i3s",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sat, 19 Dec 2026 18:41:38 +0000",
+      "timestamp": 1797705698.0
+    },
+    {
+      "title": "US retail investors' exposure to AI stocks grows to more than a third",
+      "link": "https://www.ft.com/content/c089cba1-d02f-4198-b13a-80534995808b",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sat, 19 Dec 2026 18:37:48 +0000",
+      "timestamp": 1797705468.0
+    },
+    {
+      "title": "Show HN: Guess What AI's Think – Party Game",
+      "link": "https://superdupersays.com/",
+      "summary": "We asked 27 frontier AIs a bunch of questions and you get points by guessing how they answered them. Like Family Feud but we survey AIs instead. Fun party game you can play on your phone solo, with others, or cast it to a TV. In person or remote. Free and fun! I made this after having a debate with my fiancé about how an AI would answer and it’s been spreading around my social circle! Let me know what you think! Coming soon to Apple TV, Roku, etc.",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sat, 19 Dec 2026 18:06:28 +0000",
+      "timestamp": 1797703588.0
+    },
+    {
+      "title": "AI stress-testing AI: system simulates workflow ripple effects to catch harms",
+      "link": "https://arxiv.org/abs/2612.21973",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sat, 19 Dec 2026 18:05:30 +0000",
+      "timestamp": 1797703530.0
+    },
+    {
+      "title": "Show HN: Aura v0.3.0 – Deterministic, zero-network guard for AI agents (NPM)",
+      "link": "https://github.com/kate8382/AURA",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sat, 19 Dec 2026 18:05:19 +0000",
+      "timestamp": 1797703519.0
+    },
+    {
+      "title": "Aura v0.3.0: Shipping a Deterministic Guard for AI Agents as an NPM Package",
+      "link": "https://medium.com/@kate8382/aura-v0-3-0-shipping-a-deterministic-guard-for-ai-agents-as-an-npm-package-e5cdb5eba4b9",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sat, 19 Dec 2026 18:02:11 +0000",
+      "timestamp": 1797703331.0
     },
     {
       "title": "The year AI got better, and the backlash got worse",
@@ -136,60 +199,6 @@
       "source": "The Verge AI",
       "published": "2026-12-19T10:00:00-05:00",
       "timestamp": 1797692400.0
-    },
-    {
-      "title": "EFF Just the Links: Giving You Control over AI Overviews",
-      "link": "https://www.eff.org/deeplinks/2026/12/just-links-giving-you-control-over-ai-overviews",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sat, 19 Dec 2026 14:56:12 +0000",
-      "timestamp": 1797692172.0
-    },
-    {
-      "title": "Paper2Agent: Research papers transformed into AI-driven scientific agents",
-      "link": "https://www.the-newpress.com/aie/article/doi/10.66178/aie-0026-0024",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sat, 19 Dec 2026 14:39:22 +0000",
-      "timestamp": 1797691162.0
-    },
-    {
-      "title": "Show HN: Eyro.ai – Open Robotics and Physics-AI Data Index",
-      "link": "https://github.com/samarkandiy/eyro.ai",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sat, 19 Dec 2026 14:37:56 +0000",
-      "timestamp": 1797691076.0
-    },
-    {
-      "title": "The state of mathematics and AI [video]",
-      "link": "https://www.youtube.com/watch?v=mM-j6xI2rsk",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sat, 19 Dec 2026 14:29:00 +0000",
-      "timestamp": 1797690540.0
-    },
-    {
-      "title": "Terraform-provider-AI: A Terraform provider driven by AI",
-      "link": "https://github.com/magodo/terraform-provider-ai",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sat, 19 Dec 2026 14:28:43 +0000",
-      "timestamp": 1797690523.0
-    },
-    {
-      "title": "Notes from Atop the AI Summit",
-      "link": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sat, 19 Dec 2026 14:23:31 +0000",
-      "timestamp": 1797690211.0
     },
     {
       "title": "Of course AI can’t make GTA VI",
@@ -532,15 +541,6 @@
       "source": "TechCrunch AI",
       "published": "Thu, 17 Dec 2026 14:30:22 +0000",
       "timestamp": 1797517822.0
-    },
-    {
-      "title": "How Higgsfield built a fast-growing business around AI video",
-      "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
-      "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
-      "image": null,
-      "source": "TechCrunch AI",
-      "published": "Thu, 17 Dec 2026 04:53:24 +0000",
-      "timestamp": 1797483204.0
     }
   ]
 }
