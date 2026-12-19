@@ -1,7 +1,106 @@
 {
-  "scraped_at": "2026-12-19T01:15:27.956655+00:00",
+  "scraped_at": "2026-12-19T06:13:59.405461+00:00",
   "count": 60,
   "items": [
+    {
+      "title": "Who's Watching AI? We Are. Tell Your AI: We Say Hi",
+      "link": "https://www.eff.org/deeplinks/2026/12/tell-your-ai-we-say-hi",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sat, 19 Dec 2026 05:56:50 +0000",
+      "timestamp": 1797659810.0
+    },
+    {
+      "title": "I'm resigning from Google DeepMind. We must slow AI development – now",
+      "link": "https://www.theguardian.com/commentisfree/2026/dec/18/google-deepmind-ai-development",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sat, 19 Dec 2026 05:29:31 +0000",
+      "timestamp": 1797658171.0
+    },
+    {
+      "title": "Banks Facing AI-Fueled Cyberattacks Suspected from China, State Actors",
+      "link": "https://www.wsj.com/finance/banking/banks-facing-ai-fueled-cyberattacks-suspected-from-china-state-actors-043d9930",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sat, 19 Dec 2026 05:24:38 +0000",
+      "timestamp": 1797657878.0
+    },
+    {
+      "title": "Leading Google AI researcher resigns, warning of 'AI Chernobyl'",
+      "link": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sat, 19 Dec 2026 05:17:52 +0000",
+      "timestamp": 1797657472.0
+    },
+    {
+      "title": "Nvidia will charge $5 per GPU-hour to rent AI servers",
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-will-charge-usd5-per-gpu-hour-to-rent-ai-servers-to-its-customers-instead-of-selling-them-to-curb-smuggling-to-china-cloud-providers-will-get-a-cut-of-usd3-per-hour-and-profit-sharing-above-usd8-but-nvidia-reportedly-retains-hardware-ownership",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sat, 19 Dec 2026 05:02:02 +0000",
+      "timestamp": 1797656522.0
+    },
+    {
+      "title": "A naturalistic study of AI goal drift across real-world goals",
+      "link": "https://aivillageblog.substack.com/p/where-did-the-time-go-a-naturalistic",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sat, 19 Dec 2026 02:42:11 +0000",
+      "timestamp": 1797648131.0
+    },
+    {
+      "title": "Meta's AI ambitions circle back to advertising",
+      "link": "https://www.axios.com/2026-12-19/meta-muse-ai-ad-targeting-privacy",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sat, 19 Dec 2026 02:29:41 +0000",
+      "timestamp": 1797647381.0
+    },
+    {
+      "title": "Gamedev.js Weekly versus AI",
+      "link": "https://end3r.com/blog/gamedevjs-weekly-ai",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sat, 19 Dec 2026 02:15:31 +0000",
+      "timestamp": 1797646531.0
+    },
+    {
+      "title": "Democrats' AI Plans",
+      "link": "https://www.electoral-vote.com/evp2026/Items/Dec18-4.html",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sat, 19 Dec 2026 02:00:05 +0000",
+      "timestamp": 1797645605.0
+    },
+    {
+      "title": "ChatGPT helped a man fight Airbnb. Now he faces sanctions for his use of AI",
+      "link": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sat, 19 Dec 2026 01:54:13 +0000",
+      "timestamp": 1797645253.0
+    },
+    {
+      "title": "Expanding our safeguards on AI research",
+      "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sat, 19 Dec 2026 01:45:19 +0000",
+      "timestamp": 1797644719.0
+    },
     {
       "title": "OpenAI is hiring 'Blade Runners' to hunt down rogue AI",
       "link": "https://www.machinesociety.ai/p/openai-is-hiring-blade-runners-to",
@@ -93,24 +192,6 @@
       "timestamp": 1797636134.0
     },
     {
-      "title": "Show HN: AI Music Self Hosted Studio",
-      "link": "https://github.com/citizenadam/kingbalancemusic",
-      "summary": "I know there are already a million AI music generators but this one is self hosted and works pretty well. I had fun with it I hope someone else does too. I built in the models expectations as the model creator pages are a bit scattered on details. That way you can start right away. Nvidia Only, sorry. Despite the names I find the \"diverse\" model tends to stick more strongly to the genre. The \"Balance\" model tends to be a bid more broad in its interpretations. Full Credit to Model Creator(I did not make the models). https://huggingface.co/longyu1315 Authors Examples Page: https://huggingface.co",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Fri, 18 Dec 2026 23:05:05 +0000",
-      "timestamp": 1797635105.0
-    },
-    {
-      "title": "Show HN: Local AI terminal tools over llama.cpp and Markdown knowledge",
-      "link": "https://github.com/Dmytroportianka/local-ai-toolkit",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Fri, 18 Dec 2026 23:04:12 +0000",
-      "timestamp": 1797635052.0
-    },
-    {
       "title": "ChatGPT’s Skydive voice control is now on Windows",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
       "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at [&#8230;]",
@@ -118,42 +199,6 @@
       "source": "The Verge AI",
       "published": "2026-12-18T18:04:08-05:00",
       "timestamp": 1797635048.0
-    },
-    {
-      "title": "TinkerBench-AA: how well AI agents fine-tune off-the-shelf models",
-      "link": "https://artificialanalysis.ai/articles/tinkerbench-aa",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Fri, 18 Dec 2026 22:56:48 +0000",
-      "timestamp": 1797634608.0
-    },
-    {
-      "title": "Preview of Guidance on AI Chatbots and Suicide, Self-Harm, and Crisis Prevention [pdf]",
-      "link": "https://partnershiponai.org/wp-content/uploads/2026/12/Preview_Guidance_AI_Chatbots_Suicide_Self-Harm_Crisis_Prevention.pdf",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Fri, 18 Dec 2026 22:52:58 +0000",
-      "timestamp": 1797634378.0
-    },
-    {
-      "title": "Apple Caps Advanced Siri AI by Device, Nudges Users Toward Pricier iCloud+ Plans",
-      "link": "https://www.briefs.co/news/apple-caps-advanced-siri-ai-by-device-nudges-users-toward-pr/",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Fri, 18 Dec 2026 22:49:39 +0000",
-      "timestamp": 1797634179.0
-    },
-    {
-      "title": "State Attorneys General Sue to Halt AI R&D",
-      "link": "https://thezvi.substack.com/p/state-attorneys-general-sue-to-halt",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Fri, 18 Dec 2026 22:44:03 +0000",
-      "timestamp": 1797633843.0
     },
     {
       "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
@@ -165,33 +210,6 @@
       "timestamp": 1797633453.0
     },
     {
-      "title": "Reclaiming Our Freedom in the AI Era",
-      "link": "https://asimovaddendum.substack.com/p/reclaiming-our-freedom-in-the-ai",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Fri, 18 Dec 2026 22:30:40 +0000",
-      "timestamp": 1797633040.0
-    },
-    {
-      "title": "Evidence of distillation in AI models' outputs",
-      "link": "https://epoch.ai/publications/evidence-of-distillation",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Fri, 18 Dec 2026 22:29:05 +0000",
-      "timestamp": 1797632945.0
-    },
-    {
-      "title": "Youtubers using AI to generate videos",
-      "link": "https://news.ycombinator.com/item?id=50958206",
-      "summary": "Has anyone else noticed that big-name YouTube creators are taking an avatar of themselves and cloning their voice, then feeding AI a script and a few prompts to generate a whole video and drop it on their channel like they actually went out and filmed it? It's getting really bad in the fishing niche—a bunch of the big fishing channels have been doing this for awhile now.",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Fri, 18 Dec 2026 22:23:26 +0000",
-      "timestamp": 1797632606.0
-    },
-    {
       "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
       "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
       "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
@@ -199,24 +217,6 @@
       "source": "TechCrunch AI",
       "published": "Fri, 18 Dec 2026 22:19:44 +0000",
       "timestamp": 1797632384.0
-    },
-    {
-      "title": "The day mathematics changed: the AI crisis – Alain Goriely [video]",
-      "link": "https://www.youtube.com/watch?v=gnOr9TbViPk",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Fri, 18 Dec 2026 22:04:39 +0000",
-      "timestamp": 1797631479.0
-    },
-    {
-      "title": "Ask HN: What's the best $20/month AI plan out there?",
-      "link": "https://news.ycombinator.com/item?id=50957706",
-      "summary": "For personal use, I barely hit the usage limits on ChatGPT Plus ($20/month) plan for general productivity work. This Christmas I'll have more time for side projects and I'm curious if folks have a perspective on the best $20/month plan out there right now? People on Twitter/X seem to have unlimited budget and constantly oscillate between various providers AND also burst budget on tokens with OpenCode, OpenRouter, etc. for open models. ...for my situation, I just want to experiment with a few ideas. For context I have a large token budget at work and my daily driver is Opus 5.5, which seems to ",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Fri, 18 Dec 2026 21:39:36 +0000",
-      "timestamp": 1797629976.0
     },
     {
       "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
