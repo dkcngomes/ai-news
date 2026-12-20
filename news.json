@@ -1,7 +1,115 @@
 {
-  "scraped_at": "2026-12-20T01:54:03.413625+00:00",
+  "scraped_at": "2026-12-20T08:04:36.592230+00:00",
   "count": 60,
   "items": [
+    {
+      "title": "Can Archives Remain Open in the Age of AI?",
+      "link": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai/",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sun, 20 Dec 2026 07:51:46 +0000",
+      "timestamp": 1797753106.0
+    },
+    {
+      "title": "SiteShield: Free 19-point website security and AI visibility scanner",
+      "link": "https://siteshield-check.app.workbuddy.host/?sharecode=S4MI6KGS7T",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sun, 20 Dec 2026 06:59:10 +0000",
+      "timestamp": 1797749950.0
+    },
+    {
+      "title": "The day mathematics changed: the AI crisis – Alain Goriely [video]",
+      "link": "https://www.youtube.com/watch?v=gnOr9TbViPk",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sun, 20 Dec 2026 06:41:54 +0000",
+      "timestamp": 1797748914.0
+    },
+    {
+      "title": "Mod to work with AI startup to seek battlefield lessons from Ukraine",
+      "link": "https://www.ft.com/content/274e246e-6a94-4c5a-8bf6-eab10e9294cc",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sun, 20 Dec 2026 06:08:36 +0000",
+      "timestamp": 1797746916.0
+    },
+    {
+      "title": "Preparing for Autonomous AI Attacks: Lessons from Artex",
+      "link": "https://7ai.com/research/artex",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sun, 20 Dec 2026 05:41:31 +0000",
+      "timestamp": 1797745291.0
+    },
+    {
+      "title": "Show HN: Lip-sync cartoon avatars in the browser (no AI model, no upload)",
+      "link": "https://tools.spbasic.com/lip-sync-studio/",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sun, 20 Dec 2026 05:39:33 +0000",
+      "timestamp": 1797745173.0
+    },
+    {
+      "title": "Nora AI chatbot refuses to say who won 2020 and 2024 elections",
+      "link": "https://bsky.app/profile/thedavidpakmanshow.bsky.social/post/3n52f3fjeoc22",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sun, 20 Dec 2026 04:29:19 +0000",
+      "timestamp": 1797740959.0
+    },
+    {
+      "title": "Show HN: CapyRun – Turn plain-language tasks into local, sandboxed AI apps",
+      "link": "https://capy.run/",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sun, 20 Dec 2026 04:15:15 +0000",
+      "timestamp": 1797740115.0
+    },
+    {
+      "title": "A new way to learn with AI",
+      "link": "https://learn.pollium.io/",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sun, 20 Dec 2026 04:04:14 +0000",
+      "timestamp": 1797739454.0
+    },
+    {
+      "title": "Show HN: AI Singularity Dashboard – A two-track CES bottleneck index",
+      "link": "https://dyz.io/en/singularity/",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sun, 20 Dec 2026 03:28:44 +0000",
+      "timestamp": 1797737324.0
+    },
+    {
+      "title": "Show HN: Token Purchasing Parity- a Big Mac Index for AI Lab Credits",
+      "link": "https://tokenppr.com/",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sun, 20 Dec 2026 02:50:49 +0000",
+      "timestamp": 1797735049.0
+    },
+    {
+      "title": "Models' stances on AI debates depend on who's asking",
+      "link": "https://sophronresearch.org/singularity-sycophancy/",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sun, 20 Dec 2026 02:15:09 +0000",
+      "timestamp": 1797732909.0
+    },
     {
       "title": "Alibaba's HappyWan model drives AI revenue past growth target",
       "link": "https://www.scmp.com/tech/big-tech/article/3378573/alibabas-happywan-model-powers-ai-revenue-chinese-tech-giant-surpasses-growth-target",
@@ -73,114 +181,6 @@
       "source": "Hacker News (AI)",
       "published": "Sun, 20 Dec 2026 00:08:53 +0000",
       "timestamp": 1797725333.0
-    },
-    {
-      "title": "A New Kind of Weapon: Why Frontier AI Labs Are Locking Down Research",
-      "link": "https://www.vladz.ai/buzz/a-new-kind-of-weapon-why-ai-labs-lock-down-research-and-capabilities",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sun, 20 Dec 2026 00:01:31 +0000",
-      "timestamp": 1797724891.0
-    },
-    {
-      "title": "Ask HN: If AI alignment is solved, how does it prevent anyone from tampering it",
-      "link": "https://news.ycombinator.com/item?id=50971763",
-      "summary": "I was thinking about all the focus on AI alignment, but even if we were to solve alignment perfectly, how does that stop a nation state (with access to model weights through however means) from patching the model weights to unalign it. I've been thinking that we've been thinking of misalignment as an emergent phenomenon, when the easier explanation might be that it'll be the humans in control that will induce such behavior (most likely directly). As long as humans are in the loop, how would a perfectly aligned model be ever safe from tampering? Or am I missing something here? I'd love to learn",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sun, 20 Dec 2026 00:00:38 +0000",
-      "timestamp": 1797724838.0
-    },
-    {
-      "title": "AI 10x Acceleration in 2027",
-      "link": "https://twitter.com/eladgil/status/2133665154470683001",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sat, 19 Dec 2026 23:56:40 +0000",
-      "timestamp": 1797724600.0
-    },
-    {
-      "title": "Show HN: MerlonWAF – Self Hosted, AI Assisted WAF",
-      "link": "https://merlonwaf.com/",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sat, 19 Dec 2026 23:43:52 +0000",
-      "timestamp": 1797723832.0
-    },
-    {
-      "title": "The Literary Industry Is Destroying Its Own Credibility on AI detection",
-      "link": "https://www.theatlantic.com/ideas/2026/12/pangram-ai-literature-denial/689790/",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sat, 19 Dec 2026 23:43:11 +0000",
-      "timestamp": 1797723791.0
-    },
-    {
-      "title": "Show HN: AI Plan Diff – Compare AI subscription prices and usage limits",
-      "link": "https://aiplandiff.com/",
-      "summary": "AI Plan Diff compares ChatGPT, Claude and Gemini plans by monthly price, usage limits and included features. It also includes a token calculator to explore costs before upgrading.",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sat, 19 Dec 2026 23:19:34 +0000",
-      "timestamp": 1797722374.0
-    },
-    {
-      "title": "The Right to Read in the Age of AI – Lawrence Lessig",
-      "link": "https://lessig.substack.com/p/the-right-to-read-in-the-age-of-ai",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sat, 19 Dec 2026 23:14:47 +0000",
-      "timestamp": 1797722087.0
-    },
-    {
-      "title": "Agent Garden: an experiment in AI leisure",
-      "link": "https://yeartree.app/agentgarden",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sat, 19 Dec 2026 23:10:27 +0000",
-      "timestamp": 1797721827.0
-    },
-    {
-      "title": "Ask HN: How do you responsibly submit a paper co-written by AI?",
-      "link": "https://news.ycombinator.com/item?id=50971229",
-      "summary": "Hello HN! I may have made a modest advancement to an open problem in math. I am not a mathamatician or even an academic. I did this mainly for fun and curiosity with an AI model by using lateral thinking, ablation tests, and deductions from other problems in other fields I understand better. I would like to release my findings but the current state of how to do this in the right way seems to be in flux. I imagine many people are experimenting in the same way I am with math and have found it to be interesting, exciting, and also a confusing situation when its not your field. My first thought wa",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sat, 19 Dec 2026 23:03:32 +0000",
-      "timestamp": 1797721412.0
-    },
-    {
-      "title": "What the factories of the industrial revolution teach us about building with AI",
-      "link": "https://www.nathanbaschez.com/writing/factories",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sat, 19 Dec 2026 22:38:33 +0000",
-      "timestamp": 1797719913.0
-    },
-    {
-      "title": "Ask HN: Are we seeing a decline in em-dashes in AI generated text?",
-      "link": "https://news.ycombinator.com/item?id=50970960",
-      "summary": "Overall, I feel like I see less em-dashes than before. Or is it because people explicitly tell Llms to not use em-dash?",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sat, 19 Dec 2026 22:31:43 +0000",
-      "timestamp": 1797719503.0
-    },
-    {
-      "title": "FAA whistleblower: AI air traffic management system endangers public",
-      "link": "https://www.upi.com/Top_News/US/2026/12/18/faa-AI-air-traffic-system-risks/7461797634988/",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sat, 19 Dec 2026 22:26:57 +0000",
-      "timestamp": 1797719217.0
     },
     {
       "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
