@@ -1,7 +1,160 @@
 {
-  "scraped_at": "2026-12-19T23:02:22.111051+00:00",
+  "scraped_at": "2026-12-20T01:54:03.413625+00:00",
   "count": 60,
   "items": [
+    {
+      "title": "Alibaba's HappyWan model drives AI revenue past growth target",
+      "link": "https://www.scmp.com/tech/big-tech/article/3378573/alibabas-happywan-model-powers-ai-revenue-chinese-tech-giant-surpasses-growth-target",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sun, 20 Dec 2026 01:28:24 +0000",
+      "timestamp": 1797730104.0
+    },
+    {
+      "title": "AI observability vs. evals: Why you need both (with real examples)",
+      "link": "https://posthog.com/blog/ai-observability-vs-ai-evals",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sun, 20 Dec 2026 01:26:10 +0000",
+      "timestamp": 1797729970.0
+    },
+    {
+      "title": "His exam results sparked suspicions of AI cheating then he was found dead",
+      "link": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sun, 20 Dec 2026 01:07:34 +0000",
+      "timestamp": 1797728854.0
+    },
+    {
+      "title": "Firm plans to turn 347 self-storage sites to tiny AI data centers with Microsoft",
+      "link": "https://www.tomshardware.com/tech-industry/data-centers/firm-plans-to-turn-self-storage-sites-into-tiny-ai-data-centers-with-microsoft-partnership-residents-protest-proposed-sites-as-developer-says-projects-are-solely-for-that-local-community",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sun, 20 Dec 2026 01:03:22 +0000",
+      "timestamp": 1797728602.0
+    },
+    {
+      "title": "Malware Iran Used on US Water Utilities Was Disruptive, Simple, Likely AI-Coded",
+      "link": "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sun, 20 Dec 2026 00:25:05 +0000",
+      "timestamp": 1797726305.0
+    },
+    {
+      "title": "Meta bringing in AI token budgets for employees as it tries to rein in costs",
+      "link": "https://www.techradar.com/pro/meta-is-bringing-in-ai-token-budgets-for-its-employees-as-it-tries-to-rein-in-huge-costs",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sun, 20 Dec 2026 00:22:49 +0000",
+      "timestamp": 1797726169.0
+    },
+    {
+      "title": "China leaps ahead with AI-powered sewage treatment",
+      "link": "https://www.ft.com/content/4f040c0a-2a59-4518-9dad-fa556d015471",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sun, 20 Dec 2026 00:20:09 +0000",
+      "timestamp": 1797726009.0
+    },
+    {
+      "title": "Whistleblower warns FAA's 'hasty' rollout of AI tool puts flying public at risk",
+      "link": "https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sun, 20 Dec 2026 00:08:53 +0000",
+      "timestamp": 1797725333.0
+    },
+    {
+      "title": "A New Kind of Weapon: Why Frontier AI Labs Are Locking Down Research",
+      "link": "https://www.vladz.ai/buzz/a-new-kind-of-weapon-why-ai-labs-lock-down-research-and-capabilities",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sun, 20 Dec 2026 00:01:31 +0000",
+      "timestamp": 1797724891.0
+    },
+    {
+      "title": "Ask HN: If AI alignment is solved, how does it prevent anyone from tampering it",
+      "link": "https://news.ycombinator.com/item?id=50971763",
+      "summary": "I was thinking about all the focus on AI alignment, but even if we were to solve alignment perfectly, how does that stop a nation state (with access to model weights through however means) from patching the model weights to unalign it. I've been thinking that we've been thinking of misalignment as an emergent phenomenon, when the easier explanation might be that it'll be the humans in control that will induce such behavior (most likely directly). As long as humans are in the loop, how would a perfectly aligned model be ever safe from tampering? Or am I missing something here? I'd love to learn",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sun, 20 Dec 2026 00:00:38 +0000",
+      "timestamp": 1797724838.0
+    },
+    {
+      "title": "AI 10x Acceleration in 2027",
+      "link": "https://twitter.com/eladgil/status/2133665154470683001",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sat, 19 Dec 2026 23:56:40 +0000",
+      "timestamp": 1797724600.0
+    },
+    {
+      "title": "Show HN: MerlonWAF – Self Hosted, AI Assisted WAF",
+      "link": "https://merlonwaf.com/",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sat, 19 Dec 2026 23:43:52 +0000",
+      "timestamp": 1797723832.0
+    },
+    {
+      "title": "The Literary Industry Is Destroying Its Own Credibility on AI detection",
+      "link": "https://www.theatlantic.com/ideas/2026/12/pangram-ai-literature-denial/689790/",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sat, 19 Dec 2026 23:43:11 +0000",
+      "timestamp": 1797723791.0
+    },
+    {
+      "title": "Show HN: AI Plan Diff – Compare AI subscription prices and usage limits",
+      "link": "https://aiplandiff.com/",
+      "summary": "AI Plan Diff compares ChatGPT, Claude and Gemini plans by monthly price, usage limits and included features. It also includes a token calculator to explore costs before upgrading.",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sat, 19 Dec 2026 23:19:34 +0000",
+      "timestamp": 1797722374.0
+    },
+    {
+      "title": "The Right to Read in the Age of AI – Lawrence Lessig",
+      "link": "https://lessig.substack.com/p/the-right-to-read-in-the-age-of-ai",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sat, 19 Dec 2026 23:14:47 +0000",
+      "timestamp": 1797722087.0
+    },
+    {
+      "title": "Agent Garden: an experiment in AI leisure",
+      "link": "https://yeartree.app/agentgarden",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sat, 19 Dec 2026 23:10:27 +0000",
+      "timestamp": 1797721827.0
+    },
+    {
+      "title": "Ask HN: How do you responsibly submit a paper co-written by AI?",
+      "link": "https://news.ycombinator.com/item?id=50971229",
+      "summary": "Hello HN! I may have made a modest advancement to an open problem in math. I am not a mathamatician or even an academic. I did this mainly for fun and curiosity with an AI model by using lateral thinking, ablation tests, and deductions from other problems in other fields I understand better. I would like to release my findings but the current state of how to do this in the right way seems to be in flux. I imagine many people are experimenting in the same way I am with math and have found it to be interesting, exciting, and also a confusing situation when its not your field. My first thought wa",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sat, 19 Dec 2026 23:03:32 +0000",
+      "timestamp": 1797721412.0
+    },
     {
       "title": "What the factories of the industrial revolution teach us about building with AI",
       "link": "https://www.nathanbaschez.com/writing/factories",
@@ -30,78 +183,6 @@
       "timestamp": 1797719217.0
     },
     {
-      "title": "It's Déjà Vu All over Again: The Parallels of AI and Globalization",
-      "link": "https://www.cfr.org/articles/its-deja-vu-all-over-again-the-parallels-of-ai-and-globalization",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sat, 19 Dec 2026 22:22:00 +0000",
-      "timestamp": 1797718920.0
-    },
-    {
-      "title": "Why AI Memory Should Keep Agent History Instead of Summarizing It Away",
-      "link": "https://memgraph.com/blog/why-ai-memory-should-keep-agent-history",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sat, 19 Dec 2026 22:07:20 +0000",
-      "timestamp": 1797718040.0
-    },
-    {
-      "title": "Improve HN: Hide all AI-related posts (including this one)",
-      "link": "https://news.ycombinator.com/item?id=50970720",
-      "summary": "I've been reading HN since around 2009 and watched it survive numerous epochs, this one is obviously very different. Accordingly, quality has fallen off a cliff in a seemingly structural way. Everything epoch-relevant is being posted and ends up on the front page, regardless of whether it is genuinely novel, and each of these posts acts like a magnet for the least perceptive, most mundane commentary imaginable. It's not that these stories don't have some informative value, but they consistently attract a huge amount of noise that detracts hugely from the general experience associated with read",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sat, 19 Dec 2026 22:07:12 +0000",
-      "timestamp": 1797718032.0
-    },
-    {
-      "title": "Don't let Anthropic's fear drive us into a government-enforced AI oligopoly",
-      "link": "https://jacob.gold/posts/dont-let-fear-drive-us-into-a-government-enforced-ai-oligopoly/",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sat, 19 Dec 2026 21:58:28 +0000",
-      "timestamp": 1797717508.0
-    },
-    {
-      "title": "Human babies are better than AI at learning language",
-      "link": "https://theconversation.com/human-babies-are-better-than-ai-at-learning-language-297507",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sat, 19 Dec 2026 21:40:42 +0000",
-      "timestamp": 1797716442.0
-    },
-    {
-      "title": "Show HN: I gave 9 AI models the same prompts to compose with my synth engine",
-      "link": "https://jwaschkau.github.io/music-demo/",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sat, 19 Dec 2026 21:38:58 +0000",
-      "timestamp": 1797716338.0
-    },
-    {
-      "title": "Cancel Claude and Keep AI Research Open",
-      "link": "https://dumpclaude.com/",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sat, 19 Dec 2026 21:29:21 +0000",
-      "timestamp": 1797715761.0
-    },
-    {
-      "title": "Is the AI Takeover Just Six Months Away? Apocalyptic Turn of Events in 2027",
-      "link": "https://www.theatlantic.com/technology/2026/12/last-normal-year-ai-2027/689809/",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sat, 19 Dec 2026 20:44:33 +0000",
-      "timestamp": 1797713073.0
-    },
-    {
       "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
       "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
       "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
@@ -111,42 +192,6 @@
       "timestamp": 1797713008.0
     },
     {
-      "title": "How I make AI doomscroll for me",
-      "link": "https://antonioferrara.me/posts/ai-doomscroll/",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sat, 19 Dec 2026 20:26:26 +0000",
-      "timestamp": 1797711986.0
-    },
-    {
-      "title": "UW Nobel laureate David Baker apologizes as AI review flags papers",
-      "link": "https://www.seattletimes.com/seattle-news/uw-nobel-laureate-david-baker-apologizes-as-ai-review-flags-papers/",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sat, 19 Dec 2026 20:24:35 +0000",
-      "timestamp": 1797711875.0
-    },
-    {
-      "title": "Show HN: VeriLine – SoC Approval and LLM gateway attestation for AI code",
-      "link": "https://veriline.org",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sat, 19 Dec 2026 20:13:15 +0000",
-      "timestamp": 1797711195.0
-    },
-    {
-      "title": "US cyber insurance claims hit record after surge in AI-powered attacks",
-      "link": "https://www.ft.com/content/8989a867-f6e7-4f23-bc87-8c1588f3ee94",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sat, 19 Dec 2026 20:12:11 +0000",
-      "timestamp": 1797711131.0
-    },
-    {
       "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
       "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
       "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
@@ -154,51 +199,6 @@
       "source": "TechCrunch AI",
       "published": "Sat, 19 Dec 2026 20:05:57 +0000",
       "timestamp": 1797710757.0
-    },
-    {
-      "title": "Young people fear AI taking their jobs. Mounting evidence suggests they're right",
-      "link": "https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sat, 19 Dec 2026 20:04:52 +0000",
-      "timestamp": 1797710692.0
-    },
-    {
-      "title": "Ask HN: How much has AI improved your work over the past 6 months?",
-      "link": "https://twitter.com/heymakio/status/2134046130199826696",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sat, 19 Dec 2026 20:04:38 +0000",
-      "timestamp": 1797710678.0
-    },
-    {
-      "title": "We're Seeing a Desire for National AI Regulation",
-      "link": "https://www.wsj.com/tech/ai/big-tech-ai-regulation-congress-0904c927",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sat, 19 Dec 2026 20:02:47 +0000",
-      "timestamp": 1797710567.0
-    },
-    {
-      "title": "Anthropic debates whether AI chatbot might deserve rights",
-      "link": "https://www.ft.com/content/162b3a6b-db18-4194-8e7f-29e41be50ebd",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sat, 19 Dec 2026 20:01:54 +0000",
-      "timestamp": 1797710514.0
-    },
-    {
-      "title": "Iterating with AI in Product Development",
-      "link": "https://boliv.substack.com/p/iterating-with-ai-in-product-development",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sat, 19 Dec 2026 19:56:42 +0000",
-      "timestamp": 1797710202.0
     },
     {
       "title": "The year AI got better, and the backlash got worse",
