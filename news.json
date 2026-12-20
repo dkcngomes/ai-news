@@ -1,186 +1,24 @@
 {
-  "scraped_at": "2026-12-20T08:04:36.592230+00:00",
-  "count": 60,
+  "scraped_at": "2026-12-20T14:30:28.227521+00:00",
+  "count": 40,
   "items": [
     {
-      "title": "Can Archives Remain Open in the Age of AI?",
-      "link": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai/",
-      "summary": "",
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually [&#8230;]",
       "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sun, 20 Dec 2026 07:51:46 +0000",
-      "timestamp": 1797753106.0
+      "source": "The Verge AI",
+      "published": "2026-12-20T06:59:15-05:00",
+      "timestamp": 1797767955.0
     },
     {
-      "title": "SiteShield: Free 19-point website security and AI visibility scanner",
-      "link": "https://siteshield-check.app.workbuddy.host/?sharecode=S4MI6KGS7T",
-      "summary": "",
+      "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
+      "link": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
+      "summary": "OpenAI’s desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens. It’s scary fast and got me $20 off.",
       "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sun, 20 Dec 2026 06:59:10 +0000",
-      "timestamp": 1797749950.0
-    },
-    {
-      "title": "The day mathematics changed: the AI crisis – Alain Goriely [video]",
-      "link": "https://www.youtube.com/watch?v=gnOr9TbViPk",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sun, 20 Dec 2026 06:41:54 +0000",
-      "timestamp": 1797748914.0
-    },
-    {
-      "title": "Mod to work with AI startup to seek battlefield lessons from Ukraine",
-      "link": "https://www.ft.com/content/274e246e-6a94-4c5a-8bf6-eab10e9294cc",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sun, 20 Dec 2026 06:08:36 +0000",
-      "timestamp": 1797746916.0
-    },
-    {
-      "title": "Preparing for Autonomous AI Attacks: Lessons from Artex",
-      "link": "https://7ai.com/research/artex",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sun, 20 Dec 2026 05:41:31 +0000",
-      "timestamp": 1797745291.0
-    },
-    {
-      "title": "Show HN: Lip-sync cartoon avatars in the browser (no AI model, no upload)",
-      "link": "https://tools.spbasic.com/lip-sync-studio/",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sun, 20 Dec 2026 05:39:33 +0000",
-      "timestamp": 1797745173.0
-    },
-    {
-      "title": "Nora AI chatbot refuses to say who won 2020 and 2024 elections",
-      "link": "https://bsky.app/profile/thedavidpakmanshow.bsky.social/post/3n52f3fjeoc22",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sun, 20 Dec 2026 04:29:19 +0000",
-      "timestamp": 1797740959.0
-    },
-    {
-      "title": "Show HN: CapyRun – Turn plain-language tasks into local, sandboxed AI apps",
-      "link": "https://capy.run/",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sun, 20 Dec 2026 04:15:15 +0000",
-      "timestamp": 1797740115.0
-    },
-    {
-      "title": "A new way to learn with AI",
-      "link": "https://learn.pollium.io/",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sun, 20 Dec 2026 04:04:14 +0000",
-      "timestamp": 1797739454.0
-    },
-    {
-      "title": "Show HN: AI Singularity Dashboard – A two-track CES bottleneck index",
-      "link": "https://dyz.io/en/singularity/",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sun, 20 Dec 2026 03:28:44 +0000",
-      "timestamp": 1797737324.0
-    },
-    {
-      "title": "Show HN: Token Purchasing Parity- a Big Mac Index for AI Lab Credits",
-      "link": "https://tokenppr.com/",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sun, 20 Dec 2026 02:50:49 +0000",
-      "timestamp": 1797735049.0
-    },
-    {
-      "title": "Models' stances on AI debates depend on who's asking",
-      "link": "https://sophronresearch.org/singularity-sycophancy/",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sun, 20 Dec 2026 02:15:09 +0000",
-      "timestamp": 1797732909.0
-    },
-    {
-      "title": "Alibaba's HappyWan model drives AI revenue past growth target",
-      "link": "https://www.scmp.com/tech/big-tech/article/3378573/alibabas-happywan-model-powers-ai-revenue-chinese-tech-giant-surpasses-growth-target",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sun, 20 Dec 2026 01:28:24 +0000",
-      "timestamp": 1797730104.0
-    },
-    {
-      "title": "AI observability vs. evals: Why you need both (with real examples)",
-      "link": "https://posthog.com/blog/ai-observability-vs-ai-evals",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sun, 20 Dec 2026 01:26:10 +0000",
-      "timestamp": 1797729970.0
-    },
-    {
-      "title": "His exam results sparked suspicions of AI cheating then he was found dead",
-      "link": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sun, 20 Dec 2026 01:07:34 +0000",
-      "timestamp": 1797728854.0
-    },
-    {
-      "title": "Firm plans to turn 347 self-storage sites to tiny AI data centers with Microsoft",
-      "link": "https://www.tomshardware.com/tech-industry/data-centers/firm-plans-to-turn-self-storage-sites-into-tiny-ai-data-centers-with-microsoft-partnership-residents-protest-proposed-sites-as-developer-says-projects-are-solely-for-that-local-community",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sun, 20 Dec 2026 01:03:22 +0000",
-      "timestamp": 1797728602.0
-    },
-    {
-      "title": "Malware Iran Used on US Water Utilities Was Disruptive, Simple, Likely AI-Coded",
-      "link": "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sun, 20 Dec 2026 00:25:05 +0000",
-      "timestamp": 1797726305.0
-    },
-    {
-      "title": "Meta bringing in AI token budgets for employees as it tries to rein in costs",
-      "link": "https://www.techradar.com/pro/meta-is-bringing-in-ai-token-budgets-for-its-employees-as-it-tries-to-rein-in-huge-costs",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sun, 20 Dec 2026 00:22:49 +0000",
-      "timestamp": 1797726169.0
-    },
-    {
-      "title": "China leaps ahead with AI-powered sewage treatment",
-      "link": "https://www.ft.com/content/4f040c0a-2a59-4518-9dad-fa556d015471",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sun, 20 Dec 2026 00:20:09 +0000",
-      "timestamp": 1797726009.0
-    },
-    {
-      "title": "Whistleblower warns FAA's 'hasty' rollout of AI tool puts flying public at risk",
-      "link": "https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sun, 20 Dec 2026 00:08:53 +0000",
-      "timestamp": 1797725333.0
+      "source": "Wired AI",
+      "published": "Sun, 20 Dec 2026 10:30:00 +0000",
+      "timestamp": 1797762600.0
     },
     {
       "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
@@ -471,15 +309,6 @@
       "timestamp": 1797531369.0
     },
     {
-      "title": "You can use Claude to dictate text in other apps and websites now",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
-      "summary": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick write in Claude's settings, you can click a text field in [&#8230;]",
-      "image": null,
-      "source": "The Verge AI",
-      "published": "2026-12-17T13:12:25-05:00",
-      "timestamp": 1797531145.0
-    },
-    {
       "title": "Lovable now lets you vibe-code native iOS and Android apps",
       "link": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
       "summary": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
@@ -521,15 +350,6 @@
       "summary": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
       "image": null,
       "source": "TechCrunch AI",
-      "published": "Thu, 17 Dec 2026 17:00:00 +0000",
-      "timestamp": 1797526800.0
-    },
-    {
-      "title": "Anthropic Wants to Solve Biology. It Needs Scientists’ Help",
-      "link": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
-      "summary": "A new program offers up to $100 million for scientists to pursue biology conjectures generated by Claude. But not everyone is excited about AI systems setting research priorities.",
-      "image": null,
-      "source": "Wired AI",
       "published": "Thu, 17 Dec 2026 17:00:00 +0000",
       "timestamp": 1797526800.0
     },
