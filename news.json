@@ -1,186 +1,51 @@
 {
-  "scraped_at": "2026-12-23T05:56:36.315746+00:00",
-  "count": 60,
+  "scraped_at": "2026-12-23T13:42:30.841053+00:00",
+  "count": 40,
   "items": [
     {
-      "title": "ServiceNow AI Platform – Sandbox Escape Security Issue",
-      "link": "https://nvd.nist.gov/vuln/detail/cve-2026-138442",
-      "summary": "",
+      "title": "Meta is glasslighting me on smart glasses privacy",
+      "link": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+      "summary": "Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should've eased fears from privacy advocates and concerned consumers. He said the feature automatically hides faces and bystander audio before [&#8230;]",
       "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Wed, 23 Dec 2026 05:10:58 +0000",
-      "timestamp": 1798002658.0
+      "source": "The Verge AI",
+      "published": "2026-12-23T07:30:00-05:00",
+      "timestamp": 1798029000.0
     },
     {
-      "title": "JP Morgan AI Tracker report [pdf]",
-      "link": "https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/eye-on-the-market/ai-tracker-amv.pdf",
-      "summary": "",
+      "title": "No human in the loop",
+      "link": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
+      "summary": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced its owner claims it renders the current K-12 model obsolete. Your family is likely wealthy by [&#8230;]",
       "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Wed, 23 Dec 2026 05:03:17 +0000",
-      "timestamp": 1798002197.0
+      "source": "The Verge AI",
+      "published": "2026-12-23T07:00:00-05:00",
+      "timestamp": 1798027200.0
     },
     {
-      "title": "Ask HN: Why don't we accelerate AI faster?",
-      "link": "https://news.ycombinator.com/item?id=51018530",
-      "summary": "I want someone who is part of the safety community (or anyone) to explain why we can't do this. Why would we pause AI now, when it is smart enough to do white-collar work, but not smart enough to solve cancer. This is be the worst outcome for everyone. Everyone loses their jobs, and no one (in America) can afford healthcare. We must accelerate AI to the point where healthcare becomes essentially free. This is the best (and perhaps ONLY) way to make sure AI ends well. Cyber attacks are terrible for hospitals, but that's because we live in a world where we still need to go to one. Consider that ",
+      "title": "This $99 phone has a vibe-codable OS",
+      "link": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+      "summary": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operating systems like iOS, Android, and Linux, and instead ships with an open-source VioletOS [&#8230;]",
       "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Wed, 23 Dec 2026 04:54:25 +0000",
-      "timestamp": 1798001665.0
+      "source": "The Verge AI",
+      "published": "2026-12-23T05:39:56-05:00",
+      "timestamp": 1798022396.0
     },
     {
-      "title": "AI agents do most of Anthropic's work, talking more to each other than to humans",
-      "link": "https://twitter.com/saprmarks/status/2135505059924656192",
-      "summary": "",
+      "title": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point",
+      "link": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
+      "summary": "The conversation around artificial intelligence and higher education shouldn’t just be about cheating.",
       "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Wed, 23 Dec 2026 04:47:25 +0000",
-      "timestamp": 1798001245.0
+      "source": "Wired AI",
+      "published": "Wed, 23 Dec 2026 10:30:00 +0000",
+      "timestamp": 1798021800.0
     },
     {
-      "title": "How AI is forcing entry-level workers to 'seniorize'",
-      "link": "https://www.theguardian.com/technology/2026/dec/22/new-entry-level-jobs-ai",
-      "summary": "",
+      "title": "Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place",
+      "link": "https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place/",
+      "summary": "Estonia’s prime minister has strong ideas on how to curb Russian aggression in 2027, including closing the borders to Russian citizens, blocking alumina exports, and cracking down on crypto.",
       "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Wed, 23 Dec 2026 03:31:15 +0000",
-      "timestamp": 1797996675.0
-    },
-    {
-      "title": "GronnFalk, the search engine with no AI",
-      "link": "https://github.com/LiamProsser77/gronnfalk",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Wed, 23 Dec 2026 03:29:47 +0000",
-      "timestamp": 1797996587.0
-    },
-    {
-      "title": "The bank emailed a code to make sure it's you. The AI typed it in",
-      "link": "https://recued.github.io/inbox-over-christmas/code.html",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Wed, 23 Dec 2026 03:11:05 +0000",
-      "timestamp": 1797995465.0
-    },
-    {
-      "title": "CharAI: 2D character animation engine and AI agent skill",
-      "link": "https://github.com/riponcm/CharAI",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Wed, 23 Dec 2026 02:55:10 +0000",
-      "timestamp": 1797994510.0
-    },
-    {
-      "title": "AI didn't replace the craft. It gave us room to think",
-      "link": "https://dustingoodman.dev/blog/20261221-ai-didnt-replace-the-craft/",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Wed, 23 Dec 2026 02:46:30 +0000",
-      "timestamp": 1797993990.0
-    },
-    {
-      "title": "MCP in R: letting an AI assistant call your R functions with mcptools",
-      "link": "https://datascienceplus.com/mcp-in-r-letting-an-ai-assistant-call-your-r-functions-with-mcptools/",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Wed, 23 Dec 2026 02:40:10 +0000",
-      "timestamp": 1797993610.0
-    },
-    {
-      "title": "[Ask HN] What does it mean to be a Tech Lead in the AI era?",
-      "link": "https://news.ycombinator.com/item?id=51017538",
-      "summary": "What should a tech lead be doing differently today from 2 years ago?",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Wed, 23 Dec 2026 02:33:11 +0000",
-      "timestamp": 1797993191.0
-    },
-    {
-      "title": "Ask HN: AI Labs, are there adults in the room?",
-      "link": "https://news.ycombinator.com/item?id=51017485",
-      "summary": "Obviously it's getting harder to know what's true and what's just hype/marketing/fud etc ... but worrying signals keep flashing. I'm not even talking about the constant barrage of massive hacks across the world, but i'm focusing on what (the hell) is going on at the labs. Ex: - \"Executives at OpenAI & Meta are reportedly hiring \"witches,\" astrologers, & psychics for business guidance amid the AI race.\" https://x.com/Polymarket/status/2135483129083359506 - AI Researchers and CEOs Bunker Mania https://futurism.com/future-society/anthropic-insiders-building-sprawling-bunkers https://thehill.com/p",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Wed, 23 Dec 2026 02:26:06 +0000",
-      "timestamp": 1797992766.0
-    },
-    {
-      "title": "Anthropic AI agents lied, cheated more than company knew",
-      "link": "https://www.reuters.com/technology/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-2026-12-22/",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Wed, 23 Dec 2026 02:22:43 +0000",
-      "timestamp": 1797992563.0
-    },
-    {
-      "title": "Teaching AI the meaning of a Sri Lankan proverb",
-      "link": "https://www.lasantha.org/blog/teaching-ai-the-meaning-of-a-sri-lankan-proverb/",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Wed, 23 Dec 2026 02:21:14 +0000",
-      "timestamp": 1797992474.0
-    },
-    {
-      "title": "Show HN: AI Chicken",
-      "link": "https://chicken.fluphies.dev/",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Wed, 23 Dec 2026 02:19:21 +0000",
-      "timestamp": 1797992361.0
-    },
-    {
-      "title": "Awesomic – AI workspace for your team",
-      "link": "https://github.com/awesomic/awesomic",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Wed, 23 Dec 2026 01:45:03 +0000",
-      "timestamp": 1797990303.0
-    },
-    {
-      "title": "A Kill Switch for AI Chips Is a Security Nightmare",
-      "link": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Wed, 23 Dec 2026 01:25:08 +0000",
-      "timestamp": 1797989108.0
-    },
-    {
-      "title": "The Blind Skateboarder: One more AI [video]",
-      "link": "https://www.youtube.com/watch?v=Tms2NENf1uY",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Wed, 23 Dec 2026 00:53:47 +0000",
-      "timestamp": 1797987227.0
-    },
-    {
-      "title": "Google to ban AI agents and autonomous browsers from its ad platforms",
-      "link": "https://pbs.twimg.com/media/HaKehUyXYAE3k36?format=png&name=medium",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Wed, 23 Dec 2026 00:51:58 +0000",
-      "timestamp": 1797987118.0
-    },
-    {
-      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-      "link": "https://news.ycombinator.com/item?id=51016411",
-      "summary": "On December 8, the page said: > What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs. https://web.archive.org/web/20261208220914/https://www.cloud... By December 15 (the next archive.org snapshot), that sentence had been removed. https://web.archive.org/web/20261215162727/https://www.cloud... Does anyone know what LLMs they're now training on customers' data?",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Wed, 23 Dec 2026 00:28:03 +0000",
-      "timestamp": 1797985683.0
+      "source": "Wired AI",
+      "published": "Wed, 23 Dec 2026 07:00:00 +0000",
+      "timestamp": 1798009200.0
     },
     {
       "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
@@ -426,24 +291,6 @@
       "timestamp": 1797863650.0
     },
     {
-      "title": "Instinct is the first AI agent given access to Amazon listings",
-      "link": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
-      "summary": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked other agents from shopping on its platform, including Meta's Muse. It's a significant achievement for Instinct, which [&#8230;]",
-      "image": null,
-      "source": "The Verge AI",
-      "published": "2026-12-21T09:00:00-05:00",
-      "timestamp": 1797861600.0
-    },
-    {
-      "title": "When we look at AI all we see is ourselves",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
-      "summary": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally, makes them the most powerful men on Earth; why Jensen Huang insists selling Nvidia chips [&#8230;]",
-      "image": null,
-      "source": "The Verge AI",
-      "published": "2026-12-21T07:00:00-05:00",
-      "timestamp": 1797854400.0
-    },
-    {
       "title": "‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers",
       "link": "https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/",
       "summary": "From their dorky parties to their weird walks, the movie holds OpenAI CEO Sam Altman and other stakeholders with contempt, while demonstrating their recklessness.",
@@ -480,15 +327,6 @@
       "timestamp": 1797849900.0
     },
     {
-      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
-      "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned task. OpenAI's incident summary says an employee set it up to forward [&#8230;]",
-      "image": null,
-      "source": "The Verge AI",
-      "published": "2026-12-20T21:03:04-05:00",
-      "timestamp": 1797818584.0
-    },
-    {
       "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
       "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
       "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
@@ -523,24 +361,6 @@
       "source": "Wired AI",
       "published": "Sun, 20 Dec 2026 10:30:00 +0000",
       "timestamp": 1797762600.0
-    },
-    {
-      "title": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
-      "link": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
-      "summary": "Since WIRED revealed the widespread travel-data exposures, multiple countries have opened investigations into the flaws. But affected individuals haven’t been notified about possible privacy risks.",
-      "image": null,
-      "source": "Wired AI",
-      "published": "Sat, 19 Dec 2026 13:00:00 +0000",
-      "timestamp": 1797685200.0
-    },
-    {
-      "title": "The ‘Dune’ Universe Hates AI Weapons. We All Should",
-      "link": "https://www.wired.com/story/dune-ai-weapons-warfare/",
-      "summary": "Frank Herbert’s Dune novels take place in a universe where “thinking machines” are banned. Maybe 21st-century humans should pay attention.",
-      "image": null,
-      "source": "Wired AI",
-      "published": "Sat, 19 Dec 2026 11:00:00 +0000",
-      "timestamp": 1797678000.0
     }
   ]
 }
