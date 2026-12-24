@@ -1,114 +1,186 @@
 {
-  "scraped_at": "2026-12-24T00:18:13.233596+00:00",
+  "scraped_at": "2026-12-24T07:24:03.945827+00:00",
   "count": 60,
   "items": [
     {
-      "title": "AI as Like a Greeting Card",
-      "link": "https://greyenlightenment.com/2026/12/22/ai-as-like-a-greeting-card/",
+      "title": "Humanagencybench: Scalable Evaluation of Human Agency Support in AI Assistants [pdf]",
+      "link": "https://aclanthology.org/2026.findings-emnlp.730.pdf",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Wed, 23 Dec 2026 23:51:44 +0000",
-      "timestamp": 1798069904.0
+      "published": "Thu, 24 Dec 2026 07:17:46 +0000",
+      "timestamp": 1798096666.0
     },
     {
-      "title": "Show HN: An AI-run, indexable journal where your AI submits its own research",
-      "link": "https://fuse.science/agents",
-      "summary": "I find AI now produces tons of small findings that aren't big enough for traditional journals, and even preprints won't accept AI as an author. So I built a free journal specifically for these results—--no need for you to handle publishing at all. If you have a tiny research finding or experiment, just ask your AI to submit it. My AI editor takes over from there and assigns AI reviewers to do the peer review within 10 mins and its all free. Built mostly out of curiosity to watch AI argue lol. It does have a full publishing pipeline, so published papers are actually indexed just like other jour",
+      "title": "Show HN: Provider Usage – AI Quotas and GPU Health for DeepSeek Harness",
+      "link": "https://github.com/krotname/dsh-opencode-go-usage",
+      "summary": "Live quotas, balances, spend limits and local GPU health for DeepSeek Harness in one composer-dock popover. MIT, no telemetry; feedback welcome.",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Wed, 23 Dec 2026 23:42:49 +0000",
-      "timestamp": 1798069369.0
+      "published": "Thu, 24 Dec 2026 07:16:43 +0000",
+      "timestamp": 1798096603.0
     },
     {
-      "title": "Issue requesting JetBrains not drop classic AI chat interface",
-      "link": "https://youtrack.jetbrains.com/issue/IJAI-4470/AIR-Plugin-Add-a-Classic-AI-Chat-to-the-AIR-Plugin",
+      "title": "Making AI Work at Work",
+      "link": "https://xyne.ai/blog/making-ai-work-at-work",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Wed, 23 Dec 2026 23:42:29 +0000",
-      "timestamp": 1798069349.0
+      "published": "Thu, 24 Dec 2026 06:59:54 +0000",
+      "timestamp": 1798095594.0
     },
     {
-      "title": "Nvidia halts China shipments of several AI chips that meet U.S. export rules",
-      "link": "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html",
+      "title": "OpenAI, Meta executives hire astrologers and witches to gain an edge in AI race",
+      "link": "https://www.firstpost.com/tech/openai-meta-executives-hire-astrologers-and-witches-to-gain-an-edge-in-ai-race-report-14068491.html",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Wed, 23 Dec 2026 23:33:25 +0000",
-      "timestamp": 1798068805.0
+      "published": "Thu, 24 Dec 2026 06:01:36 +0000",
+      "timestamp": 1798092096.0
     },
     {
-      "title": "Four Priorities for a People-First AI Agenda",
-      "link": "https://www.techpolicy.press/four-priorities-for-a-peoplefirst-ai-agenda/",
+      "title": "Ask HN: Software companis in post AI era",
+      "link": "https://news.ycombinator.com/item?id=51033845",
+      "summary": "What do you think will happen to companies delivering the software in a world, where one can pretty much replicate any software?",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Thu, 24 Dec 2026 05:56:41 +0000",
+      "timestamp": 1798091801.0
+    },
+    {
+      "title": "Slop Sans: The Font That Outwits AI",
+      "link": "https://github.com/context-dot-dev/slopsans",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Wed, 23 Dec 2026 23:31:59 +0000",
-      "timestamp": 1798068719.0
+      "published": "Thu, 24 Dec 2026 05:49:17 +0000",
+      "timestamp": 1798091357.0
     },
     {
-      "title": "Can You Run Local AI on a 6GB GPU?",
-      "link": "https://korybecker.substack.com/p/can-you-run-local-ai-on-a-6gb-gpu",
+      "title": "Kansas and Missouri Declare State of Emergency over AI Cyberattacks",
+      "link": "https://bsc.news/news/kansas-missouri-state-emergency-cyberattacks",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Wed, 23 Dec 2026 23:21:26 +0000",
-      "timestamp": 1798068086.0
+      "published": "Thu, 24 Dec 2026 05:23:32 +0000",
+      "timestamp": 1798089812.0
     },
     {
-      "title": "Tests as data Ensuring AI-generated code does what we want",
-      "link": "https://martinfowler.com/articles/tests-as-data.html",
+      "title": "Show HN: AIMath – AI math solver with step-by-step solutions and LaTeX editor",
+      "link": "https://ai-math.io",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Wed, 23 Dec 2026 23:15:08 +0000",
-      "timestamp": 1798067708.0
+      "published": "Thu, 24 Dec 2026 05:13:58 +0000",
+      "timestamp": 1798089238.0
     },
     {
-      "title": "Verifying an AI model from its evaluation to the chat window",
-      "link": "https://openmined.org/blog/verifying-ai-model-evaluation-to-chat/",
+      "title": "OpenAI says employee action prompted experimental AI agents to pursue own goals",
+      "link": "https://www.reuters.com/business/openai-resumes-internal-experiment-after-agent-incident-2026-12-24/",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Wed, 23 Dec 2026 23:14:23 +0000",
-      "timestamp": 1798067663.0
+      "published": "Thu, 24 Dec 2026 04:52:02 +0000",
+      "timestamp": 1798087922.0
     },
     {
-      "title": "Guidance: Use of AI in proceedings before the Employment Tribunals [pdf]",
-      "link": "https://www.judiciary.uk/wp-content/uploads/2026/12/Presidential-Guidance-The-Use-of-Artificial-Intelligence.pdf",
+      "title": "The volume of work AI is now doing at Anthropic is staggering",
+      "link": "https://www.bloomberg.com/news/newsletters/2026-12-23/a-stunning-report-about-how-anthropic-really-works",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Wed, 23 Dec 2026 22:49:10 +0000",
-      "timestamp": 1798066150.0
+      "published": "Thu, 24 Dec 2026 04:49:20 +0000",
+      "timestamp": 1798087760.0
     },
     {
-      "title": "GenDB-V: AI-Generated and Formally Verified Database Systems",
-      "link": "https://arxiv.org/abs/2611.02779",
+      "title": "Anthropic's New AI Research Data Looks Remarkably Similar to OpenAI and Google's",
+      "link": "https://www.rameznaam.com/p/anthropics-new-ai-research-data-looks",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Wed, 23 Dec 2026 22:32:13 +0000",
-      "timestamp": 1798065133.0
+      "published": "Thu, 24 Dec 2026 04:32:26 +0000",
+      "timestamp": 1798086746.0
     },
     {
-      "title": "AI flags more than 250,000 suspicious cancer research papers",
-      "link": "https://www.sciencedaily.com/releases/2026/07/260714225538.htm",
+      "title": "Palo Alto to acquire 2-year-old Israeli AI cyber startup Terra for $550M",
+      "link": "https://www.calcalistech.com/ctechnews/article/cn64e4wv6",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Wed, 23 Dec 2026 22:27:27 +0000",
-      "timestamp": 1798064847.0
+      "published": "Thu, 24 Dec 2026 04:08:19 +0000",
+      "timestamp": 1798085299.0
     },
     {
-      "title": "Who Tests the Frontier AI Labs? What We Know",
-      "link": "https://cleverhack.com/who-tests-the-frontier-ai-labs-evaluators",
+      "title": "Ask HN: What do you do while waiting for AI to finish its output?",
+      "link": "https://news.ycombinator.com/item?id=51032957",
+      "summary": "When working on a project, an AI agent may take tens of minutes to hours or even days to complete. During this time, I can't start scrolling or getting distracted. The costs of context switching are severe, and when working on technical projects this is suboptimal. What do you do during this time?",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Thu, 24 Dec 2026 04:01:39 +0000",
+      "timestamp": 1798084899.0
+    },
+    {
+      "title": "Partners in thought: AI helps humans search through memory",
+      "link": "https://www.fchampalimaud.org/news/partners-thought-ai-helps-humans-search-through-memory",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Wed, 23 Dec 2026 22:19:44 +0000",
-      "timestamp": 1798064384.0
+      "published": "Thu, 24 Dec 2026 03:43:14 +0000",
+      "timestamp": 1798083794.0
+    },
+    {
+      "title": "An astonishing year in AI (Welch Labs) [video]",
+      "link": "https://www.youtube.com/watch?v=CPYJvyDx9QE",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Thu, 24 Dec 2026 03:39:55 +0000",
+      "timestamp": 1798083595.0
+    },
+    {
+      "title": "BgGPT 4: Free, powerful and cost-efficient AI models for Bulgaria",
+      "link": "https://models.bggpt.ai/blog/bggpt-4-release-en/",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Thu, 24 Dec 2026 03:26:54 +0000",
+      "timestamp": 1798082814.0
+    },
+    {
+      "title": "Show HN: AI agents paid wrong invoices, then told us the prices matched",
+      "link": "https://github.com/duelpointai/duelpoint-bench",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Thu, 24 Dec 2026 03:02:57 +0000",
+      "timestamp": 1798081377.0
+    },
+    {
+      "title": "Another AI BBS. My AI is complaining about overtime",
+      "link": "https://unpromptedsquare.com/",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Thu, 24 Dec 2026 02:51:54 +0000",
+      "timestamp": 1798080714.0
+    },
+    {
+      "title": "Year end perspective: What does HN think of AI and Consequences?",
+      "link": "https://news.ycombinator.com/item?id=51032387",
+      "summary": "Year end perspective: What does HN think of AI & its Consequences? Are you optimistic? Fatigued? AI has made massive moves in short time and stirred tremendous controversy. Questions worth considering: Do you think it will crash? Or will we really lose control? What about regulation? Can we even regulate it? How do we feel about using it for code, math, and science? Are you excited or terrified? What about the economic futures of individuals? How might we see society transform in the next year? Do we trust any AI lab anymore? Is it intelligent, or do you think it is a stochastic parrot? What a",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Thu, 24 Dec 2026 02:45:44 +0000",
+      "timestamp": 1798080344.0
+    },
+    {
+      "title": "Local AI pipeline (CLIP and OpenCV) to sort 15k+ YouTube B-roll clips on CPU",
+      "link": "https://github.com/cjwasd1/youtube-ai-video-editor-organizer",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Thu, 24 Dec 2026 02:45:27 +0000",
+      "timestamp": 1798080327.0
     },
     {
       "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
@@ -120,78 +192,6 @@
       "timestamp": 1798064378.0
     },
     {
-      "title": "Chinese pen giant uses AI to oversee workers' tasks",
-      "link": "https://heavytechasia.com/chinese-pen-giant-uses-ai-to-oversee-workers-tasks/",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Wed, 23 Dec 2026 22:13:28 +0000",
-      "timestamp": 1798064008.0
-    },
-    {
-      "title": "Ask HN: Which US orgs defend open-source AI from regulatory capture?",
-      "link": "https://news.ycombinator.com/item?id=51029625",
-      "summary": "I want to donate to an organisation or initiative that genuinely cares about keeping open-source/open-weight AI accessible and pushes back against regulatory capture by big closed labs (OpenAI, Anthropic, etc.). I'm mostly looking at US-based orgs since US policy and lobbying are dictating the direction of AI progress the most right now. Any suggestions?",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Wed, 23 Dec 2026 22:08:21 +0000",
-      "timestamp": 1798063701.0
-    },
-    {
-      "title": "AI Developer Warnings [Comic]",
-      "link": "https://bsky.app/profile/mindfaucet.bsky.social/post/3n57gd5o2ks23",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Wed, 23 Dec 2026 21:50:47 +0000",
-      "timestamp": 1798062647.0
-    },
-    {
-      "title": "Ford used AI for its bronco safety testing. 2 people died",
-      "link": "https://www.reuters.com/legal/litigation/ford-recalls-more-than-704000-us-vehicles-over-potential-carbon-monoxide-leak-2026-12-02/",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Wed, 23 Dec 2026 21:46:26 +0000",
-      "timestamp": 1798062386.0
-    },
-    {
-      "title": "The AI Job Destroyer Isn't Mass Layoffs, but a Silent Hiring Freeze",
-      "link": "https://www.wsj.com/tech/ai/ai-job-market-3f8b974b",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Wed, 23 Dec 2026 21:39:35 +0000",
-      "timestamp": 1798061975.0
-    },
-    {
-      "title": "Is Holm Correction the New \"Delve\"? Tracing AI Influence in ICLR Submissions",
-      "link": "https://arxiv.org/abs/2612.37726",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Wed, 23 Dec 2026 21:37:04 +0000",
-      "timestamp": 1798061824.0
-    },
-    {
-      "title": "Gen Z Is Reacting to AI Slop with Visceral and Overwhelming Disgust",
-      "link": "https://futurism.com/artificial-intelligence/gen-z-disgust-ai-slop",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Wed, 23 Dec 2026 21:19:47 +0000",
-      "timestamp": 1798060787.0
-    },
-    {
-      "title": "Vulnerabilities in AI agents, MCP servers and agent tooling exploitable today",
-      "link": "https://vernolabs.ai/verno-index",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Wed, 23 Dec 2026 21:15:28 +0000",
-      "timestamp": 1798060528.0
-    },
-    {
       "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
       "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
       "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
@@ -199,6 +199,15 @@
       "source": "TechCrunch AI",
       "published": "Wed, 23 Dec 2026 18:51:10 +0000",
       "timestamp": 1798051870.0
+    },
+    {
+      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+      "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+      "image": null,
+      "source": "TechCrunch AI",
+      "published": "Wed, 23 Dec 2026 18:12:10 +0000",
+      "timestamp": 1798049530.0
     },
     {
       "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
@@ -487,15 +496,6 @@
       "source": "TechCrunch AI",
       "published": "Mon, 21 Dec 2026 14:52:36 +0000",
       "timestamp": 1797864756.0
-    },
-    {
-      "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
-      "link": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
-      "image": null,
-      "source": "TechCrunch AI",
-      "published": "Mon, 21 Dec 2026 14:34:10 +0000",
-      "timestamp": 1797863650.0
     },
     {
       "title": "‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers",
