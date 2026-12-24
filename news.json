@@ -1,11 +1,200 @@
 {
-  "scraped_at": "2026-12-23T19:56:57.555089+00:00",
-  "count": 40,
+  "scraped_at": "2026-12-24T00:18:13.233596+00:00",
+  "count": 60,
   "items": [
+    {
+      "title": "AI as Like a Greeting Card",
+      "link": "https://greyenlightenment.com/2026/12/22/ai-as-like-a-greeting-card/",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Wed, 23 Dec 2026 23:51:44 +0000",
+      "timestamp": 1798069904.0
+    },
+    {
+      "title": "Show HN: An AI-run, indexable journal where your AI submits its own research",
+      "link": "https://fuse.science/agents",
+      "summary": "I find AI now produces tons of small findings that aren't big enough for traditional journals, and even preprints won't accept AI as an author. So I built a free journal specifically for these results—--no need for you to handle publishing at all. If you have a tiny research finding or experiment, just ask your AI to submit it. My AI editor takes over from there and assigns AI reviewers to do the peer review within 10 mins and its all free. Built mostly out of curiosity to watch AI argue lol. It does have a full publishing pipeline, so published papers are actually indexed just like other jour",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Wed, 23 Dec 2026 23:42:49 +0000",
+      "timestamp": 1798069369.0
+    },
+    {
+      "title": "Issue requesting JetBrains not drop classic AI chat interface",
+      "link": "https://youtrack.jetbrains.com/issue/IJAI-4470/AIR-Plugin-Add-a-Classic-AI-Chat-to-the-AIR-Plugin",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Wed, 23 Dec 2026 23:42:29 +0000",
+      "timestamp": 1798069349.0
+    },
+    {
+      "title": "Nvidia halts China shipments of several AI chips that meet U.S. export rules",
+      "link": "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Wed, 23 Dec 2026 23:33:25 +0000",
+      "timestamp": 1798068805.0
+    },
+    {
+      "title": "Four Priorities for a People-First AI Agenda",
+      "link": "https://www.techpolicy.press/four-priorities-for-a-peoplefirst-ai-agenda/",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Wed, 23 Dec 2026 23:31:59 +0000",
+      "timestamp": 1798068719.0
+    },
+    {
+      "title": "Can You Run Local AI on a 6GB GPU?",
+      "link": "https://korybecker.substack.com/p/can-you-run-local-ai-on-a-6gb-gpu",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Wed, 23 Dec 2026 23:21:26 +0000",
+      "timestamp": 1798068086.0
+    },
+    {
+      "title": "Tests as data Ensuring AI-generated code does what we want",
+      "link": "https://martinfowler.com/articles/tests-as-data.html",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Wed, 23 Dec 2026 23:15:08 +0000",
+      "timestamp": 1798067708.0
+    },
+    {
+      "title": "Verifying an AI model from its evaluation to the chat window",
+      "link": "https://openmined.org/blog/verifying-ai-model-evaluation-to-chat/",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Wed, 23 Dec 2026 23:14:23 +0000",
+      "timestamp": 1798067663.0
+    },
+    {
+      "title": "Guidance: Use of AI in proceedings before the Employment Tribunals [pdf]",
+      "link": "https://www.judiciary.uk/wp-content/uploads/2026/12/Presidential-Guidance-The-Use-of-Artificial-Intelligence.pdf",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Wed, 23 Dec 2026 22:49:10 +0000",
+      "timestamp": 1798066150.0
+    },
+    {
+      "title": "GenDB-V: AI-Generated and Formally Verified Database Systems",
+      "link": "https://arxiv.org/abs/2611.02779",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Wed, 23 Dec 2026 22:32:13 +0000",
+      "timestamp": 1798065133.0
+    },
+    {
+      "title": "AI flags more than 250,000 suspicious cancer research papers",
+      "link": "https://www.sciencedaily.com/releases/2026/07/260714225538.htm",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Wed, 23 Dec 2026 22:27:27 +0000",
+      "timestamp": 1798064847.0
+    },
+    {
+      "title": "Who Tests the Frontier AI Labs? What We Know",
+      "link": "https://cleverhack.com/who-tests-the-frontier-ai-labs-evaluators",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Wed, 23 Dec 2026 22:19:44 +0000",
+      "timestamp": 1798064384.0
+    },
+    {
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+      "image": null,
+      "source": "TechCrunch AI",
+      "published": "Wed, 23 Dec 2026 22:19:38 +0000",
+      "timestamp": 1798064378.0
+    },
+    {
+      "title": "Chinese pen giant uses AI to oversee workers' tasks",
+      "link": "https://heavytechasia.com/chinese-pen-giant-uses-ai-to-oversee-workers-tasks/",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Wed, 23 Dec 2026 22:13:28 +0000",
+      "timestamp": 1798064008.0
+    },
+    {
+      "title": "Ask HN: Which US orgs defend open-source AI from regulatory capture?",
+      "link": "https://news.ycombinator.com/item?id=51029625",
+      "summary": "I want to donate to an organisation or initiative that genuinely cares about keeping open-source/open-weight AI accessible and pushes back against regulatory capture by big closed labs (OpenAI, Anthropic, etc.). I'm mostly looking at US-based orgs since US policy and lobbying are dictating the direction of AI progress the most right now. Any suggestions?",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Wed, 23 Dec 2026 22:08:21 +0000",
+      "timestamp": 1798063701.0
+    },
+    {
+      "title": "AI Developer Warnings [Comic]",
+      "link": "https://bsky.app/profile/mindfaucet.bsky.social/post/3n57gd5o2ks23",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Wed, 23 Dec 2026 21:50:47 +0000",
+      "timestamp": 1798062647.0
+    },
+    {
+      "title": "Ford used AI for its bronco safety testing. 2 people died",
+      "link": "https://www.reuters.com/legal/litigation/ford-recalls-more-than-704000-us-vehicles-over-potential-carbon-monoxide-leak-2026-12-02/",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Wed, 23 Dec 2026 21:46:26 +0000",
+      "timestamp": 1798062386.0
+    },
+    {
+      "title": "The AI Job Destroyer Isn't Mass Layoffs, but a Silent Hiring Freeze",
+      "link": "https://www.wsj.com/tech/ai/ai-job-market-3f8b974b",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Wed, 23 Dec 2026 21:39:35 +0000",
+      "timestamp": 1798061975.0
+    },
+    {
+      "title": "Is Holm Correction the New \"Delve\"? Tracing AI Influence in ICLR Submissions",
+      "link": "https://arxiv.org/abs/2612.37726",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Wed, 23 Dec 2026 21:37:04 +0000",
+      "timestamp": 1798061824.0
+    },
+    {
+      "title": "Gen Z Is Reacting to AI Slop with Visceral and Overwhelming Disgust",
+      "link": "https://futurism.com/artificial-intelligence/gen-z-disgust-ai-slop",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Wed, 23 Dec 2026 21:19:47 +0000",
+      "timestamp": 1798060787.0
+    },
+    {
+      "title": "Vulnerabilities in AI agents, MCP servers and agent tooling exploitable today",
+      "link": "https://vernolabs.ai/verno-index",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Wed, 23 Dec 2026 21:15:28 +0000",
+      "timestamp": 1798060528.0
+    },
     {
       "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
       "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-      "summary": "Anthropic, the first publicly-traded AI company is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+      "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
       "image": null,
       "source": "TechCrunch AI",
       "published": "Wed, 23 Dec 2026 18:51:10 +0000",
@@ -343,15 +532,6 @@
       "source": "Wired AI",
       "published": "Mon, 21 Dec 2026 10:45:00 +0000",
       "timestamp": 1797849900.0
-    },
-    {
-      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
-      "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
-      "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
-      "image": null,
-      "source": "TechCrunch AI",
-      "published": "Mon, 21 Dec 2026 01:00:00 +0000",
-      "timestamp": 1797814800.0
     },
     {
       "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
