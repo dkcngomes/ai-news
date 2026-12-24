@@ -1,186 +1,231 @@
 {
-  "scraped_at": "2026-12-24T07:24:03.945827+00:00",
-  "count": 60,
+  "scraped_at": "2026-12-24T15:40:48.281866+00:00",
+  "count": 59,
   "items": [
     {
-      "title": "Humanagencybench: Scalable Evaluation of Human Agency Support in AI Assistants [pdf]",
-      "link": "https://aclanthology.org/2026.findings-emnlp.730.pdf",
+      "title": "Nvidia Credit Downgraded by S&P – AI Circular Financing in Trouble [video]",
+      "link": "https://www.youtube.com/watch?v=XZ5ThIH5C1A",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Thu, 24 Dec 2026 07:17:46 +0000",
-      "timestamp": 1798096666.0
+      "published": "Thu, 24 Dec 2026 15:33:41 +0000",
+      "timestamp": 1798126421.0
     },
     {
-      "title": "Show HN: Provider Usage – AI Quotas and GPU Health for DeepSeek Harness",
-      "link": "https://github.com/krotname/dsh-opencode-go-usage",
-      "summary": "Live quotas, balances, spend limits and local GPU health for DeepSeek Harness in one composer-dock popover. MIT, no telemetry; feedback welcome.",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Thu, 24 Dec 2026 07:16:43 +0000",
-      "timestamp": 1798096603.0
-    },
-    {
-      "title": "Making AI Work at Work",
-      "link": "https://xyne.ai/blog/making-ai-work-at-work",
+      "title": "Show HN: EdgeForager is a free open-source AI agent for market research",
+      "link": "https://github.com/weijianzhg/edgeforager",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Thu, 24 Dec 2026 06:59:54 +0000",
-      "timestamp": 1798095594.0
+      "published": "Thu, 24 Dec 2026 15:29:18 +0000",
+      "timestamp": 1798126158.0
     },
     {
-      "title": "OpenAI, Meta executives hire astrologers and witches to gain an edge in AI race",
-      "link": "https://www.firstpost.com/tech/openai-meta-executives-hire-astrologers-and-witches-to-gain-an-edge-in-ai-race-report-14068491.html",
+      "title": "Anti-AI mathematicians: Do this",
+      "link": "https://jasonpolak.substack.com/p/anti-ai-mathematicians-do-this",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Thu, 24 Dec 2026 06:01:36 +0000",
-      "timestamp": 1798092096.0
+      "published": "Thu, 24 Dec 2026 15:22:15 +0000",
+      "timestamp": 1798125735.0
     },
     {
-      "title": "Ask HN: Software companis in post AI era",
-      "link": "https://news.ycombinator.com/item?id=51033845",
-      "summary": "What do you think will happen to companies delivering the software in a world, where one can pretty much replicate any software?",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Thu, 24 Dec 2026 05:56:41 +0000",
-      "timestamp": 1798091801.0
-    },
-    {
-      "title": "Slop Sans: The Font That Outwits AI",
-      "link": "https://github.com/context-dot-dev/slopsans",
+      "title": "4.7x faster 30B LoRA fine-tuning discovered by AI agents",
+      "link": "https://huggingface.co/spaces/stephenchungmh/halo-opt-meta",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Thu, 24 Dec 2026 05:49:17 +0000",
-      "timestamp": 1798091357.0
+      "published": "Thu, 24 Dec 2026 15:20:49 +0000",
+      "timestamp": 1798125649.0
     },
     {
-      "title": "Kansas and Missouri Declare State of Emergency over AI Cyberattacks",
-      "link": "https://bsc.news/news/kansas-missouri-state-emergency-cyberattacks",
+      "title": "I'm an AI Researcher. I Had AI Psychosis",
+      "link": "https://thewalrus.ca/ai-psychosis/",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Thu, 24 Dec 2026 05:23:32 +0000",
-      "timestamp": 1798089812.0
+      "published": "Thu, 24 Dec 2026 15:18:54 +0000",
+      "timestamp": 1798125534.0
     },
     {
-      "title": "Show HN: AIMath – AI math solver with step-by-step solutions and LaTeX editor",
-      "link": "https://ai-math.io",
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+      "image": null,
+      "source": "TechCrunch AI",
+      "published": "Thu, 24 Dec 2026 15:00:00 +0000",
+      "timestamp": 1798124400.0
+    },
+    {
+      "title": "Are AI Walled Gardens Breaking Open Source? [video]",
+      "link": "https://www.youtube.com/watch?v=Mr2X8GjQL_s",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Thu, 24 Dec 2026 05:13:58 +0000",
-      "timestamp": 1798089238.0
+      "published": "Thu, 24 Dec 2026 14:56:19 +0000",
+      "timestamp": 1798124179.0
     },
     {
-      "title": "OpenAI says employee action prompted experimental AI agents to pursue own goals",
-      "link": "https://www.reuters.com/business/openai-resumes-internal-experiment-after-agent-incident-2026-12-24/",
+      "title": "Unrestricted AI from EZO Labs",
+      "link": "https://app.unrestricted.gg/chat",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Thu, 24 Dec 2026 04:52:02 +0000",
-      "timestamp": 1798087922.0
+      "published": "Thu, 24 Dec 2026 14:56:09 +0000",
+      "timestamp": 1798124169.0
     },
     {
-      "title": "The volume of work AI is now doing at Anthropic is staggering",
-      "link": "https://www.bloomberg.com/news/newsletters/2026-12-23/a-stunning-report-about-how-anthropic-really-works",
+      "title": "Keeping track of intent in AI-generated code",
+      "link": "https://dlants.me/intents.html",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Thu, 24 Dec 2026 04:49:20 +0000",
-      "timestamp": 1798087760.0
+      "published": "Thu, 24 Dec 2026 14:55:26 +0000",
+      "timestamp": 1798124126.0
     },
     {
-      "title": "Anthropic's New AI Research Data Looks Remarkably Similar to OpenAI and Google's",
-      "link": "https://www.rameznaam.com/p/anthropics-new-ai-research-data-looks",
+      "title": "The night sky will change dramatically if SpaceX launches 1M AI data centers",
+      "link": "https://www.npr.org/2026/12/24/nx-s1-6079809/astronomy-night-sky-ai-data-centers",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Thu, 24 Dec 2026 04:32:26 +0000",
-      "timestamp": 1798086746.0
+      "published": "Thu, 24 Dec 2026 14:50:21 +0000",
+      "timestamp": 1798123821.0
     },
     {
-      "title": "Palo Alto to acquire 2-year-old Israeli AI cyber startup Terra for $550M",
-      "link": "https://www.calcalistech.com/ctechnews/article/cn64e4wv6",
+      "title": "\"Be a Grothendieck \"–On AI and Mathematics",
+      "link": "https://proofsandprompts.com/2026/12/23/be-a-grothendieck-on-ai-and-mathematics/",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Thu, 24 Dec 2026 04:08:19 +0000",
-      "timestamp": 1798085299.0
+      "published": "Thu, 24 Dec 2026 14:41:45 +0000",
+      "timestamp": 1798123305.0
     },
     {
-      "title": "Ask HN: What do you do while waiting for AI to finish its output?",
-      "link": "https://news.ycombinator.com/item?id=51032957",
-      "summary": "When working on a project, an AI agent may take tens of minutes to hours or even days to complete. During this time, I can't start scrolling or getting distracted. The costs of context switching are severe, and when working on technical projects this is suboptimal. What do you do during this time?",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Thu, 24 Dec 2026 04:01:39 +0000",
-      "timestamp": 1798084899.0
-    },
-    {
-      "title": "Partners in thought: AI helps humans search through memory",
-      "link": "https://www.fchampalimaud.org/news/partners-thought-ai-helps-humans-search-through-memory",
+      "title": "I'm 17 and never liked coding. Thanks to AI, I have a job as an engineer",
+      "link": "https://www.businessinsider.com/high-school-teenager-career-ai-coding-engineering-2026-12",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Thu, 24 Dec 2026 03:43:14 +0000",
-      "timestamp": 1798083794.0
+      "published": "Thu, 24 Dec 2026 14:34:59 +0000",
+      "timestamp": 1798122899.0
     },
     {
-      "title": "An astonishing year in AI (Welch Labs) [video]",
-      "link": "https://www.youtube.com/watch?v=CPYJvyDx9QE",
+      "title": "Show HN: Forge Node – Privacy oriented, AI supported, smart home and automation",
+      "link": "https://github.com/AleksandarDamnjanovic/Forge-Node",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Thu, 24 Dec 2026 03:39:55 +0000",
-      "timestamp": 1798083595.0
+      "published": "Thu, 24 Dec 2026 14:28:31 +0000",
+      "timestamp": 1798122511.0
     },
     {
-      "title": "BgGPT 4: Free, powerful and cost-efficient AI models for Bulgaria",
-      "link": "https://models.bggpt.ai/blog/bggpt-4-release-en/",
+      "title": "Terence Tao warns about AI coding",
+      "link": "https://digg.com/ai/xfwo2pye",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Thu, 24 Dec 2026 03:26:54 +0000",
-      "timestamp": 1798082814.0
+      "published": "Thu, 24 Dec 2026 14:01:20 +0000",
+      "timestamp": 1798120880.0
     },
     {
-      "title": "Show HN: AI agents paid wrong invoices, then told us the prices matched",
-      "link": "https://github.com/duelpointai/duelpoint-bench",
+      "title": "Frontier AI performance arrives in laptop-sized open models ~11 months later",
+      "link": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Thu, 24 Dec 2026 03:02:57 +0000",
-      "timestamp": 1798081377.0
+      "published": "Thu, 24 Dec 2026 14:00:41 +0000",
+      "timestamp": 1798120841.0
     },
     {
-      "title": "Another AI BBS. My AI is complaining about overtime",
-      "link": "https://unpromptedsquare.com/",
+      "title": "Optimizing Residential Heating with AI",
+      "link": "https://antoine-galataud.github.io/ai/hvac/control/2026/12/14/residential-heating-drl-case-study.html",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Thu, 24 Dec 2026 02:51:54 +0000",
-      "timestamp": 1798080714.0
+      "published": "Thu, 24 Dec 2026 13:47:53 +0000",
+      "timestamp": 1798120073.0
     },
     {
-      "title": "Year end perspective: What does HN think of AI and Consequences?",
-      "link": "https://news.ycombinator.com/item?id=51032387",
-      "summary": "Year end perspective: What does HN think of AI & its Consequences? Are you optimistic? Fatigued? AI has made massive moves in short time and stirred tremendous controversy. Questions worth considering: Do you think it will crash? Or will we really lose control? What about regulation? Can we even regulate it? How do we feel about using it for code, math, and science? Are you excited or terrified? What about the economic futures of individuals? How might we see society transform in the next year? Do we trust any AI lab anymore? Is it intelligent, or do you think it is a stochastic parrot? What a",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Thu, 24 Dec 2026 02:45:44 +0000",
-      "timestamp": 1798080344.0
-    },
-    {
-      "title": "Local AI pipeline (CLIP and OpenCV) to sort 15k+ YouTube B-roll clips on CPU",
-      "link": "https://github.com/cjwasd1/youtube-ai-video-editor-organizer",
+      "title": "Pause: An IRC cure for the loneliness of AI waiting",
+      "link": "https://www.paus.ing/",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Thu, 24 Dec 2026 02:45:27 +0000",
-      "timestamp": 1798080327.0
+      "published": "Thu, 24 Dec 2026 13:44:37 +0000",
+      "timestamp": 1798119877.0
+    },
+    {
+      "title": "US Spy Agencies Share Intel with Top AI Firms in Race with China",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-22/us-spy-agencies-share-intel-with-top-ai-firms-in-race-with-china",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Thu, 24 Dec 2026 13:41:56 +0000",
+      "timestamp": 1798119716.0
+    },
+    {
+      "title": "Show HN: Freefall for Windows – Hands-Free Voice+screen AI Agent in Rust/Tauriv2",
+      "link": "https://github.com/voyager67/freefall-windows",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Thu, 24 Dec 2026 13:39:20 +0000",
+      "timestamp": 1798119560.0
+    },
+    {
+      "title": "Europe, AI and the race to smart industrial robots [video]",
+      "link": "https://www.youtube.com/watch?v=4C9pn5lqY30",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Thu, 24 Dec 2026 13:14:54 +0000",
+      "timestamp": 1798118094.0
+    },
+    {
+      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta employees are quoted across the filing, which was [&#8230;]",
+      "image": null,
+      "source": "The Verge AI",
+      "published": "2026-12-24T08:08:03-05:00",
+      "timestamp": 1798117683.0
+    },
+    {
+      "title": "The night sky is not your server farm",
+      "link": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+      "summary": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in orbit. Problem solved. That's what SpaceX plans to do, having recently received [&#8230;]",
+      "image": null,
+      "source": "The Verge AI",
+      "published": "2026-12-24T07:00:00-05:00",
+      "timestamp": 1798113600.0
+    },
+    {
+      "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
+      "link": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/",
+      "summary": "A previously skeptical public is now enamored with AI-generated memes and videos online. What does this mean for the culture at large?",
+      "image": null,
+      "source": "Wired AI",
+      "published": "Thu, 24 Dec 2026 11:00:00 +0000",
+      "timestamp": 1798110000.0
+    },
+    {
+      "title": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
+      "link": "https://www.wired.com/story/expired-tired-wired-ai-religion/",
+      "summary": "This year saw the rise of papal parties, where people gather for live readings of Pope Leo XIV’s encyclical on the perils of AI. Tech bros, it seems, are yearning for something bigger.",
+      "image": null,
+      "source": "Wired AI",
+      "published": "Thu, 24 Dec 2026 11:00:00 +0000",
+      "timestamp": 1798110000.0
+    },
+    {
+      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" OpenAI now blames some of that behavior on unapproved modifications to [&#8230;]",
+      "image": null,
+      "source": "The Verge AI",
+      "published": "2026-12-24T05:50:37-05:00",
+      "timestamp": 1798109437.0
     },
     {
       "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
@@ -318,15 +363,6 @@
       "timestamp": 1797972231.0
     },
     {
-      "title": "Mathematicians challenge OpenAI to show its receipts",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
-      "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their discoveries (the latest [&#8230;]",
-      "image": null,
-      "source": "The Verge AI",
-      "published": "2026-12-22T14:43:10-05:00",
-      "timestamp": 1797968590.0
-    },
-    {
       "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
       "link": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
       "summary": "Anthropic’s Claude is getting better at writing decent patches for software vulnerabilities, not just finding bugs. But the latest numbers show defenders are still overwhelmed by flaws.",
@@ -372,15 +408,6 @@
       "timestamp": 1797946398.0
     },
     {
-      "title": "Google admits AI search is making ‘far fewer people’ visit websites",
-      "link": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-      "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives Vinod Muralidhar and Mike Hansen said that \"far fewer people\" are clicking through to the sources [&#8230;]",
-      "image": null,
-      "source": "The Verge AI",
-      "published": "2026-12-22T08:27:18-05:00",
-      "timestamp": 1797946038.0
-    },
-    {
       "title": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
       "link": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
       "summary": "Some of 2026’s biggest movies at the box office—The Odyssey, Backrooms, Dune: Part Three—looked nothing like the slop filling social media feeds. Filmmakers should take note.",
@@ -388,15 +415,6 @@
       "source": "Wired AI",
       "published": "Tue, 22 Dec 2026 11:00:00 +0000",
       "timestamp": 1797937200.0
-    },
-    {
-      "title": "Meta Muses can now talk to each other",
-      "link": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
-      "summary": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the agents to coordinate in the background and exchange information so both parties are on the same page [&#8230;]",
-      "image": null,
-      "source": "The Verge AI",
-      "published": "2026-12-22T05:41:22-05:00",
-      "timestamp": 1797936082.0
     },
     {
       "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
@@ -489,15 +507,6 @@
       "timestamp": 1797871331.0
     },
     {
-      "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
-      "link": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
-      "summary": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.",
-      "image": null,
-      "source": "TechCrunch AI",
-      "published": "Mon, 21 Dec 2026 14:52:36 +0000",
-      "timestamp": 1797864756.0
-    },
-    {
       "title": "‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers",
       "link": "https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/",
       "summary": "From their dorky parties to their weird walks, the movie holds OpenAI CEO Sam Altman and other stakeholders with contempt, while demonstrating their recklessness.",
@@ -523,24 +532,6 @@
       "source": "Wired AI",
       "published": "Mon, 21 Dec 2026 11:00:00 +0000",
       "timestamp": 1797850800.0
-    },
-    {
-      "title": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
-      "link": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
-      "summary": "The Atlas 950 is China’s best attempt to catch up in the AI arms race, and Huawei has developed a custom AI model to help companies use it.",
-      "image": null,
-      "source": "Wired AI",
-      "published": "Mon, 21 Dec 2026 10:45:00 +0000",
-      "timestamp": 1797849900.0
-    },
-    {
-      "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
-      "link": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
-      "summary": "OpenAI’s desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens. It’s scary fast and got me $20 off.",
-      "image": null,
-      "source": "Wired AI",
-      "published": "Sun, 20 Dec 2026 10:30:00 +0000",
-      "timestamp": 1797762600.0
     }
   ]
 }
