@@ -1,186 +1,177 @@
 {
-  "scraped_at": "2026-12-25T16:32:35.999925+00:00",
-  "count": 60,
+  "scraped_at": "2026-12-25T21:56:26.914851+00:00",
+  "count": 59,
   "items": [
     {
-      "title": "AI Is an Anti-Tool",
-      "link": "https://jairajdevadiga.com/ai-is-an-anti-tool/",
+      "title": "The case against a zero-sum AI race",
+      "link": "https://restofworld.org/2026/us-china-ai-race-safety/",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Fri, 25 Dec 2026 16:21:01 +0000",
-      "timestamp": 1798215661.0
+      "published": "Fri, 25 Dec 2026 21:40:17 +0000",
+      "timestamp": 1798234817.0
     },
     {
-      "title": "Amazon opens door to AI shopping assistants despite ad revenue threat",
-      "link": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191",
+      "title": "Show HN: Atlas: on-device Wikipedia and on-device AI",
+      "link": "https://apps.apple.com/at/app/atlas-library/id6849308820",
+      "summary": "TL;DR: * 1M wikipedia articles stored on-device * Apple Foundation Model or Gemma 4 on-device AI * agent has access to the on-device wikipedia search Works fully offline, no account creation, no tracking, no in-app purchases Hey everyone! A few days ago I wondered what the current state of local models for the iPhone is. While we had many big model releases in the last weeks and months it unfortunately is a bit quiet on the small model front. There are a few iOS apps that allow you to download small models and quants of larger models but most feel a bit like tech demos. You can chat with a mod",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Fri, 25 Dec 2026 21:23:34 +0000",
+      "timestamp": 1798233814.0
+    },
+    {
+      "title": "Exposed servers reveal how AI agents are going after the US government",
+      "link": "https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Fri, 25 Dec 2026 16:09:17 +0000",
-      "timestamp": 1798214957.0
+      "published": "Fri, 25 Dec 2026 20:52:23 +0000",
+      "timestamp": 1798231943.0
     },
     {
-      "title": "A 6.16 GB 27B ternary model for local AI and personal assistants",
-      "link": "https://huggingface.co/LoyalAI/loyal-6gb",
+      "title": "AI Contribution Policies",
+      "link": "https://ai-policy.dev/",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Fri, 25 Dec 2026 16:03:19 +0000",
-      "timestamp": 1798214599.0
+      "published": "Fri, 25 Dec 2026 20:50:23 +0000",
+      "timestamp": 1798231823.0
     },
     {
-      "title": "Inference Cooperative is AI under users' control",
-      "link": "https://docs.inference.coop/",
+      "title": "Security breaches where AI was the attacker, entry point or cause",
+      "link": "https://vernolabs.ai/ai-incidents",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Fri, 25 Dec 2026 15:49:54 +0000",
-      "timestamp": 1798213794.0
+      "published": "Fri, 25 Dec 2026 20:48:48 +0000",
+      "timestamp": 1798231728.0
     },
     {
-      "title": "Meta's AI bot hit us 7,660 times in 6 days. Facebook tells such bots: keep out",
-      "link": "https://newscompass.live/metas-ai-bot-came-to-us-7660-times-in-six-days-facebook-tells-such-bots-to-keep-out/",
+      "title": "Why don't people consider 3D blender videos created by AI, AI?",
+      "link": "https://news.ycombinator.com/item?id=51053729",
+      "summary": "With the abundance of slop out there it seems strange that the current trend - videos created by AI models using blender has escaped mosts wrath. A shame for most of us who've invested in developing skills in blender",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Fri, 25 Dec 2026 20:47:07 +0000",
+      "timestamp": 1798231627.0
+    },
+    {
+      "title": "Show HN: AI Self Portraits in SVG",
+      "link": "https://aiselfsvgs.com/",
+      "summary": "I find AI art interesting only when it says something about the underlying model. Here is my take. Enjoy and happy holidays!",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Fri, 25 Dec 2026 20:39:52 +0000",
+      "timestamp": 1798231192.0
+    },
+    {
+      "title": "I built a guide to finding $1,500 in AI API credit opportunities",
+      "link": "https://freeapiaccess.com/",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Fri, 25 Dec 2026 15:44:32 +0000",
-      "timestamp": 1798213472.0
+      "published": "Fri, 25 Dec 2026 20:36:18 +0000",
+      "timestamp": 1798230978.0
     },
     {
-      "title": "The LLM Stack: A Practical Guide to Understanding AI",
-      "link": "https://llmstack-book.hitzel.net/",
+      "title": "We built an AI growth department and became its first customer",
+      "link": "https://strideinnovate.com/guides/ai-growth-department-first-customer",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Fri, 25 Dec 2026 15:19:04 +0000",
-      "timestamp": 1798211944.0
+      "published": "Fri, 25 Dec 2026 20:22:55 +0000",
+      "timestamp": 1798230175.0
     },
     {
-      "title": "The secret AI language that has safety experts raising the alarm",
-      "link": "https://www.cbc.ca/news/world/neuralese-ai-safety-doom-9.7472280",
+      "title": "What is the future of IoT and automation with AI",
+      "link": "https://news.ycombinator.com/item?id=51053406",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Fri, 25 Dec 2026 15:18:11 +0000",
-      "timestamp": 1798211891.0
+      "published": "Fri, 25 Dec 2026 20:18:57 +0000",
+      "timestamp": 1798229937.0
     },
     {
-      "title": "What's left for us after AI? China's thinkers have different answers",
-      "link": "https://arnaudbertrand.substack.com/p/whats-left-for-us-after-ai-chinas",
+      "title": "Building a Private AI Homelab",
+      "link": "https://www.warman.life/blog/2026-12-25-private-ai-homelab/",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Fri, 25 Dec 2026 15:15:22 +0000",
-      "timestamp": 1798211722.0
+      "published": "Fri, 25 Dec 2026 19:46:29 +0000",
+      "timestamp": 1798227989.0
     },
     {
-      "title": "Interviewing AI",
-      "link": "https://www.youtube.com/watch?v=GOuUdc4HP3A",
+      "title": "FlowReplay – Record and replay AI agent tool calls",
+      "link": "https://github.com/Gonzaa21/flowreplay",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Fri, 25 Dec 2026 15:03:37 +0000",
-      "timestamp": 1798211017.0
+      "published": "Fri, 25 Dec 2026 19:25:28 +0000",
+      "timestamp": 1798226728.0
     },
     {
-      "title": "The Grug Brained AI-Developer: An LLM Appendix",
-      "link": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+      "title": "Ask HN: If you fear AI doom what do you do against it? What can I do against it?",
+      "link": "https://news.ycombinator.com/item?id=51052740",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Fri, 25 Dec 2026 14:59:14 +0000",
-      "timestamp": 1798210754.0
+      "published": "Fri, 25 Dec 2026 19:07:39 +0000",
+      "timestamp": 1798225659.0
     },
     {
-      "title": "Drowning in AI complaints, UK judge suggests better prompts: Avoid Americanisms",
-      "link": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+      "title": "Oracle weighs more than 41,000 job cuts amid AI spending surge",
+      "link": "https://www.computing.co.uk/news/2026/ai/oracle-weighs-job-cuts-ai-spending-surge",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Fri, 25 Dec 2026 14:56:44 +0000",
-      "timestamp": 1798210604.0
+      "published": "Fri, 25 Dec 2026 18:45:37 +0000",
+      "timestamp": 1798224337.0
     },
     {
-      "title": "Askx – All your LLM subscription in a single Customizable AI Harness",
-      "link": "https://news.ycombinator.com/item?id=51050148",
-      "summary": "You already have Claude, Codex and Jev subscriptions. You have local LLMs running on your machine. Your organization has its own AI models. What if all of them could work together through a single, customizable AI harness? That's AskX. • Ask a question. • Create your own agents. • Make decisions. • Let multiple models discuss a problem. • Generate images and videos. • Compose multiple agents to solve a task. Create your harness. Use it. Change it on the fly. From your terminal, existing coding agents, CI/CD pipelines or your own applications. . . . Free, open source and built on ToolNexus. htt",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Fri, 25 Dec 2026 14:54:29 +0000",
-      "timestamp": 1798210469.0
-    },
-    {
-      "title": "King Video: Free AI Video Generator Online",
-      "link": "https://www.kingvideo.org/",
+      "title": "Pope Leo's Christmas message: 'Wake-up call' needed on AI",
+      "link": "https://www.cnn.com/2026/12/25/world/pope-leo-christmas-message-ai-intl",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Fri, 25 Dec 2026 14:49:14 +0000",
-      "timestamp": 1798210154.0
+      "published": "Fri, 25 Dec 2026 18:29:40 +0000",
+      "timestamp": 1798223380.0
     },
     {
-      "title": "A 2019 I2C Robotics Board, Revisited with AI Coding Agents",
-      "link": "https://blog.herlein.com/post/rbot-robotics-board-with-ai-agents/",
+      "title": "Ask HN: How much do you review AI code?",
+      "link": "https://news.ycombinator.com/item?id=51052260",
+      "summary": "I used to review every line of my own code and my peers’. With AI, I had to stop reading all code changes. It was exhausting. These days, I skim and look for incorrect assumptions. I settle for a high-level understanding of how the codebase works (at the level of a sequence diagram). It feels like all I can do to keep up with the rate of change. How do you navigate this?",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Fri, 25 Dec 2026 18:22:08 +0000",
+      "timestamp": 1798222928.0
+    },
+    {
+      "title": "AI is accelerating cyberattacks. The playbook looks familiar",
+      "link": "https://news.ycombinator.com/item?id=51052163",
+      "summary": "Artificial Intelligence is supercharging cyberattacks, which are hitting the business world daily, shuttering everything from retirement accounts to assembly lines and refrigerators at a French supermarket chain. But while the number of incidents is multiplying, the tactics being used are very familiar. “The attacks are not so sophisticated,” said Lior Div, CEO of AI security startup 7AI. “They are just fast and furious.” Hackers are entering IT systems because humans remain susceptible to age-old mistakes, like phishing emails and weak passwords. While AI is intensifying the pace of attacks, ",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Fri, 25 Dec 2026 18:11:04 +0000",
+      "timestamp": 1798222264.0
+    },
+    {
+      "title": "Plaud, the AI note-taking device maker, raises $73M Series A at a $1B valuation",
+      "link": "https://www.inc.com/aaron-mok/this-note-taking-startup-is-eyeing-560-million-in-sales-its-biggest-hurdle-is-a-social-taboo/91435180",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Fri, 25 Dec 2026 14:12:25 +0000",
-      "timestamp": 1798207945.0
+      "published": "Fri, 25 Dec 2026 18:08:34 +0000",
+      "timestamp": 1798222114.0
     },
     {
-      "title": "Ask HN: What's up with all the AI hate?",
-      "link": "https://news.ycombinator.com/item?id=51049713",
-      "summary": "Every day, someone or few people will appear on random social channels, hating AI and calling others’ work “slop” being derogatory and disrespectful of their effort and usage of the technology. Why is this happening in the industry? Anyone else experiencing this wave of negativity and toxicity?",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Fri, 25 Dec 2026 14:06:50 +0000",
-      "timestamp": 1798207610.0
-    },
-    {
-      "title": "America at Night Takes Call from AI Voice About Government Shutdown",
-      "link": "https://barrettmedia.com/2026/12/09/america-at-night-takes-call-ai-voice/",
+      "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
+      "link": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Fri, 25 Dec 2026 13:59:19 +0000",
-      "timestamp": 1798207159.0
-    },
-    {
-      "title": "Show HN: APrompt – 500 free AI photo prompts for Gemini and ChatGPT",
-      "link": "https://aprompt.org/",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Fri, 25 Dec 2026 13:32:19 +0000",
-      "timestamp": 1798205539.0
-    },
-    {
-      "title": "Workflows in the AI Era: Custom AI IDE Based on Herdr",
-      "link": "https://sidelch.pages.dev/custom-ai-ide-based-on-herdr",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Fri, 25 Dec 2026 13:17:24 +0000",
-      "timestamp": 1798204644.0
-    },
-    {
-      "title": "From AI to Intelligent Art – Lydia, a Fractal-Recursive ChatGPT Plugin",
-      "link": "https://lydia.intelligent-art.workers.dev/en/",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Fri, 25 Dec 2026 13:05:32 +0000",
-      "timestamp": 1798203932.0
-    },
-    {
-      "title": "Show HN: AgentVitrina – make a WooCommerce store readable by AI (llms.txt)",
-      "link": "https://github.com/rgcglobalnetservices/agentvitrina",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Fri, 25 Dec 2026 12:26:47 +0000",
-      "timestamp": 1798201607.0
+      "published": "Fri, 25 Dec 2026 17:35:19 +0000",
+      "timestamp": 1798220119.0
     },
     {
       "title": "Jensen Huang and the dark side of the founder myth",
