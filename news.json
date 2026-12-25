@@ -1,177 +1,195 @@
 {
-  "scraped_at": "2026-12-25T08:57:59.441238+00:00",
-  "count": 59,
+  "scraped_at": "2026-12-25T16:32:35.999925+00:00",
+  "count": 60,
   "items": [
     {
-      "title": "Ask HN: How to Deal with AI Anxiety",
-      "link": "https://news.ycombinator.com/item?id=51047479",
-      "summary": "Merry Christmas. I am pretty young and I am scared of the futur with ai, whats the job market look like. Will ai take over. I am the only one and how are you guys dealing with it? Looking for advice.",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Fri, 25 Dec 2026 08:38:57 +0000",
-      "timestamp": 1798187937.0
-    },
-    {
-      "title": "Show HN: Ravens - Start a task in one AI, pick it up in another",
-      "link": "https://ravens.run/",
-      "summary": "I built ravens.run because I kept switching between Claude Code, Codex, Antigravity, and sometimes Muse. It makes it easy for an AI to send information about what you're working on to ravens.run, which can then be picked up by a different AI elsewhere (\"send a raven\", \"run raven 4\"). You can also use it without signing in at all by telling an AI something like: Read https://ravens.run/try and send a test raven with a quick summary of what we're working on. Runs on Cloudflare Workers + D1. Includes some optional client-side encryption with 'age' in case people don't want to trust the server. It",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Fri, 25 Dec 2026 08:06:54 +0000",
-      "timestamp": 1798186014.0
-    },
-    {
-      "title": "How do you run your AI agents?",
-      "link": "https://news.ycombinator.com/item?id=51046999",
-      "summary": "Just out of curiosity: - Are you running the agent as-is, or inside a microVM or a sandbox? - What kind of access control are you putting in place for your agent? Be it your local or a deployed one - And one final one, do you trust it with your credentials and session IDs?",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Fri, 25 Dec 2026 07:14:17 +0000",
-      "timestamp": 1798182857.0
-    },
-    {
-      "title": "AI finds Chinese nuke test in space photo from 1968",
-      "link": "https://fstoppers.com/historical/flash-1968-apollo-8-photo-appears-be-chinese-hydrogen-bomb-test-906175",
+      "title": "AI Is an Anti-Tool",
+      "link": "https://jairajdevadiga.com/ai-is-an-anti-tool/",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Fri, 25 Dec 2026 06:42:05 +0000",
-      "timestamp": 1798180925.0
+      "published": "Fri, 25 Dec 2026 16:21:01 +0000",
+      "timestamp": 1798215661.0
     },
     {
-      "title": "HelloFresh says some customer information accessed in AI cyberattack",
-      "link": "https://globalnews.ca/news/12205710/hellofresh-ai-security-incident-customer-info/",
+      "title": "Amazon opens door to AI shopping assistants despite ad revenue threat",
+      "link": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Fri, 25 Dec 2026 06:13:08 +0000",
-      "timestamp": 1798179188.0
+      "published": "Fri, 25 Dec 2026 16:09:17 +0000",
+      "timestamp": 1798214957.0
     },
     {
-      "title": "Skyebrows – Home Stallone III (AI music video)",
-      "link": "https://www.youtube.com/watch?v=PgqcjTsyctI",
+      "title": "A 6.16 GB 27B ternary model for local AI and personal assistants",
+      "link": "https://huggingface.co/LoyalAI/loyal-6gb",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Fri, 25 Dec 2026 05:46:01 +0000",
-      "timestamp": 1798177561.0
+      "published": "Fri, 25 Dec 2026 16:03:19 +0000",
+      "timestamp": 1798214599.0
     },
     {
-      "title": "AI in Reverse: Computer Tools That Become Cognitive (1988) [pdf]",
-      "link": "https://eric.ed.gov/?id=ED295610",
+      "title": "Inference Cooperative is AI under users' control",
+      "link": "https://docs.inference.coop/",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Fri, 25 Dec 2026 05:06:44 +0000",
-      "timestamp": 1798175204.0
+      "published": "Fri, 25 Dec 2026 15:49:54 +0000",
+      "timestamp": 1798213794.0
     },
     {
-      "title": "It's Called Gen AI Now: The Cruel Chartered Company of 1766 Is Back",
-      "link": "https://www.flyingpenguin.com/its-called-gen-ai-now-the-cruel-chartered-company-of-1766-is-back/",
+      "title": "Meta's AI bot hit us 7,660 times in 6 days. Facebook tells such bots: keep out",
+      "link": "https://newscompass.live/metas-ai-bot-came-to-us-7660-times-in-six-days-facebook-tells-such-bots-to-keep-out/",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Fri, 25 Dec 2026 05:00:12 +0000",
-      "timestamp": 1798174812.0
+      "published": "Fri, 25 Dec 2026 15:44:32 +0000",
+      "timestamp": 1798213472.0
     },
     {
-      "title": "Show HN: Quarry – an open-source native database client with an AI helper",
-      "link": "https://github.com/Dipendra-creator/quarry",
+      "title": "The LLM Stack: A Practical Guide to Understanding AI",
+      "link": "https://llmstack-book.hitzel.net/",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Fri, 25 Dec 2026 04:24:18 +0000",
-      "timestamp": 1798172658.0
+      "published": "Fri, 25 Dec 2026 15:19:04 +0000",
+      "timestamp": 1798211944.0
     },
     {
-      "title": "AITA – AI Tax Act",
-      "link": "https://news.ycombinator.com/item?id=51046028",
-      "summary": "As electric cars impacted tax flow from gasoline sales, AI productivity gains impact tax flow from wages and spending off those wages. Do you think we can expect to see taxes on AI usage in business? Today using AI instead of hiring a junior is beneficial from all angles including cost, but a sufficiently steep tax could've incentivized more considerable decisions in hiring vs AI offloading. And assuming increased gains from AI productivity, we can imagine lower taxes on human labor balanced by high tax revenue from AI taxes. WDYT? Don't recall seeing much discussions on this online but maybe ",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Fri, 25 Dec 2026 04:09:44 +0000",
-      "timestamp": 1798171784.0
-    },
-    {
-      "title": "Show HN: YOLO-AI – One prefix for every AI CLI's skip-permissions flag",
-      "link": "https://github.com/2501224066/yolo-ai",
+      "title": "The secret AI language that has safety experts raising the alarm",
+      "link": "https://www.cbc.ca/news/world/neuralese-ai-safety-doom-9.7472280",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Fri, 25 Dec 2026 03:47:46 +0000",
-      "timestamp": 1798170466.0
+      "published": "Fri, 25 Dec 2026 15:18:11 +0000",
+      "timestamp": 1798211891.0
     },
     {
-      "title": "Show HN: Read what AI said about a company you know",
-      "link": "https://app.broadcastwell.com/named",
+      "title": "What's left for us after AI? China's thinkers have different answers",
+      "link": "https://arnaudbertrand.substack.com/p/whats-left-for-us-after-ai-chinas",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Fri, 25 Dec 2026 03:11:25 +0000",
-      "timestamp": 1798168285.0
+      "published": "Fri, 25 Dec 2026 15:15:22 +0000",
+      "timestamp": 1798211722.0
     },
     {
-      "title": "A photo transcription benchmark for AI",
-      "link": "https://sielen.me/a-photo-transcription-benchmark-for-ai/",
+      "title": "Interviewing AI",
+      "link": "https://www.youtube.com/watch?v=GOuUdc4HP3A",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Fri, 25 Dec 2026 03:09:32 +0000",
-      "timestamp": 1798168172.0
+      "published": "Fri, 25 Dec 2026 15:03:37 +0000",
+      "timestamp": 1798211017.0
     },
     {
-      "title": "Show HN: Have your AI create a plan to",
-      "link": "https://news.ycombinator.com/item?id=51045614",
-      "summary": "Build a recommendation engine to discover HN users with similar favorites using vector embeddings.",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Fri, 25 Dec 2026 02:58:59 +0000",
-      "timestamp": 1798167539.0
-    },
-    {
-      "title": "The SAT Has Become Much Easier – and AI Lets Us Show It",
-      "link": "https://essays.johnloeber.com/p/35-the-sat-has-become-much-easier",
+      "title": "The Grug Brained AI-Developer: An LLM Appendix",
+      "link": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Fri, 25 Dec 2026 02:33:13 +0000",
-      "timestamp": 1798165993.0
+      "published": "Fri, 25 Dec 2026 14:59:14 +0000",
+      "timestamp": 1798210754.0
     },
     {
-      "title": "Somebody: Humans Replace AI",
-      "link": "https://fake-ai.online/",
+      "title": "Drowning in AI complaints, UK judge suggests better prompts: Avoid Americanisms",
+      "link": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Fri, 25 Dec 2026 02:29:40 +0000",
-      "timestamp": 1798165780.0
+      "published": "Fri, 25 Dec 2026 14:56:44 +0000",
+      "timestamp": 1798210604.0
     },
     {
-      "title": "China reportedly weighs rare earth export ban over US AI chip curbs",
-      "link": "https://vectorwire.ai/article/china-reportedly-weighs-rare-earth-export-ban-over-us-ai-chip-curbs-16f27e",
+      "title": "Askx – All your LLM subscription in a single Customizable AI Harness",
+      "link": "https://news.ycombinator.com/item?id=51050148",
+      "summary": "You already have Claude, Codex and Jev subscriptions. You have local LLMs running on your machine. Your organization has its own AI models. What if all of them could work together through a single, customizable AI harness? That's AskX. • Ask a question. • Create your own agents. • Make decisions. • Let multiple models discuss a problem. • Generate images and videos. • Compose multiple agents to solve a task. Create your harness. Use it. Change it on the fly. From your terminal, existing coding agents, CI/CD pipelines or your own applications. . . . Free, open source and built on ToolNexus. htt",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Fri, 25 Dec 2026 14:54:29 +0000",
+      "timestamp": 1798210469.0
+    },
+    {
+      "title": "King Video: Free AI Video Generator Online",
+      "link": "https://www.kingvideo.org/",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Fri, 25 Dec 2026 01:53:57 +0000",
-      "timestamp": 1798163637.0
+      "published": "Fri, 25 Dec 2026 14:49:14 +0000",
+      "timestamp": 1798210154.0
     },
     {
-      "title": "Ask HN: Tips to distribute AI agent product",
-      "link": "https://news.ycombinator.com/item?id=51045045",
-      "summary": "I'm building an OSS AI agent. Not name it here since this is about how to distribute it to as many real users as possible. I tried some ways: ran giveaways, post news on X, wrote quick start guides step by step. Some people showed up for the rewards but very few actually used it right after that. My agent is in the agentic trading sector. Did I target to wrong audience ? If anyone has experience with product distribution, I'd love to hear it. I just want my product to have real users, please help.",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Fri, 25 Dec 2026 01:25:50 +0000",
-      "timestamp": 1798161950.0
-    },
-    {
-      "title": "Show HN: I asked the AI agents who built my heart of the lake to go live in it",
-      "link": "https://eim1verse.com/#raft",
+      "title": "A 2019 I2C Robotics Board, Revisited with AI Coding Agents",
+      "link": "https://blog.herlein.com/post/rbot-robotics-board-with-ai-agents/",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Fri, 25 Dec 2026 01:07:37 +0000",
-      "timestamp": 1798160857.0
+      "published": "Fri, 25 Dec 2026 14:12:25 +0000",
+      "timestamp": 1798207945.0
+    },
+    {
+      "title": "Ask HN: What's up with all the AI hate?",
+      "link": "https://news.ycombinator.com/item?id=51049713",
+      "summary": "Every day, someone or few people will appear on random social channels, hating AI and calling others’ work “slop” being derogatory and disrespectful of their effort and usage of the technology. Why is this happening in the industry? Anyone else experiencing this wave of negativity and toxicity?",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Fri, 25 Dec 2026 14:06:50 +0000",
+      "timestamp": 1798207610.0
+    },
+    {
+      "title": "America at Night Takes Call from AI Voice About Government Shutdown",
+      "link": "https://barrettmedia.com/2026/12/09/america-at-night-takes-call-ai-voice/",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Fri, 25 Dec 2026 13:59:19 +0000",
+      "timestamp": 1798207159.0
+    },
+    {
+      "title": "Show HN: APrompt – 500 free AI photo prompts for Gemini and ChatGPT",
+      "link": "https://aprompt.org/",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Fri, 25 Dec 2026 13:32:19 +0000",
+      "timestamp": 1798205539.0
+    },
+    {
+      "title": "Workflows in the AI Era: Custom AI IDE Based on Herdr",
+      "link": "https://sidelch.pages.dev/custom-ai-ide-based-on-herdr",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Fri, 25 Dec 2026 13:17:24 +0000",
+      "timestamp": 1798204644.0
+    },
+    {
+      "title": "From AI to Intelligent Art – Lydia, a Fractal-Recursive ChatGPT Plugin",
+      "link": "https://lydia.intelligent-art.workers.dev/en/",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Fri, 25 Dec 2026 13:05:32 +0000",
+      "timestamp": 1798203932.0
+    },
+    {
+      "title": "Show HN: AgentVitrina – make a WooCommerce store readable by AI (llms.txt)",
+      "link": "https://github.com/rgcglobalnetservices/agentvitrina",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Fri, 25 Dec 2026 12:26:47 +0000",
+      "timestamp": 1798201607.0
+    },
+    {
+      "title": "Jensen Huang and the dark side of the founder myth",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got [&#8230;]",
+      "image": null,
+      "source": "The Verge AI",
+      "published": "2026-12-25T07:00:00-05:00",
+      "timestamp": 1798200000.0
     },
     {
       "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
@@ -334,15 +352,6 @@
       "source": "The Verge AI",
       "published": "2026-12-23T07:00:00-05:00",
       "timestamp": 1798027200.0
-    },
-    {
-      "title": "This $99 phone has a vibe-codable OS",
-      "link": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
-      "summary": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operating systems like iOS, Android, and Linux, and instead ships with an open-source VioletOS [&#8230;]",
-      "image": null,
-      "source": "The Verge AI",
-      "published": "2026-12-23T05:39:56-05:00",
-      "timestamp": 1798022396.0
     },
     {
       "title": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point",
