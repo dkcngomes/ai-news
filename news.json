@@ -1,114 +1,204 @@
 {
-  "scraped_at": "2026-12-27T14:30:23.272090+00:00",
+  "scraped_at": "2026-12-27T19:42:48.421074+00:00",
   "count": 60,
   "items": [
     {
-      "title": "Ask HN: How do you use AI?",
-      "link": "https://news.ycombinator.com/item?id=51073956",
-      "summary": "I was catching up with a friend of mine and we both remarked how we use AI quite differently. He almost never uses voice while I use voice the majority of time, typically when I'm at home. At work (I go into the office everyday) I almost exclusively type lest we turn our office into a call center atmosphere. At home, I have all \"luxuries\" setup including remote access, tunneling, heavily customized OS, and recently features like skydive (incredible tech despite asking for too much). At work, we're locked down for obvious reasons so how I AI there is quite different which means I have to keep t",
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
       "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sun, 27 Dec 2026 14:08:42 +0000",
-      "timestamp": 1798380522.0
+      "source": "TechCrunch AI",
+      "published": "Sun, 27 Dec 2026 19:32:22 +0000",
+      "timestamp": 1798399942.0
     },
     {
-      "title": "Show HN: Quevvy – All-in-one AI app builder, BaaS, Auth, and hosting (free beta)",
-      "link": "https://quevvy.com/",
+      "title": "AI debt insurance cost surges to record level",
+      "link": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Sun, 27 Dec 2026 13:55:24 +0000",
-      "timestamp": 1798379724.0
+      "published": "Sun, 27 Dec 2026 19:28:49 +0000",
+      "timestamp": 1798399729.0
     },
     {
-      "title": "Arbinel: A soft fork of Forgejo open to contributions from anyone (AI too)",
-      "link": "https://codefloe.com/arbinel/arbinel",
+      "title": "Things AI won't do in 2027",
+      "link": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Sun, 27 Dec 2026 13:45:42 +0000",
-      "timestamp": 1798379142.0
+      "published": "Sun, 27 Dec 2026 19:18:59 +0000",
+      "timestamp": 1798399139.0
     },
     {
-      "title": "AI coding agent isn't done just because it says so",
-      "link": "https://reggieescobar.com/posts/ai-agent-definition-of-done/",
+      "title": "In an experiment, an AI model produced 52 citations. Only two were real",
+      "link": "https://theconversation.com/in-an-experiment-an-ai-model-produced-52-citations-only-two-were-real-297745",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Sun, 27 Dec 2026 13:33:09 +0000",
-      "timestamp": 1798378389.0
+      "published": "Sun, 27 Dec 2026 19:14:19 +0000",
+      "timestamp": 1798398859.0
     },
     {
-      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-      "link": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "title": "Ask HN: What's with the AI psychosis psyop on this forum these days?",
+      "link": "https://news.ycombinator.com/item?id=51076993",
+      "summary": "As in the title, I see multiple leading questions in Ask HN discussions heavily boosting AI's omnipotence and extreme market share of all code and solutions present in software companies, as well as a dooming job erosion of replacing everybody on this planet and more from their jobs, regardless of their profession, as it's apparently \"a matter of time\". Why is half of that written by freshly made accounts? Is this a coordinated psyop by some struggling AI lab or have people achieved full-state psychosis by now? I live in EU so haven't really seen a widespread unemployment even in software. Sur",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sun, 27 Dec 2026 19:03:14 +0000",
+      "timestamp": 1798398194.0
+    },
+    {
+      "title": "Drawing sheets for converting an old warehouse into a 5 MW AI data center",
+      "link": "https://www.kkdatasvc.com/lab/air-cooled-ai-data-center-design/",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Sun, 27 Dec 2026 13:29:24 +0000",
-      "timestamp": 1798378164.0
+      "published": "Sun, 27 Dec 2026 18:46:04 +0000",
+      "timestamp": 1798397164.0
     },
     {
-      "title": "AI Will Make Everything Cheaper. That's the Problem [video]",
-      "link": "https://youtu.be/JfvMBF_iyyA?si=7UFDRsMqaXxoR1uA",
+      "title": "Show HN: 2026 AI Wrapped – An interactive calendar of the year in AI",
+      "link": "https://wrapped2026.artfish.ai/",
+      "summary": "I wanted to see what a year in AI looked like on a single calendar. How often did a new model come out? What else happened on those days? This is a curated look at 2026 through publicly documented releases, research, incidents and legislation. Try it on mobile too! :) One thing to note - even though I had different agents double and triple check the data there may still be discrepancies or errors. Pls let me know if you find any!",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sun, 27 Dec 2026 18:12:43 +0000",
+      "timestamp": 1798395163.0
+    },
+    {
+      "title": "Doctors worried after AI found to abandon medical advice as patients push back",
+      "link": "https://www.theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Sun, 27 Dec 2026 12:55:54 +0000",
-      "timestamp": 1798376154.0
+      "published": "Sun, 27 Dec 2026 18:01:31 +0000",
+      "timestamp": 1798394491.0
     },
     {
-      "title": "How Frontier AI training works today – Jeremy Howard [video]",
-      "link": "https://www.youtube.com/watch?v=NEU1LLmMOqw",
+      "title": "My ongoing experiment in accelerating research with AI",
+      "link": "https://joshuagans.substack.com/p/my-ongoing-experiment-in-accelerating",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Sun, 27 Dec 2026 12:46:59 +0000",
-      "timestamp": 1798375619.0
+      "published": "Sun, 27 Dec 2026 17:58:04 +0000",
+      "timestamp": 1798394284.0
     },
     {
-      "title": "Ranking S A B C is the new AI slop?",
-      "link": "https://news.ycombinator.com/item?id=51073202",
+      "title": "Catch common usability problems (with AI) before user testing",
+      "link": "https://www.userium.com/",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Sun, 27 Dec 2026 12:40:11 +0000",
-      "timestamp": 1798375211.0
+      "published": "Sun, 27 Dec 2026 17:46:06 +0000",
+      "timestamp": 1798393566.0
     },
     {
-      "title": "Show HN: Orso – open-source Mac app that turns a GitHub repo to an CMS with AI",
-      "link": "https://projectorso.cc/",
+      "title": "Radiance: Local AI inference engine for AMD GPUs",
+      "link": "https://git.stilldeadco.de/radiance/radiance-ro",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Sun, 27 Dec 2026 12:38:42 +0000",
-      "timestamp": 1798375122.0
+      "published": "Sun, 27 Dec 2026 17:44:52 +0000",
+      "timestamp": 1798393492.0
     },
     {
-      "title": "Show HN: FitCheck – estimate which local AI models your GPU can run",
-      "link": "https://redlinecortex.itch.io/fitcheck",
+      "title": "Show HN: System Design – I Learnt the Voice AI the Hard Way",
+      "link": "https://twitter.com/mahimaica/status/2136670868042326197",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Sun, 27 Dec 2026 12:24:36 +0000",
-      "timestamp": 1798374276.0
+      "published": "Sun, 27 Dec 2026 17:36:11 +0000",
+      "timestamp": 1798392971.0
     },
     {
-      "title": "AI coding will increase your incident rate",
-      "link": "https://www.sylvainkalache.com/blog/ai-coding-will-increase-your-incident-rate",
+      "title": "Large AI data centers reach 100 MW in a median of 2.5 years",
+      "link": "https://epoch.ai/data-insights/ai-data-center-build-times",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Sun, 27 Dec 2026 12:19:14 +0000",
-      "timestamp": 1798373954.0
+      "published": "Sun, 27 Dec 2026 17:29:31 +0000",
+      "timestamp": 1798392571.0
     },
     {
-      "title": "'Hacking has been democratised': banks face onslaught of AI-assisted attacks",
-      "link": "https://www.ft.com/content/9b2d18ba-b173-4bb6-9609-c71bb02b536b",
+      "title": "Weaponized AI makes cybersecurity my top play in 2027 – investor Rick Heitzmann",
+      "link": "https://news.ycombinator.com/item?id=51076089",
+      "summary": "A tech investor known for his early stakes in Airbnb and Shopify lists cybersecurity as his top play going into the new year. FirstMark Capital founder and partner Rick Heitzmann has aggressive investments across the space because advancements in artificial intelligence are making it easier and cheaper to stage cyberattacks. “AI is not only going to empower people, but it’s going to empower the bad guys also. And so, it’s going to be spy versus spy especially if you have the old systems,” he told CNBC’s “Fast Money” on Tuesday. “Old systems of record are going to be constantly under attack, an",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sun, 27 Dec 2026 17:28:52 +0000",
+      "timestamp": 1798392532.0
+    },
+    {
+      "title": "I put AI in a Soviet toy car",
+      "link": "https://www.youtube.com/watch?v=6ObvhGhQrnI",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Sun, 27 Dec 2026 11:10:02 +0000",
-      "timestamp": 1798369802.0
+      "published": "Sun, 27 Dec 2026 17:01:40 +0000",
+      "timestamp": 1798390900.0
+    },
+    {
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+      "image": null,
+      "source": "TechCrunch AI",
+      "published": "Sun, 27 Dec 2026 17:00:00 +0000",
+      "timestamp": 1798390800.0
+    },
+    {
+      "title": "Quisling AI Devs",
+      "link": "https://kolektiva.social/@LeftistLawyer/117859236972552656",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sun, 27 Dec 2026 16:51:47 +0000",
+      "timestamp": 1798390307.0
+    },
+    {
+      "title": "AI agent swarm and a terminated 18-year family YouTube archive",
+      "link": "https://channel-recovery.apps.grok.bot",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sun, 27 Dec 2026 16:40:43 +0000",
+      "timestamp": 1798389643.0
+    },
+    {
+      "title": "The human workforce behind AI",
+      "link": "https://www.youtube.com/watch?v=HYo5TSF_TR4",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sun, 27 Dec 2026 16:38:17 +0000",
+      "timestamp": 1798389497.0
+    },
+    {
+      "title": "Year in review 2026 – AI Pilled",
+      "link": "https://andrewpwheeler.com/2026/12/22/year-in-review-2026-ai-pilled/",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sun, 27 Dec 2026 15:58:25 +0000",
+      "timestamp": 1798387105.0
+    },
+    {
+      "title": "Yo chat check AI hardware builder pls",
+      "link": "https://www.artano.dev/",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sun, 27 Dec 2026 15:57:41 +0000",
+      "timestamp": 1798387061.0
+    },
+    {
+      "title": "AI, anacron backdoor, analysis of social dynamics",
+      "link": "https://fedi.slightly.tech/@joepie91/statuses/01MAPPCMXE1V0T3C57QE6987S2",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sun, 27 Dec 2026 15:51:28 +0000",
+      "timestamp": 1798386688.0
     },
     {
       "title": "Vibe Printing Is the Future of Manufacturing",
@@ -120,15 +210,6 @@
       "timestamp": 1798369200.0
     },
     {
-      "title": "AI-Mediated Scholarly Production and Epistemic Collapse in Political Science [pdf]",
-      "link": "https://www.jamesbisbee.com/epistemic-collapse/EpistemicCollapse_BisbeeClinton.pdf",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sun, 27 Dec 2026 10:40:22 +0000",
-      "timestamp": 1798368022.0
-    },
-    {
       "title": "It’s Official. I’m a Widget Guy Now",
       "link": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
       "summary": "After I used Anthropic’s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own space.",
@@ -136,69 +217,6 @@
       "source": "Wired AI",
       "published": "Sun, 27 Dec 2026 10:30:00 +0000",
       "timestamp": 1798367400.0
-    },
-    {
-      "title": "Ask HN: Why are certain projects AI-rewrite resistent?",
-      "link": "https://news.ycombinator.com/item?id=51072317",
-      "summary": "After multiple years of both Rust and powerful AI models, we've seen incredible projects such as unkernel [0], the artcraft-stack [1], countless browser and javascript engines. But some projects have not seen a serious rewrite. ffmpeg [2] is one, clickhouse [3] another, I'm sure there are many more. Why? What moat do they have? Are they so complex that it's not worth the effort? Is there no suitable language to complete the task? Since we live in a time where \"software is free\", finding out how to reach this moat is of great value to avoid redundancy. [0]: https://github.com/pithings/unkernel ",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sun, 27 Dec 2026 10:10:06 +0000",
-      "timestamp": 1798366206.0
-    },
-    {
-      "title": "(Bit dated now) Why a tiny social media post has mathematicians rethinking AI",
-      "link": "https://theconversation.com/hello-there-the-jacobian-conjecture-is-false-thanx-why-a-tiny-social-media-post-has-mathematicians-rethinking-ai-283883",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sun, 27 Dec 2026 10:09:22 +0000",
-      "timestamp": 1798366162.0
-    },
-    {
-      "title": "A guide for detecting AI Imagery [pdf]",
-      "link": "https://aiforensics.org/uploads/Human_Guide_Detecting_AI_Imagery.pdf",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sun, 27 Dec 2026 10:05:46 +0000",
-      "timestamp": 1798365946.0
-    },
-    {
-      "title": "Ask HN: Do you have a favorite AI model for programming? Why?",
-      "link": "https://news.ycombinator.com/item?id=51072284",
-      "summary": "There are some folks who claim they only use whatever was released most recently, regardless of lab, though I don't fully understand why you'd want change your tools more often than you can get used to their quirks and habits. But nearly everyone I know uses Anthropic models, myself included. Anecdotally, it seems to me that when a specific agent is mentioned here, it's almost always Claude. I know they've had a pretty good streak this year, but it seems to me like there may be some brand loyalty. Twitter seems to have a population of Grok enjoyers who insist all the other labs are too censori",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sun, 27 Dec 2026 10:05:26 +0000",
-      "timestamp": 1798365926.0
-    },
-    {
-      "title": "Ask HN: Do you think AI is capable of making VR mainstream",
-      "link": "https://news.ycombinator.com/item?id=51072085",
-      "summary": "We’ve seen VR have trouble getting properly adopted. Part of it seems to be hardware, some of it software. How do you think the next 5 years will go with VR?",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sun, 27 Dec 2026 09:27:30 +0000",
-      "timestamp": 1798363650.0
-    },
-    {
-      "title": "Advent of Puzzles: 50k players in a month, AI cheaters, and revenue",
-      "link": "https://adventofpuzzles.io/blog/25-days-advent-of-puzzles",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sun, 27 Dec 2026 09:24:46 +0000",
-      "timestamp": 1798363486.0
-    },
-    {
-      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-      "link": "https://www.nippon.com/en/articles/-/58275",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sun, 27 Dec 2026 09:16:39 +0000",
-      "timestamp": 1798362999.0
     },
     {
       "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
@@ -523,24 +541,6 @@
       "source": "TechCrunch AI",
       "published": "Mon, 21 Dec 2026 21:35:40 +0000",
       "timestamp": 1797888940.0
-    },
-    {
-      "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
-      "link": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
-      "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
-      "image": null,
-      "source": "TechCrunch AI",
-      "published": "Mon, 21 Dec 2026 20:14:47 +0000",
-      "timestamp": 1797884087.0
-    },
-    {
-      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-      "link": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
-      "summary": "Pricing will remain the same for both models.",
-      "image": null,
-      "source": "TechCrunch AI",
-      "published": "Mon, 21 Dec 2026 19:30:00 +0000",
-      "timestamp": 1797881400.0
     }
   ]
 }
