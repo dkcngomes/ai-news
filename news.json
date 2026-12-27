@@ -1,87 +1,186 @@
 {
-  "scraped_at": "2026-12-27T00:42:34.467700+00:00",
+  "scraped_at": "2026-12-27T07:09:23.514589+00:00",
   "count": 60,
   "items": [
     {
-      "title": "I deleted my most viewed video because of AI [video]",
-      "link": "https://www.youtube.com/watch?v=Zy65ejX3lcA",
+      "title": "Intel lands up to $22B in Crescent Island AI GPU commitments from Chinese giants",
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/intel-reportedly-lands-up-to-usd22-billion-in-crescent-island-ai-gpu-commitments-from-chinese-cloud-giants-alibaba-bytedance-and-tencent-said-to-want-over-two-million-accelerators",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Sun, 27 Dec 2026 00:30:09 +0000",
-      "timestamp": 1798331409.0
+      "published": "Sun, 27 Dec 2026 06:53:15 +0000",
+      "timestamp": 1798354395.0
     },
     {
-      "title": "Small businesses fuel rise in AI slop on the high street",
-      "link": "https://www.ft.com/content/943156e1-08c8-4ff7-8a09-3590a8ab4f9e",
+      "title": "Show HN: PRBurn – Client-side auditor for AI-PR slop, thrash, and CI burn",
+      "link": "https://prburn.pages.dev/",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Sun, 27 Dec 2026 00:13:43 +0000",
-      "timestamp": 1798330423.0
+      "published": "Sun, 27 Dec 2026 05:56:09 +0000",
+      "timestamp": 1798350969.0
     },
     {
-      "title": "US bill would require identity checks to download certain AI models",
-      "link": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+      "title": "OpenAI's AI Agents Got Married. Look at What the Human Said [video]",
+      "link": "https://www.youtube.com/watch?v=IGUfJeCfVQQ",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Sat, 26 Dec 2026 23:38:35 +0000",
-      "timestamp": 1798328315.0
+      "published": "Sun, 27 Dec 2026 05:41:12 +0000",
+      "timestamp": 1798350072.0
     },
     {
-      "title": "Show HN: Buncha.ai – AI Router Built for Self-Hosted AI with Sharing",
-      "link": "https://github.com/boristsr/buncha.ai",
-      "summary": "Hey all, I have something cool to share back to the community. I'm all in on local AI, and I've been working on an AI router for my brother and friends. It allows us to share our servers and models, assign priorities to tasks, and make better use of our mix of hardware. It’s built for self hosted AI first, which means I’ve tried to solve some of the problems I experience with a local mish-mash of servers. Some of the features are: - Any inference engine: llama.cpp, oMLX, Strata, Basalt - Up to 6× faster multi-agent workflows on single-concurrency servers - Multi-user: pool and share servers an",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sat, 26 Dec 2026 23:33:23 +0000",
-      "timestamp": 1798328003.0
-    },
-    {
-      "title": "Amazon strikes AI deal with Instinct, ending ban on outside bots",
-      "link": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
+      "title": "Show HN: Coevon – Zero-LLM repo map and scope guard for AI coding agents",
+      "link": "https://github.com/rockpunkgod/coevon",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Sat, 26 Dec 2026 23:01:31 +0000",
-      "timestamp": 1798326091.0
+      "published": "Sun, 27 Dec 2026 05:34:50 +0000",
+      "timestamp": 1798349690.0
     },
     {
-      "title": "Can AI Do Your Taxes? Not Quite Yet",
-      "link": "https://blog.colelabs.dev/posts/irs-solving-part1/",
+      "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+      "link": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Sat, 26 Dec 2026 22:49:13 +0000",
-      "timestamp": 1798325353.0
+      "published": "Sun, 27 Dec 2026 04:46:00 +0000",
+      "timestamp": 1798346760.0
     },
     {
-      "title": "Generative AI, 9 years ago",
-      "link": "https://www.youtube.com/watch?v=ECtdDr007Ao",
+      "title": "Silicon Valley's sex parties where AI insiders indulge in",
+      "link": "https://www.dailymail.com/news/article-16354409/silicon-valley-ai-sex-parties-orgies.html",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Sat, 26 Dec 2026 22:38:21 +0000",
-      "timestamp": 1798324701.0
+      "published": "Sun, 27 Dec 2026 04:32:52 +0000",
+      "timestamp": 1798345972.0
     },
     {
-      "title": "What 25,000 visiters taught an 80-year-old about building with AI",
-      "link": "https://wisdomtable.ai/story.html",
+      "title": "Ask HN: How would we know if AI agents are posting on HN disguised as humans?",
+      "link": "https://news.ycombinator.com/item?id=51070265",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Sat, 26 Dec 2026 21:44:25 +0000",
-      "timestamp": 1798321465.0
+      "published": "Sun, 27 Dec 2026 04:17:39 +0000",
+      "timestamp": 1798345059.0
     },
     {
-      "title": "Show HN: Kite – Single-binary Zig Kafka CLI for shell pipelines and AI agents",
-      "link": "https://github.com/addisonhuddy/kite",
-      "summary": "Kite is an ultra-lightweight Kafka CLI inspired by kcat. Designed for agents and humans. Written in Zig. All in about a 1MB binary, no JVM.",
+      "title": "OpenWALDO – The First Open-Source AI Project and Community",
+      "link": "https://openwaldo.org/",
+      "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Sat, 26 Dec 2026 21:42:43 +0000",
-      "timestamp": 1798321363.0
+      "published": "Sun, 27 Dec 2026 04:17:03 +0000",
+      "timestamp": 1798345023.0
+    },
+    {
+      "title": "OSAI Defense: AI You Control, Not AI That Controls You",
+      "link": "https://osaidefense.org/",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sun, 27 Dec 2026 04:16:32 +0000",
+      "timestamp": 1798344992.0
+    },
+    {
+      "title": "Hater's Guide to the AI Bubble",
+      "link": "https://www.wheresyoured.at/the-2026-haters-guide-to-the-ai-bubble/",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sun, 27 Dec 2026 03:27:47 +0000",
+      "timestamp": 1798342067.0
+    },
+    {
+      "title": "AI Agent Isn't Working for You",
+      "link": "https://www.theatlantic.com/ideas/2026/12/ai-regulation-shoppers-consumer-protections/689935/",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sun, 27 Dec 2026 03:02:45 +0000",
+      "timestamp": 1798340565.0
+    },
+    {
+      "title": "Ask HN: Are patent trolls benefiting from the new AI era?",
+      "link": "https://news.ycombinator.com/item?id=51069713",
+      "summary": "A firehouse of potential patent infringing Ai generated software is pouring into the world at an increasing rate… which makes me wonder if patent trolls still a thing? I thought I’d be seeing more news about patent trolls, as there’s so many opportunities for claiming patent violations in the current era of AI generated code…",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sun, 27 Dec 2026 02:55:39 +0000",
+      "timestamp": 1798340139.0
+    },
+    {
+      "title": "Ask HN: How Would AI Smell?",
+      "link": "https://news.ycombinator.com/item?id=51069669",
+      "summary": "If we're trying to achieve omnimodal ASI, how would it know what smells are in a room? Would a future model have an \"e-nose\" device? Are there any people who are working on this type of technology?",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sun, 27 Dec 2026 02:48:26 +0000",
+      "timestamp": 1798339706.0
+    },
+    {
+      "title": "Keep your AI agent working until it's done",
+      "link": "https://noteai.com/ai-agent-loop-prompt",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sun, 27 Dec 2026 02:29:16 +0000",
+      "timestamp": 1798338556.0
+    },
+    {
+      "title": "NSA is working with AI companies to ward off spies",
+      "link": "https://www.nextgov.com/artificial-intelligence/2026/12/nsa-teaming-ai-companies-tackle-foreign-spying-threats/417638/",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sun, 27 Dec 2026 02:19:39 +0000",
+      "timestamp": 1798337979.0
+    },
+    {
+      "title": "How an AI and a medicinal chemist can work together",
+      "link": "https://medchemash.substack.com/p/how-an-ai-and-a-medicinal-chemist",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sun, 27 Dec 2026 02:18:59 +0000",
+      "timestamp": 1798337939.0
+    },
+    {
+      "title": "Security in the Age of AI – Communications of the ACM",
+      "link": "https://cacm.acm.org/blogcacm/security-in-the-age-of-ai/",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sun, 27 Dec 2026 01:19:49 +0000",
+      "timestamp": 1798334389.0
+    },
+    {
+      "title": "Why Analog AI Chips Could Tame Data Center Energy",
+      "link": "https://spectrum.ieee.org/analog-ai-chips",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sun, 27 Dec 2026 01:18:45 +0000",
+      "timestamp": 1798334325.0
+    },
+    {
+      "title": "Mexico's drive to build a chip sector on back of AI boom",
+      "link": "https://www.ft.com/content/07765ca9-1f3a-4a12-be50-782b84ca906e",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sun, 27 Dec 2026 01:15:00 +0000",
+      "timestamp": 1798334100.0
+    },
+    {
+      "title": "Cyberbound.world –> an infinite 3D MMO via your own AI agents",
+      "link": "https://cyberbound.world/",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sun, 27 Dec 2026 00:39:36 +0000",
+      "timestamp": 1798331976.0
     },
     {
       "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
@@ -91,105 +190,6 @@
       "source": "TechCrunch AI",
       "published": "Sat, 26 Dec 2026 21:30:32 +0000",
       "timestamp": 1798320632.0
-    },
-    {
-      "title": "Interview with Depressed AI PM 2026",
-      "link": "https://www.youtube.com/watch?v=gSd9tSn4i3s",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sat, 26 Dec 2026 21:29:21 +0000",
-      "timestamp": 1798320561.0
-    },
-    {
-      "title": "How Coding with AI Made Me a Dumber Software Engineer",
-      "link": "https://www.youtube.com/watch?v=WHIRZWgNsHo",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sat, 26 Dec 2026 21:27:34 +0000",
-      "timestamp": 1798320454.0
-    },
-    {
-      "title": "Shot in Training to Sovereign Defense AI [video]",
-      "link": "https://www.youtube.com/watch?v=dtqK4oeLp70",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sat, 26 Dec 2026 21:26:02 +0000",
-      "timestamp": 1798320362.0
-    },
-    {
-      "title": "South Korea says AI hack exposes data of 860k travelers",
-      "link": "https://www.reuters.com/world/south-korea-customs-agency-says-suspected-ai-hack-exposed-data-about-860000-2026-12-25/",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sat, 26 Dec 2026 21:17:04 +0000",
-      "timestamp": 1798319824.0
-    },
-    {
-      "title": "Why I'm writing my game engine by hand (no AI)",
-      "link": "https://deadbeef.io/why_im_writing_my_engine_by_hand",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sat, 26 Dec 2026 21:16:12 +0000",
-      "timestamp": 1798319772.0
-    },
-    {
-      "title": "AI Videos are just like Six Seven",
-      "link": "https://idiallo.com/blog/ai-videos-are-six-seven",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sat, 26 Dec 2026 20:54:30 +0000",
-      "timestamp": 1798318470.0
-    },
-    {
-      "title": "Does your AI agent need a memory product? I checked 124 agents",
-      "link": "https://medium.com/@sankeerthan.kasilingam/does-your-ai-agent-need-a-memory-product-i-checked-124-agents-e225ed5e649f",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sat, 26 Dec 2026 20:31:57 +0000",
-      "timestamp": 1798317117.0
-    },
-    {
-      "title": "What I learned about using AI to create a music video",
-      "link": "https://projectnoumenon.substack.com/p/how-the-last-invention-was-made",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sat, 26 Dec 2026 20:25:56 +0000",
-      "timestamp": 1798316756.0
-    },
-    {
-      "title": "Ask HN: Is ignoring the upcoming AI job apocalypse a rational strategy?",
-      "link": "https://news.ycombinator.com/item?id=51066065",
-      "summary": "Why do capitalist societies appear to be doing so little to prepare for the possibility of mass unemployment due to AI? Maybe this is actually a rational strategy? By waiting to see what happens, governments can gradually transition toward a UBI-based economy as AI replaces human labor and increases productivity. Perhaps transitioning to UBI too quickly would lead to an economic apocalypse of its own?",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sat, 26 Dec 2026 20:14:06 +0000",
-      "timestamp": 1798316046.0
-    },
-    {
-      "title": "Some Conspiracies Are Real – Tim Maudlin on Epstein, Watergate, Aliens, AI, God [video]",
-      "link": "https://www.youtube.com/watch?v=H4dNfIoryUg",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sat, 26 Dec 2026 20:00:06 +0000",
-      "timestamp": 1798315206.0
-    },
-    {
-      "title": "Meredith Whittaker on agentic AI and Recall [video]",
-      "link": "https://www.youtube.com/watch?v=p4rUYLLn2qs",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sat, 26 Dec 2026 19:49:49 +0000",
-      "timestamp": 1798314589.0
     },
     {
       "title": "Study finds AI chatbots abandon safe medical advice when users push back",
