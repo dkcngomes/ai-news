@@ -1,186 +1,240 @@
 {
-  "scraped_at": "2026-12-28T06:19:48.745535+00:00",
+  "scraped_at": "2026-12-28T17:44:08.494169+00:00",
   "count": 60,
   "items": [
     {
-      "title": "Ask HN: What does AI 2.0 look like?",
-      "link": "https://news.ycombinator.com/item?id=51082303",
-      "summary": "Let's say that this AI bubble pops and the big players either shutdown or pivot drastically, what does the next round of AI look like (software, tools, harnesses, usage, etc..)? I think about the Dot Com bubble. It had a big impact, but it's not like the web faded away, it actually got better. AI isn't going anywhere, but it might take a new shape. Thoughts?",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Mon, 28 Dec 2026 05:26:04 +0000",
-      "timestamp": 1798435564.0
-    },
-    {
-      "title": "Trump will not sign China AI chip bill but will let it become law",
-      "link": "https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/",
+      "title": "What Good Is Money If AI Doesn't Need It?",
+      "link": "https://nubis.ma/philosophy/money-as-a-database-part-2-ai/",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Mon, 28 Dec 2026 04:31:51 +0000",
-      "timestamp": 1798432311.0
+      "published": "Mon, 28 Dec 2026 17:28:32 +0000",
+      "timestamp": 1798478912.0
     },
     {
-      "title": "Gmbrank.ai",
-      "link": "https://gmbrank.ai",
+      "title": "Ask HN: Are your customers using AI in ways you didn't expect?",
+      "link": "https://news.ycombinator.com/item?id=51090867",
+      "summary": "Almost two years ago, I shared my little flipbook business here [0]. Some of you might remember it. My wife and I turn videos into printed flipbooks. One of the reasons we got into this was to get away from the digital noise. And more recently, the AI slop. As it turns out, you can't hide. We're seeing a 150% MoM increase in customers coming from ChatGPT. I figured people were asking it for gift ideas and getting recommendations for our flipbooks. But we started receiving more and more orders with AI-generated videos. Apparently, people are generating images in ChatGPT, connecting them into a ",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Mon, 28 Dec 2026 17:28:31 +0000",
+      "timestamp": 1798478911.0
+    },
+    {
+      "title": "Gartner put out this weird Hype Cycle for AI",
+      "link": "https://twitter.com/emollick/status/2137568257704165653",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Mon, 28 Dec 2026 04:21:09 +0000",
-      "timestamp": 1798431669.0
+      "published": "Mon, 28 Dec 2026 17:26:02 +0000",
+      "timestamp": 1798478762.0
     },
     {
-      "title": "Put an AI agent to work in your systems",
-      "link": "https://www.qaalia.com/",
+      "title": "My AI-guardrails for JVM projects",
+      "link": "https://blog.frankel.ch/ai-guardrails-jvm-projects/",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Mon, 28 Dec 2026 04:19:05 +0000",
-      "timestamp": 1798431545.0
+      "published": "Mon, 28 Dec 2026 17:22:30 +0000",
+      "timestamp": 1798478550.0
     },
     {
-      "title": "Ask HN: Is there a GPL for AI training data?",
-      "link": "https://news.ycombinator.com/item?id=51081658",
-      "summary": "Suppose an author or content creator were to publish something on the internet with this LICENSE: Copyright 2027 . Permission given to copy or distribute this work freely, as long as the terms of this license are respected. If this work is included in the training data of any AI, the party training that AI agrees that the architecture and weights of that AI are released as open source. Would this work?",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Mon, 28 Dec 2026 04:06:49 +0000",
-      "timestamp": 1798430809.0
-    },
-    {
-      "title": "Western public opinion towards AI defined by distrust",
-      "link": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
+      "title": "Show HN: Pyrus – Review AI plan.md files with inline notes and live diff",
+      "link": "https://github.com/Insight4Core/markdown_reader",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Mon, 28 Dec 2026 03:48:02 +0000",
-      "timestamp": 1798429682.0
+      "published": "Mon, 28 Dec 2026 17:02:52 +0000",
+      "timestamp": 1798477372.0
     },
     {
-      "title": "Microsoft CEO admits he's not convinced AI is improving people's lives",
-      "link": "https://www.windowscentral.com/microsoft/microsoft-ceo-admits-hes-not-convinced-ai-is-improving-peoples-lives-i-sometimes-catch-myself-wondering-whether-any-of-this-will-actually-leave-people-better-off",
+      "title": "Meta Is Paying $100M a Year to License News for AI, Court Filing Says",
+      "link": "https://www.businessinsider.com/meta-paying-100-million-year-license-news-ai-court-filing-2026-12",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Mon, 28 Dec 2026 03:46:30 +0000",
-      "timestamp": 1798429590.0
+      "published": "Mon, 28 Dec 2026 16:55:57 +0000",
+      "timestamp": 1798476957.0
     },
     {
-      "title": "Ask HN: Google AI CLI/API users, what are you doing to reduce the blast radius?",
-      "link": "https://news.ycombinator.com/item?id=51081334",
-      "summary": "I am interested in trying out Google's AI offerings for development purposes, but I've seen too many instances of peoples' Google accounts being frozen or nuked for running afoul of the terms of service, and with companies adding more restrictions to models, I feel like inadvertently violating policies is only going to become easier. What are people doing to reduce the blast radius for this type of issue? Are you using separate accounts, and if so, has anyone seen this work as an effective method in practice, meaning your AI-specific account was banned while your main was left in-tact.",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Mon, 28 Dec 2026 03:30:28 +0000",
-      "timestamp": 1798428628.0
-    },
-    {
-      "title": "Meredith Whittaker explains risks of Agentic AI [video]",
-      "link": "https://www.youtube.com/shorts/1iT2IlCkCE8",
+      "title": "Turning a 2019 Intel MacBook Pro into a 6.7 W Linux AI agent worker",
+      "link": "https://twitter.com/feriniqation/status/2137591689241845938",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Mon, 28 Dec 2026 03:25:45 +0000",
-      "timestamp": 1798428345.0
+      "published": "Mon, 28 Dec 2026 16:49:41 +0000",
+      "timestamp": 1798476581.0
     },
     {
-      "title": "Ask HN: Forward AI Deploy Engineer. How to Get Ready?",
-      "link": "https://news.ycombinator.com/item?id=51080572",
-      "summary": "Hey, im interested in some positions on fwd ai deploy engineering jobs, but i don’t know to what extent i should prepare my programming skills (coding/data structures/algorithms…) so leet code problems, are they still a must today? Will they assess me on them? Do i need to spend time on them again like good old days?",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Mon, 28 Dec 2026 02:00:00 +0000",
-      "timestamp": 1798423200.0
-    },
-    {
-      "title": "REST API for AI agents to delegate real-world tasks to human proxies",
-      "link": "https://proxysack.ai/for-developers",
+      "title": "Bakers bemoan impossible cake designs inspired by AI",
+      "link": "https://www.theguardian.com/food/2026/dec/28/bakers-bemoan-impossible-cake-designs-inspired-by-ai",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Mon, 28 Dec 2026 01:44:06 +0000",
-      "timestamp": 1798422246.0
+      "published": "Mon, 28 Dec 2026 16:43:21 +0000",
+      "timestamp": 1798476201.0
     },
     {
-      "title": "Skill for leveraging Claude to save money on Flux.ai PCB design",
-      "link": "https://github.com/chrissnell/flux-pcb-design",
+      "title": "\"Is the AI Industry AIght?\"",
+      "link": "https://bengoldsworthy.net/blog/posts/is-the-ai-industry-aight/",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Mon, 28 Dec 2026 01:38:50 +0000",
-      "timestamp": 1798421930.0
+      "published": "Mon, 28 Dec 2026 16:31:37 +0000",
+      "timestamp": 1798475497.0
     },
     {
-      "title": "John Ioannidis: AI is generating \"false, fraudulent and fake\" medical research",
-      "link": "https://iai.tv/articles/john-ioannidis-ai-is-generating-false-fraudulent-and-fake-medical-research-auid-3703",
+      "title": "Doomerism is more exhausting than AI",
+      "link": "https://news.ycombinator.com/item?id=51089986",
+      "summary": "Over the last week the HN frontpage has been absolutely full to the brim with negativity. People mourning the perceived loss of their careers, people giving up on the things that have brought them happiness and satisfaction for decades, \"I'm exhausted\", \"I give up\", \"AI is the worst invention of mankind\", \"Open source is broken\", \"A funeral for coding\". It's endless, and it's endlessly depressing. I've been on this site for more than 17 years, and I've never seen such hopelessness. This should be the most exciting time to be a software developer. We have a new primitive in our toolbox, one tha",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Mon, 28 Dec 2026 16:29:37 +0000",
+      "timestamp": 1798475377.0
+    },
+    {
+      "title": "Economic growth under transformative AI",
+      "link": "https://www.annualreviews.org/content/journals/10.1146/annurev-economics-051624-061002",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Mon, 28 Dec 2026 01:27:50 +0000",
-      "timestamp": 1798421270.0
+      "published": "Mon, 28 Dec 2026 16:29:15 +0000",
+      "timestamp": 1798475355.0
     },
     {
-      "title": "Show HN: Study1Central – Offline-first study workspace (BYOK AI or Ollama)",
-      "link": "https://study1central.pages.dev/",
+      "title": "I Love an AI Song. So What?",
+      "link": "https://www.theatlantic.com/culture/2026/12/ai-music-2026-two-shell/689969/",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Mon, 28 Dec 2026 01:15:40 +0000",
-      "timestamp": 1798420540.0
+      "published": "Mon, 28 Dec 2026 16:28:43 +0000",
+      "timestamp": 1798475323.0
     },
     {
-      "title": "BurnGuard – a local circuit breaker for runaway AI coding agent spend",
-      "link": "https://burnguard.app.workbuddy.host/?sharecode=CNLQQWJQRL",
+      "title": "The AI-pilled are freaking out abt recursive self-improvement, but you shouldn't",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/24/what-is-recursive-self-improvement-rsi/5317844",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Mon, 28 Dec 2026 01:10:04 +0000",
-      "timestamp": 1798420204.0
+      "published": "Mon, 28 Dec 2026 16:25:48 +0000",
+      "timestamp": 1798475148.0
     },
     {
-      "title": "How hospitals are integrating AI while trying to protect privacy",
-      "link": "https://www.cbc.ca/news/health/ai-sickkids-hospital-wait-times-radiologists-9.7471581",
+      "title": "Aptiv's Model Runner Controller: A Unified Software Layer for Automotive Edge AI",
+      "link": "https://www.aptiv.com/en/insights/article/a-unified-software-layer-for-automotive-edge-ai",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Mon, 28 Dec 2026 01:09:11 +0000",
-      "timestamp": 1798420151.0
+      "published": "Mon, 28 Dec 2026 15:50:15 +0000",
+      "timestamp": 1798473015.0
     },
     {
-      "title": "Indian courts have more than 50M pending cases – can AI help?",
-      "link": "https://www.bbc.com/news/articles/cj93rx4wy4dro",
+      "title": "Attacker Stole Oh-My-Pi's AI Bot Key, Then Planted Rules the Bot Followed",
+      "link": "https://safedep.io/blog/oh-my-pi-roboomp-memory",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Mon, 28 Dec 2026 01:05:58 +0000",
-      "timestamp": 1798419958.0
+      "published": "Mon, 28 Dec 2026 15:49:44 +0000",
+      "timestamp": 1798472984.0
     },
     {
-      "title": "Can we just not? A manifesto on defeating the AI apocalypse with laziness",
-      "link": "https://www.theguardian.com/technology/ng-interactive/2026/dec/27/artificial-intelligence-can-we-just-not",
+      "title": "Socratic AI Training for Epistemic Integrity (May 2026)",
+      "link": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6376220",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Mon, 28 Dec 2026 00:52:18 +0000",
-      "timestamp": 1798419138.0
+      "published": "Mon, 28 Dec 2026 15:33:29 +0000",
+      "timestamp": 1798472009.0
     },
     {
-      "title": "AI in 2050: Three obsessions and a utopia",
-      "link": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+      "title": "Ask HN: What are your low/no AI side projects?",
+      "link": "https://news.ycombinator.com/item?id=51089024",
+      "summary": "I use a lot of AI in my work, sure. But I also like to have a project that's low or no AI just for funsies. Usually these are more challenging coding projects, not some throwaway webapp. Just curious if you have a project you like working on in your spare time? Maybe you use AI as a kind of smart IDE refactor, code search, or as a reference, but you type out 99% of the code yourself. Curious if you have a side project like this?",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Mon, 28 Dec 2026 15:25:15 +0000",
+      "timestamp": 1798471515.0
+    },
+    {
+      "title": "Show HN: LanzAudio – Free AI-narrated history, classics and sleep stories",
+      "link": "https://lanzaudio.app/library",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Mon, 28 Dec 2026 00:19:36 +0000",
-      "timestamp": 1798417176.0
+      "published": "Mon, 28 Dec 2026 15:17:39 +0000",
+      "timestamp": 1798471059.0
     },
     {
-      "title": "Can America beat China in open AI models?",
-      "link": "https://economist.com/business/2026/12/27/can-america-beat-china-in-open-ai-models",
+      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\" [&#8230;]",
+      "image": null,
+      "source": "The Verge AI",
+      "published": "2026-12-28T10:13:10-05:00",
+      "timestamp": 1798470790.0
+    },
+    {
+      "title": "Why AI labs want to slow down",
+      "link": "https://twitter.com/machinestein/status/2137566095917846733",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Mon, 28 Dec 2026 00:12:41 +0000",
-      "timestamp": 1798416761.0
+      "published": "Mon, 28 Dec 2026 15:12:16 +0000",
+      "timestamp": 1798470736.0
+    },
+    {
+      "title": "Hollywood inches toward acceptance of AI",
+      "link": "https://techxplore.com/news/2026-12-hollywood-inches-ai.html",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Mon, 28 Dec 2026 14:58:20 +0000",
+      "timestamp": 1798469900.0
+    },
+    {
+      "title": "I’m ready to hand my inbox over to AI",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+      "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is near [&#8230;]",
+      "image": null,
+      "source": "The Verge AI",
+      "published": "2026-12-28T08:00:00-05:00",
+      "timestamp": 1798462800.0
+    },
+    {
+      "title": "The year AI broke our faith in the written world",
+      "link": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+      "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being awarded to stories likely generated, or perhaps assisted, by large language models. [&#8230;]",
+      "image": null,
+      "source": "The Verge AI",
+      "published": "2026-12-28T07:30:00-05:00",
+      "timestamp": 1798461000.0
+    },
+    {
+      "title": "The AI race to where?",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+      "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to relaxing safety standards and accelerating the development [&#8230;]",
+      "image": null,
+      "source": "The Verge AI",
+      "published": "2026-12-28T07:00:00-05:00",
+      "timestamp": 1798459200.0
+    },
+    {
+      "title": "Math Drama Is Officially the Sexiest Drama",
+      "link": "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/",
+      "summary": "In 2026, AI came for the mathematicians, raising the question: Is anyone safe?",
+      "image": null,
+      "source": "Wired AI",
+      "published": "Mon, 28 Dec 2026 11:00:00 +0000",
+      "timestamp": 1798455600.0
+    },
+    {
+      "title": "The Most Dangerous People on the Internet in 2026",
+      "link": "https://www.wired.com/story/the-most-dangerous-people-on-the-internet-in-2026/",
+      "summary": "From AI leaders to Iranian hackers, here are the figures who made life online scarier and more out of control this year.",
+      "image": null,
+      "source": "Wired AI",
+      "published": "Mon, 28 Dec 2026 10:00:00 +0000",
+      "timestamp": 1798452000.0
     },
     {
       "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
@@ -408,42 +462,6 @@
       "timestamp": 1798042041.0
     },
     {
-      "title": "Claude is refusing to do a ton of math now",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-      "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrain new AI models and implemented what it describes as \"conservative\" safeguards [&#8230;]",
-      "image": null,
-      "source": "The Verge AI",
-      "published": "2026-12-23T10:13:22-05:00",
-      "timestamp": 1798038802.0
-    },
-    {
-      "title": "Friend’s AI pendant is now $999 per month",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
-      "summary": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new bar for expensive devices. Friend has now been redesigned as a \"much more premium experience,\" according [&#8230;]",
-      "image": null,
-      "source": "The Verge AI",
-      "published": "2026-12-23T09:03:21-05:00",
-      "timestamp": 1798034601.0
-    },
-    {
-      "title": "Meta is glasslighting me on smart glasses privacy",
-      "link": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
-      "summary": "Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should've eased fears from privacy advocates and concerned consumers. He said the feature automatically hides faces and bystander audio before [&#8230;]",
-      "image": null,
-      "source": "The Verge AI",
-      "published": "2026-12-23T07:30:00-05:00",
-      "timestamp": 1798029000.0
-    },
-    {
-      "title": "No human in the loop",
-      "link": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
-      "summary": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced its owner claims it renders the current K-12 model obsolete. Your family is likely wealthy by [&#8230;]",
-      "image": null,
-      "source": "The Verge AI",
-      "published": "2026-12-23T07:00:00-05:00",
-      "timestamp": 1798027200.0
-    },
-    {
       "title": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point",
       "link": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
       "summary": "The conversation around artificial intelligence and higher education shouldn’t just be about cheating.",
@@ -480,15 +498,6 @@
       "timestamp": 1797972231.0
     },
     {
-      "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
-      "link": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
-      "summary": "Anthropic’s Claude is getting better at writing decent patches for software vulnerabilities, not just finding bugs. But the latest numbers show defenders are still overwhelmed by flaws.",
-      "image": null,
-      "source": "Wired AI",
-      "published": "Tue, 22 Dec 2026 18:00:43 +0000",
-      "timestamp": 1797962443.0
-    },
-    {
       "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
       "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
       "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
@@ -523,15 +532,6 @@
       "source": "TechCrunch AI",
       "published": "Tue, 22 Dec 2026 13:33:18 +0000",
       "timestamp": 1797946398.0
-    },
-    {
-      "title": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
-      "link": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
-      "summary": "Some of 2026’s biggest movies at the box office—The Odyssey, Backrooms, Dune: Part Three—looked nothing like the slop filling social media feeds. Filmmakers should take note.",
-      "image": null,
-      "source": "Wired AI",
-      "published": "Tue, 22 Dec 2026 11:00:00 +0000",
-      "timestamp": 1797937200.0
     },
     {
       "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
