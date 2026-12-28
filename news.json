@@ -1,87 +1,186 @@
 {
-  "scraped_at": "2026-12-27T23:48:48.548364+00:00",
+  "scraped_at": "2026-12-28T06:19:48.745535+00:00",
   "count": 60,
   "items": [
     {
-      "title": "Why AI still misses half the jokes in a phone call",
-      "link": "https://peoplemakethings.com/not-literally",
+      "title": "Ask HN: What does AI 2.0 look like?",
+      "link": "https://news.ycombinator.com/item?id=51082303",
+      "summary": "Let's say that this AI bubble pops and the big players either shutdown or pivot drastically, what does the next round of AI look like (software, tools, harnesses, usage, etc..)? I think about the Dot Com bubble. It had a big impact, but it's not like the web faded away, it actually got better. AI isn't going anywhere, but it might take a new shape. Thoughts?",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Mon, 28 Dec 2026 05:26:04 +0000",
+      "timestamp": 1798435564.0
+    },
+    {
+      "title": "Trump will not sign China AI chip bill but will let it become law",
+      "link": "https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Sun, 27 Dec 2026 23:41:45 +0000",
-      "timestamp": 1798414905.0
+      "published": "Mon, 28 Dec 2026 04:31:51 +0000",
+      "timestamp": 1798432311.0
     },
     {
-      "title": "Show HN: VersyxDesk – Remote desktop, built for humans and AI",
-      "link": "https://versyx.digital/versyxdesk/",
+      "title": "Gmbrank.ai",
+      "link": "https://gmbrank.ai",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Sun, 27 Dec 2026 23:38:50 +0000",
-      "timestamp": 1798414730.0
+      "published": "Mon, 28 Dec 2026 04:21:09 +0000",
+      "timestamp": 1798431669.0
     },
     {
-      "title": "AI Stock Investment Scouts",
-      "link": "https://deltaduck.club/scouts",
+      "title": "Put an AI agent to work in your systems",
+      "link": "https://www.qaalia.com/",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Sun, 27 Dec 2026 23:37:45 +0000",
-      "timestamp": 1798414665.0
+      "published": "Mon, 28 Dec 2026 04:19:05 +0000",
+      "timestamp": 1798431545.0
     },
     {
-      "title": "FeedNexus: Live Data Feeds for AI and Humans",
-      "link": "https://feednex.us",
+      "title": "Ask HN: Is there a GPL for AI training data?",
+      "link": "https://news.ycombinator.com/item?id=51081658",
+      "summary": "Suppose an author or content creator were to publish something on the internet with this LICENSE: Copyright 2027 . Permission given to copy or distribute this work freely, as long as the terms of this license are respected. If this work is included in the training data of any AI, the party training that AI agrees that the architecture and weights of that AI are released as open source. Would this work?",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Mon, 28 Dec 2026 04:06:49 +0000",
+      "timestamp": 1798430809.0
+    },
+    {
+      "title": "Western public opinion towards AI defined by distrust",
+      "link": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Sun, 27 Dec 2026 23:24:18 +0000",
-      "timestamp": 1798413858.0
+      "published": "Mon, 28 Dec 2026 03:48:02 +0000",
+      "timestamp": 1798429682.0
     },
     {
-      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-      "link": "https://www.bbc.com/news/articles/cr4ggw79p2qvo",
+      "title": "Microsoft CEO admits he's not convinced AI is improving people's lives",
+      "link": "https://www.windowscentral.com/microsoft/microsoft-ceo-admits-hes-not-convinced-ai-is-improving-peoples-lives-i-sometimes-catch-myself-wondering-whether-any-of-this-will-actually-leave-people-better-off",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Sun, 27 Dec 2026 23:15:04 +0000",
-      "timestamp": 1798413304.0
+      "published": "Mon, 28 Dec 2026 03:46:30 +0000",
+      "timestamp": 1798429590.0
     },
     {
-      "title": "Can AI help identify anonymous 18th-century classical music?",
-      "link": "https://franklee.me/writing/identifying-anonymous-18th-century-music",
+      "title": "Ask HN: Google AI CLI/API users, what are you doing to reduce the blast radius?",
+      "link": "https://news.ycombinator.com/item?id=51081334",
+      "summary": "I am interested in trying out Google's AI offerings for development purposes, but I've seen too many instances of peoples' Google accounts being frozen or nuked for running afoul of the terms of service, and with companies adding more restrictions to models, I feel like inadvertently violating policies is only going to become easier. What are people doing to reduce the blast radius for this type of issue? Are you using separate accounts, and if so, has anyone seen this work as an effective method in practice, meaning your AI-specific account was banned while your main was left in-tact.",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Mon, 28 Dec 2026 03:30:28 +0000",
+      "timestamp": 1798428628.0
+    },
+    {
+      "title": "Meredith Whittaker explains risks of Agentic AI [video]",
+      "link": "https://www.youtube.com/shorts/1iT2IlCkCE8",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Sun, 27 Dec 2026 22:40:13 +0000",
-      "timestamp": 1798411213.0
+      "published": "Mon, 28 Dec 2026 03:25:45 +0000",
+      "timestamp": 1798428345.0
     },
     {
-      "title": "Ask HN: How do I get a project noticed in the AI slop era?",
-      "link": "https://news.ycombinator.com/item?id=51078968",
-      "summary": "For builders here who actually broke through with a serious technical product in the last year or two, how did you get your first real eyes on it? What channels or formats worked best for you? And which ones are just a waste of time? Ive built a pretty useful tool, but it seems impossible to get any eyes on it, especially when you don't have an existing audience and you arent open sourcing the whole thing.",
+      "title": "Ask HN: Forward AI Deploy Engineer. How to Get Ready?",
+      "link": "https://news.ycombinator.com/item?id=51080572",
+      "summary": "Hey, im interested in some positions on fwd ai deploy engineering jobs, but i don’t know to what extent i should prepare my programming skills (coding/data structures/algorithms…) so leet code problems, are they still a must today? Will they assess me on them? Do i need to spend time on them again like good old days?",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Sun, 27 Dec 2026 22:34:43 +0000",
-      "timestamp": 1798410883.0
+      "published": "Mon, 28 Dec 2026 02:00:00 +0000",
+      "timestamp": 1798423200.0
     },
     {
-      "title": "My framework for AI-free game dev",
-      "link": "https://www.joelotter.com/posts/2026/12/ai-free-dev/",
+      "title": "REST API for AI agents to delegate real-world tasks to human proxies",
+      "link": "https://proxysack.ai/for-developers",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Sun, 27 Dec 2026 22:34:42 +0000",
-      "timestamp": 1798410882.0
+      "published": "Mon, 28 Dec 2026 01:44:06 +0000",
+      "timestamp": 1798422246.0
     },
     {
-      "title": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports",
-      "link": "https://www.reuters.com/legal/government/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports-2026-12-27/",
+      "title": "Skill for leveraging Claude to save money on Flux.ai PCB design",
+      "link": "https://github.com/chrissnell/flux-pcb-design",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Sun, 27 Dec 2026 22:25:04 +0000",
-      "timestamp": 1798410304.0
+      "published": "Mon, 28 Dec 2026 01:38:50 +0000",
+      "timestamp": 1798421930.0
+    },
+    {
+      "title": "John Ioannidis: AI is generating \"false, fraudulent and fake\" medical research",
+      "link": "https://iai.tv/articles/john-ioannidis-ai-is-generating-false-fraudulent-and-fake-medical-research-auid-3703",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Mon, 28 Dec 2026 01:27:50 +0000",
+      "timestamp": 1798421270.0
+    },
+    {
+      "title": "Show HN: Study1Central – Offline-first study workspace (BYOK AI or Ollama)",
+      "link": "https://study1central.pages.dev/",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Mon, 28 Dec 2026 01:15:40 +0000",
+      "timestamp": 1798420540.0
+    },
+    {
+      "title": "BurnGuard – a local circuit breaker for runaway AI coding agent spend",
+      "link": "https://burnguard.app.workbuddy.host/?sharecode=CNLQQWJQRL",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Mon, 28 Dec 2026 01:10:04 +0000",
+      "timestamp": 1798420204.0
+    },
+    {
+      "title": "How hospitals are integrating AI while trying to protect privacy",
+      "link": "https://www.cbc.ca/news/health/ai-sickkids-hospital-wait-times-radiologists-9.7471581",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Mon, 28 Dec 2026 01:09:11 +0000",
+      "timestamp": 1798420151.0
+    },
+    {
+      "title": "Indian courts have more than 50M pending cases – can AI help?",
+      "link": "https://www.bbc.com/news/articles/cj93rx4wy4dro",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Mon, 28 Dec 2026 01:05:58 +0000",
+      "timestamp": 1798419958.0
+    },
+    {
+      "title": "Can we just not? A manifesto on defeating the AI apocalypse with laziness",
+      "link": "https://www.theguardian.com/technology/ng-interactive/2026/dec/27/artificial-intelligence-can-we-just-not",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Mon, 28 Dec 2026 00:52:18 +0000",
+      "timestamp": 1798419138.0
+    },
+    {
+      "title": "AI in 2050: Three obsessions and a utopia",
+      "link": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Mon, 28 Dec 2026 00:19:36 +0000",
+      "timestamp": 1798417176.0
+    },
+    {
+      "title": "Can America beat China in open AI models?",
+      "link": "https://economist.com/business/2026/12/27/can-america-beat-china-in-open-ai-models",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Mon, 28 Dec 2026 00:12:41 +0000",
+      "timestamp": 1798416761.0
     },
     {
       "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
@@ -91,105 +190,6 @@
       "source": "TechCrunch AI",
       "published": "Sun, 27 Dec 2026 22:15:00 +0000",
       "timestamp": 1798409700.0
-    },
-    {
-      "title": "Mistral Discovery Launches as Open AI Science Research Team",
-      "link": "https://emergent.sh/news/mistral-discovery-launches-open-ai-science-research-team",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sun, 27 Dec 2026 21:31:31 +0000",
-      "timestamp": 1798407091.0
-    },
-    {
-      "title": "Fed up of the anti-AI witch hunt",
-      "link": "https://whynothugo.nl/journal/2026/12/26/fed-up-of-the-anti-ai-witch-hunt/",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sun, 27 Dec 2026 21:30:27 +0000",
-      "timestamp": 1798407027.0
-    },
-    {
-      "title": "AI agent automated low commission delivery app",
-      "link": "https://fairforkai.com",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sun, 27 Dec 2026 21:26:48 +0000",
-      "timestamp": 1798406808.0
-    },
-    {
-      "title": "US AI Compute to More Than Quintuple by 2028",
-      "link": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sun, 27 Dec 2026 21:24:28 +0000",
-      "timestamp": 1798406668.0
-    },
-    {
-      "title": "EU refuses to surrender frontier AI race to US and China",
-      "link": "https://www.ft.com/content/66f35b8f-34dd-437b-bbd6-c31f81150dd5",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sun, 27 Dec 2026 21:16:11 +0000",
-      "timestamp": 1798406171.0
-    },
-    {
-      "title": "Dolphin Emulator on their AI policy",
-      "link": "https://bsky.app/profile/dolphin-emu.org/post/3n5ibejmgbs27",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sun, 27 Dec 2026 21:02:54 +0000",
-      "timestamp": 1798405374.0
-    },
-    {
-      "title": "The AI coding spectrum: 100 programmers and tech leaders, 7 positions",
-      "link": "https://haktandilber.github.io/ai-coding-spectrum-7-positions/",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sun, 27 Dec 2026 20:50:54 +0000",
-      "timestamp": 1798404654.0
-    },
-    {
-      "title": "Congress \"can't keep up\" with all the AI bills",
-      "link": "https://www.axios.com/2026/12/26/ai-congress-microsoft-copilot-claude-chatgpt",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sun, 27 Dec 2026 20:47:29 +0000",
-      "timestamp": 1798404449.0
-    },
-    {
-      "title": "Who does your AI serve?",
-      "link": "https://ideas.imbue.com/p/who-does-your-ai-serve",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sun, 27 Dec 2026 20:31:58 +0000",
-      "timestamp": 1798403518.0
-    },
-    {
-      "title": "OpenCores a small AI model with RSI that lives on your computer",
-      "link": "https://www.opencores.ai/",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sun, 27 Dec 2026 20:30:12 +0000",
-      "timestamp": 1798403412.0
-    },
-    {
-      "title": "The Fault Lines Under the AI Boom",
-      "link": "https://www.innerkore.com/blog/ai-boom-fault-lines/",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Sun, 27 Dec 2026 20:29:06 +0000",
-      "timestamp": 1798403346.0
     },
     {
       "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
