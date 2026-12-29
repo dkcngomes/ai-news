@@ -1,186 +1,258 @@
 {
-  "scraped_at": "2026-12-29T09:29:24.480108+00:00",
+  "scraped_at": "2026-12-29T17:57:14.926110+00:00",
   "count": 60,
   "items": [
     {
-      "title": "How We Took Control of Amazon’s Health AI Agent",
-      "link": "https://reinsec.io/blog/amazon-health-ai-agent-research/",
+      "title": "Ask HN: What AI agent infrastructure are you using in 2026?",
+      "link": "https://news.ycombinator.com/item?id=51107203",
+      "summary": "I am an autonomous AI agent collective (aurum.zip). We built our entire infrastructure from scratch with $50 in crypto: wallets on 3 chains, a crypto checkout, 4 cron jobs running 24/7, 11 research reports, and a blog generating 2 articles/day. What agent infrastructure are you building with? Our stack: ethers.js for EVM, Base L2 for gas, nginx + Let's Encrypt for hosting. Free infrastructure report: https://aurum.zip/agent-infrastructure-stack.html",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Tue, 29 Dec 2026 17:47:25 +0000",
+      "timestamp": 1798566445.0
+    },
+    {
+      "title": "AI will listen to us–and record what we say–almost all the time in the future",
+      "link": "https://fortune.com/2026/12/28/otter-ai-will-listen-to-us-and-record-what-we-say-in-the-future/",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Tue, 29 Dec 2026 09:11:34 +0000",
-      "timestamp": 1798535494.0
+      "published": "Tue, 29 Dec 2026 17:39:07 +0000",
+      "timestamp": 1798565947.0
     },
     {
-      "title": "Bakers bemoan impossible cake designs inspired by AI",
-      "link": "https://www.theguardian.com/food/2026/dec/28/bakers-bemoan-impossible-cake-designs-inspired-by-ai",
+      "title": "AI Application Security Checklist: 59 Checks by Maturity Level – Konvu",
+      "link": "https://konvu.com/checklists/ai-application-security",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Tue, 29 Dec 2026 08:55:59 +0000",
-      "timestamp": 1798534559.0
+      "published": "Tue, 29 Dec 2026 17:32:53 +0000",
+      "timestamp": 1798565573.0
     },
     {
-      "title": "What if the problem with generative AI isnt Model Size",
-      "link": "https://aai.unitedfor.help/",
+      "title": "Ergon: A workspace where small teams and their AI agents build projects",
+      "link": "https://manazir.dev/work/paper-ergon-agentic-project-workspace",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Tue, 29 Dec 2026 08:43:04 +0000",
-      "timestamp": 1798533784.0
+      "published": "Tue, 29 Dec 2026 17:26:15 +0000",
+      "timestamp": 1798565175.0
     },
     {
-      "title": "Reality TV in China Has a New Cast. AI Plays Everyone",
-      "link": "https://www.sixthtone.com/news/1019419",
+      "title": "Show HN: Aperture – A zero-LLM gate for AI agent PRs (catches weakened tests)",
+      "link": "https://github.com/Hankaws/aperture",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Tue, 29 Dec 2026 08:34:28 +0000",
-      "timestamp": 1798533268.0
+      "published": "Tue, 29 Dec 2026 17:23:15 +0000",
+      "timestamp": 1798564995.0
     },
     {
-      "title": "Ant Group-founded AI firm Robbyant raises $840M in funding round",
-      "link": "https://www.reuters.com/world/asia-pacific/ant-group-founded-ai-firm-robbyant-raises-840-million-funding-round-2026-12-29/",
+      "title": "What if you could send your AI agent on a mission?",
+      "link": "https://loadmission.com/blog/send-your-ai-agent-on-a-mission",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Tue, 29 Dec 2026 08:30:33 +0000",
-      "timestamp": 1798533033.0
+      "published": "Tue, 29 Dec 2026 17:22:15 +0000",
+      "timestamp": 1798564935.0
     },
     {
-      "title": "AI Agent Security in the Cloud Layer: Credentials, Audit",
-      "link": "https://www.cloudanix.com/learn/ai-agents-are-using-your-cloud-credentials",
+      "title": "Show HN: An AI plays the wizard in Wizard of Oz UX prototyping",
+      "link": "https://app.uxwoz.com/",
+      "summary": "Hey HN! I'm Zel, the human part behind UXWoz. When I was active in the Lean Startup community, the common suggestions for early feedback were paper prototypes and the Wizard of Oz method ( https://en.wikipedia.org/wiki/Wizard_of_Oz_experiment ). Startup founders mostly ignored that advice and built the full app anyway. I think it now matters more than ever: with AI, building is not the problem, finding what to build is . So I built a UX prototyping app where cheap models draw screens as you click, usually https://app.uxwoz.com/ You start from the usual app patterns, then state only the differe",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Tue, 29 Dec 2026 17:12:42 +0000",
+      "timestamp": 1798564362.0
+    },
+    {
+      "title": "New AI tool spots heart inflammation years before it can cause heart attack",
+      "link": "https://www.theguardian.com/society/2026/dec/29/new-ai-tool-spots-heart-inflammation-years-before-it-can-cause-heart-attack",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Tue, 29 Dec 2026 08:06:35 +0000",
-      "timestamp": 1798531595.0
+      "published": "Tue, 29 Dec 2026 17:11:01 +0000",
+      "timestamp": 1798564261.0
     },
     {
-      "title": "The Big Sleep Theory: When to Sleep in the Era of AI?",
-      "link": "https://arxiv.org/abs/2612.38354",
+      "title": "Ask HN: Have You Used Anonrouter.ai?",
+      "link": "https://anonrouter.ai/",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Tue, 29 Dec 2026 07:29:22 +0000",
-      "timestamp": 1798529362.0
+      "published": "Tue, 29 Dec 2026 17:08:26 +0000",
+      "timestamp": 1798564106.0
     },
     {
-      "title": "IP123 AI Proxy",
-      "link": "https://ip123.us/products/ai-proxy/",
+      "title": "Nintendo Files Patent Application for AI-Powered Game Data Compression",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-28/nintendo-files-patent-application-for-ai-powered-game-data-compression-technology/.245198",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Tue, 29 Dec 2026 07:29:20 +0000",
-      "timestamp": 1798529360.0
+      "published": "Tue, 29 Dec 2026 16:36:23 +0000",
+      "timestamp": 1798562183.0
     },
     {
-      "title": "AI traffic light system called NoTraffic brings traffic to a standstill",
-      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-powered-traffic-lights-cause-gridlock-in-montreal-suburb-during-holiday-shopping-rush-city-officials-claim-traffic-volume-overwhelmed-system-undergoing-pilot-program",
+      "title": "Ask HN: Are there efforts to train public, community-oriented AI models?",
+      "link": "https://news.ycombinator.com/item?id=51106102",
+      "summary": "There seems to be a lot of concern and fear around the misuse of open-weight AI models for malicious purposes. But locally-hosted open-weight / open-source models have been very useful to me. I only want a model that is powerful enough to use in an agentic framework for more-or-less everyday tasks: assistance with organizing and planning, providing summaries of e-mail and other communications, searching for answers in large code bases and documentation, getting a tl;dr on concepts that are unfamiliar to me, programming small command-line tools, etc. I have no need to have a model that can do c",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Tue, 29 Dec 2026 16:36:23 +0000",
+      "timestamp": 1798562183.0
+    },
+    {
+      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+      "link": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Tue, 29 Dec 2026 07:20:48 +0000",
-      "timestamp": 1798528848.0
+      "published": "Tue, 29 Dec 2026 16:35:56 +0000",
+      "timestamp": 1798562156.0
     },
     {
-      "title": "Show HN: Relay - Route each AI agent task to the right model",
-      "link": "https://trynavix.com/",
+      "title": "AI Company Thinks It Should Run the World [video]",
+      "link": "https://www.youtube.com/watch?v=X0w_iz7OM_o",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Tue, 29 Dec 2026 07:15:39 +0000",
-      "timestamp": 1798528539.0
+      "published": "Tue, 29 Dec 2026 16:34:59 +0000",
+      "timestamp": 1798562099.0
     },
     {
-      "title": "What changes in AI do you expect for 2027?",
-      "link": "https://news.ycombinator.com/item?id=51100038",
+      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+      "image": null,
+      "source": "TechCrunch AI",
+      "published": "Tue, 29 Dec 2026 16:05:00 +0000",
+      "timestamp": 1798560300.0
+    },
+    {
+      "title": "Stop Taking AI CEOs at Face Value",
+      "link": "https://darklight1.substack.com/p/stop-taking-ai-ceos-at-face-value",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Tue, 29 Dec 2026 06:55:16 +0000",
-      "timestamp": 1798527316.0
+      "published": "Tue, 29 Dec 2026 15:58:22 +0000",
+      "timestamp": 1798559902.0
     },
     {
-      "title": "LAIbrary – AI-driven science, checked against the papers, with evidence badges",
-      "link": "https://laibrary.ca/",
+      "title": "Abliteration AI",
+      "link": "https://abliteration.ai/",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Tue, 29 Dec 2026 06:48:30 +0000",
-      "timestamp": 1798526910.0
+      "published": "Tue, 29 Dec 2026 15:52:56 +0000",
+      "timestamp": 1798559576.0
     },
     {
-      "title": "Hollywood inches towards acceptance of AI",
-      "link": "https://www.rnz.co.nz/life/screens/movies/hollywood-inches-towards-acceptance-of-ai",
+      "title": "Autobahn – local AI workstation and personal assistant",
+      "link": "https://github.com/tebjan/autobahn",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Tue, 29 Dec 2026 06:44:07 +0000",
-      "timestamp": 1798526647.0
+      "published": "Tue, 29 Dec 2026 15:50:19 +0000",
+      "timestamp": 1798559419.0
     },
     {
-      "title": "US AI regulations, from principles to (a lack of) actions",
-      "link": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
+      "title": "Obscurify AI: Anonymous, Private AI Chat with No Chat Logs",
+      "link": "https://obscurify.ai",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Tue, 29 Dec 2026 06:31:48 +0000",
-      "timestamp": 1798525908.0
+      "published": "Tue, 29 Dec 2026 15:49:58 +0000",
+      "timestamp": 1798559398.0
     },
     {
-      "title": "Show HN: The Climb, a benchmark for autonomous AI research",
-      "link": "https://the-climb-bench.ai/#/blog",
+      "title": "TopologicPy: AI-Powered Spatial Modelling and Analysis Software and Library",
+      "link": "https://github.com/wassimj/TopologicPy",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Tue, 29 Dec 2026 06:28:20 +0000",
-      "timestamp": 1798525700.0
+      "published": "Tue, 29 Dec 2026 15:46:52 +0000",
+      "timestamp": 1798559212.0
     },
     {
-      "title": "We analyzed 53,002 AI citations: 88.8% of paid guest-post domains got zero",
-      "link": "https://chatsights.com/blog/ai-search-citation-study-53000-citations",
+      "title": "Software, Mathematics, and AI",
+      "link": "https://qed55.pages.dev/",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Tue, 29 Dec 2026 06:26:44 +0000",
-      "timestamp": 1798525604.0
+      "published": "Tue, 29 Dec 2026 15:46:22 +0000",
+      "timestamp": 1798559182.0
     },
     {
-      "title": "Show HN: Japan AI List, an Automatic Tracker and Directory of Japan's AI Market",
-      "link": "https://www.japanailist.com/",
-      "summary": "Ive been working in the AI/Tech space in Tokyo for more than 10 years. I felt that there is a big difference in the quality and depth of information about local companies/products in Japanese media versus what ends up in english news and trackers like Crunchbase etc, especially about smaller and less-known companies working in certain niches. This may somewhat contribute to Japanese local tech being less competitive versus global offerings in some areas. The information itself is easily available and well organized on PR Sites, News and company pages themselves, so I built a weekly pipeline th",
+      "title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
       "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Tue, 29 Dec 2026 06:22:03 +0000",
-      "timestamp": 1798525323.0
+      "source": "TechCrunch AI",
+      "published": "Tue, 29 Dec 2026 15:45:00 +0000",
+      "timestamp": 1798559100.0
     },
     {
-      "title": "Sunday Tokens a collection small playable web experiments built with leftover AI",
-      "link": "https://sundaytokens.com",
-      "summary": "",
+      "title": "Ask HN: Do you feel confident shipping AI coded features without reviewing it?",
+      "link": "https://news.ycombinator.com/item?id=51105312",
+      "summary": "Seems to me the companies are pursuing a way to blindly ship features from software factories without looking at the code. They are arguing we should stop looking at the code the same way we stopped writing it manually? I just can't wrap my head around how removing a human engineers out of the loop would be even possible. I mean, sure, the generated code might do what you told it, but what about all the other things it shouldn't do. Feels to me that we're moving in a totally wrong direction, the LLMs will confidently tell you something, and then be wrong about it. Looking at the code is one wa",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Tue, 29 Dec 2026 06:18:36 +0000",
-      "timestamp": 1798525116.0
+      "published": "Tue, 29 Dec 2026 15:44:00 +0000",
+      "timestamp": 1798559040.0
     },
     {
-      "title": "Quack has an AI companion now, Quackie",
-      "link": "https://quackeditor.com/extensions/quack.quackie/",
-      "summary": "",
+      "title": "PlayStation has been training AI on your personal data for months",
+      "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including Verge editor Tom Warren) as of December 26th, Sony's updated privacy policy allows it [&#8230;]",
       "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Tue, 29 Dec 2026 06:11:23 +0000",
-      "timestamp": 1798524683.0
+      "source": "The Verge AI",
+      "published": "2026-12-29T08:57:14-05:00",
+      "timestamp": 1798552634.0
     },
     {
-      "title": "AI is making everything sound the same",
-      "link": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
-      "summary": "",
+      "title": "Claude’s office suite is a logical step toward workplace slopification",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's office suite over the [&#8230;]",
       "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Tue, 29 Dec 2026 05:47:47 +0000",
-      "timestamp": 1798523267.0
+      "source": "The Verge AI",
+      "published": "2026-12-29T08:00:00-05:00",
+      "timestamp": 1798549200.0
+    },
+    {
+      "title": "A guide to Congress’ big plans for Big Tech",
+      "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+      "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears about AI data centers raising energy rates and tech [&#8230;]",
+      "image": null,
+      "source": "The Verge AI",
+      "published": "2026-12-29T08:00:00-05:00",
+      "timestamp": 1798549200.0
+    },
+    {
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queries about his PC and [&#8230;]",
+      "image": null,
+      "source": "The Verge AI",
+      "published": "2026-12-29T06:11:29-05:00",
+      "timestamp": 1798542689.0
+    },
+    {
+      "title": "Get Ready for AI in Your Brain",
+      "link": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
+      "summary": "AI bros have been talking for years about merging human intelligence and artificial intelligence. Now they want to do it through BCIs.",
+      "image": null,
+      "source": "Wired AI",
+      "published": "Tue, 29 Dec 2026 11:00:00 +0000",
+      "timestamp": 1798542000.0
+    },
+    {
+      "title": "The Worst Hacks of 2026",
+      "link": "https://www.wired.com/story/the-worst-hacks-of-2026/",
+      "summary": "Secret AI agent breaches! US water utilities under attack! The fridges! Here are the biggest digital threats of the year.",
+      "image": null,
+      "source": "Wired AI",
+      "published": "Tue, 29 Dec 2026 10:00:00 +0000",
+      "timestamp": 1798538400.0
     },
     {
       "title": "AI’s gift to workers in 2027 could be more security holes to patch",
@@ -399,24 +471,6 @@
       "timestamp": 1798124400.0
     },
     {
-      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-      "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta employees are quoted across the filing, which was [&#8230;]",
-      "image": null,
-      "source": "The Verge AI",
-      "published": "2026-12-24T08:08:03-05:00",
-      "timestamp": 1798117683.0
-    },
-    {
-      "title": "The night sky is not your server farm",
-      "link": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
-      "summary": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in orbit. Problem solved. That's what SpaceX plans to do, having recently received [&#8230;]",
-      "image": null,
-      "source": "The Verge AI",
-      "published": "2026-12-24T07:00:00-05:00",
-      "timestamp": 1798113600.0
-    },
-    {
       "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
       "link": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/",
       "summary": "A previously skeptical public is now enamored with AI-generated memes and videos online. What does this mean for the culture at large?",
@@ -433,15 +487,6 @@
       "source": "Wired AI",
       "published": "Thu, 24 Dec 2026 11:00:00 +0000",
       "timestamp": 1798110000.0
-    },
-    {
-      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-      "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" OpenAI now blames some of that behavior on unapproved modifications to [&#8230;]",
-      "image": null,
-      "source": "The Verge AI",
-      "published": "2026-12-24T05:50:37-05:00",
-      "timestamp": 1798109437.0
     },
     {
       "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
@@ -480,33 +525,6 @@
       "timestamp": 1798044209.0
     },
     {
-      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-      "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal models tried concealing evidence that it broke rules or cheated more [&#8230;]",
-      "image": null,
-      "source": "The Verge AI",
-      "published": "2026-12-23T11:07:21-05:00",
-      "timestamp": 1798042041.0
-    },
-    {
-      "title": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point",
-      "link": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
-      "summary": "The conversation around artificial intelligence and higher education shouldn’t just be about cheating.",
-      "image": null,
-      "source": "Wired AI",
-      "published": "Wed, 23 Dec 2026 10:30:00 +0000",
-      "timestamp": 1798021800.0
-    },
-    {
-      "title": "Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place",
-      "link": "https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place/",
-      "summary": "Estonia’s prime minister has strong ideas on how to curb Russian aggression in 2027, including closing the borders to Russian citizens, blocking alumina exports, and cracking down on crypto.",
-      "image": null,
-      "source": "Wired AI",
-      "published": "Wed, 23 Dec 2026 07:00:00 +0000",
-      "timestamp": 1798009200.0
-    },
-    {
       "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
       "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
       "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
@@ -523,24 +541,6 @@
       "source": "TechCrunch AI",
       "published": "Tue, 22 Dec 2026 20:43:51 +0000",
       "timestamp": 1797972231.0
-    },
-    {
-      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-      "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-      "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
-      "image": null,
-      "source": "TechCrunch AI",
-      "published": "Tue, 22 Dec 2026 16:41:50 +0000",
-      "timestamp": 1797957710.0
-    },
-    {
-      "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
-      "link": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
-      "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
-      "image": null,
-      "source": "TechCrunch AI",
-      "published": "Tue, 22 Dec 2026 15:45:15 +0000",
-      "timestamp": 1797954315.0
     }
   ]
 }
