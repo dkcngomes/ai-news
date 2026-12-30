@@ -1,7 +1,196 @@
 {
-  "scraped_at": "2026-12-29T23:32:36.286678+00:00",
+  "scraped_at": "2026-12-30T06:15:26.989809+00:00",
   "count": 60,
   "items": [
+    {
+      "title": "Show HN: Earn cash for seeding our AI music",
+      "link": "https://bittorrented.com/free-music/seed",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Wed, 30 Dec 2026 05:55:09 +0000",
+      "timestamp": 1798610109.0
+    },
+    {
+      "title": "Anthropic refused $100k refund to AI researcher",
+      "link": "https://twitter.com/VictorTaelin/status/2138069426578805175",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Wed, 30 Dec 2026 05:54:05 +0000",
+      "timestamp": 1798610045.0
+    },
+    {
+      "title": "Anthropic Is No Longer Run by Humans: Shadow Swarm of AI Agents Runs It",
+      "link": "https://x.com/i/broadcasts/2evloqLPXJAybX",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Wed, 30 Dec 2026 05:43:13 +0000",
+      "timestamp": 1798609393.0
+    },
+    {
+      "title": "Meta AI chief says AI will hollow out economy, uses slur in leaked talk",
+      "link": "https://www.smh.com.au/business/entrepreneurship/meta-ai-chief-calls-humans-retards-says-ai-will-hollow-out-economy-20261230-p61pbj.html",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Wed, 30 Dec 2026 05:35:01 +0000",
+      "timestamp": 1798608901.0
+    },
+    {
+      "title": "Ixway – Open-Source AI Gateway for Coding Agents, Apps and Teams in Elixir",
+      "link": "https://github.com/Ixway-Labs/ixway",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Wed, 30 Dec 2026 05:27:24 +0000",
+      "timestamp": 1798608444.0
+    },
+    {
+      "title": "Show HN: Turn normal English into instructions for AI code-writing software",
+      "link": "https://github.com/OpenComets/velocity-skills",
+      "summary": "The issue around needing technical terms when talking to coders. 143 languages and 9 different skill sets. Support for plain English and Hinglish. Uses markdown based architecture with no extra servers or API keys. Works with Claude Code, Codex, Cursor and OpenCode. Would love some technical feedback and contribution.",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Wed, 30 Dec 2026 05:11:49 +0000",
+      "timestamp": 1798607509.0
+    },
+    {
+      "title": "Show HN: GPU Pipeline – A shared local AI inference scheduler for Apple Silicon",
+      "link": "https://github.com/allengeer/gpupipeline",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Wed, 30 Dec 2026 04:51:47 +0000",
+      "timestamp": 1798606307.0
+    },
+    {
+      "title": "AI scribes linked to higher billing as some US patients get surprise bills",
+      "link": "https://thenextweb.com/news/ai-scribes-surprise-medical-bills-patients-us",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Wed, 30 Dec 2026 04:23:40 +0000",
+      "timestamp": 1798604620.0
+    },
+    {
+      "title": "Show HN: Fincept – open-source finance terminal operated by AI agents",
+      "link": "https://github.com/Fincept-Corporation/FinceptTerminal",
+      "summary": "Fincept Terminal is not a new project. I have been running it for the last 2 years. The main reason for sharing the project again is that when I started, the frontier models were not very good at operating the terminal through chat, but in recent times everything has changed, and now the terminal is fully agentic, operated by natural language, and even with voice, it works. There are tons of features like equity research, backtesting, portfolio management, algo trading, news monitoring, geopolitics and supply chain analysis, AI chat directly from the terminal with data-backed answers, running ",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Wed, 30 Dec 2026 04:22:46 +0000",
+      "timestamp": 1798604566.0
+    },
+    {
+      "title": "Think with Ari – an AI coach that breaks a decision down to first principles",
+      "link": "https://thinkwithari.org",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Wed, 30 Dec 2026 03:44:55 +0000",
+      "timestamp": 1798602295.0
+    },
+    {
+      "title": "Australian writer who won multiple literary prizes accused of wholesale AI use",
+      "link": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Wed, 30 Dec 2026 03:18:31 +0000",
+      "timestamp": 1798600711.0
+    },
+    {
+      "title": "Show HN: Wikis.ai – Ask once and compare answers from leading AI models",
+      "link": "https://www.wikis.ai",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Wed, 30 Dec 2026 03:18:30 +0000",
+      "timestamp": 1798600710.0
+    },
+    {
+      "title": "Auditing AI-Written SQL Is Hard. Try This No-Registration Website",
+      "link": "https://github.com/SPLWare/SQLazy/blob/346e6f7d3ad981b6972791d872a94345aa3d167a/Auditing%20AI%20SQL%20Is%20Hard.%20Try%20This%20No-Login%20Site.md",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Wed, 30 Dec 2026 03:17:37 +0000",
+      "timestamp": 1798600657.0
+    },
+    {
+      "title": "Photobooth Website Using MagicHour AI",
+      "link": "https://picstrip-photo-booth.vercel.app/",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Wed, 30 Dec 2026 03:09:19 +0000",
+      "timestamp": 1798600159.0
+    },
+    {
+      "title": "TasteShift: AI Recipe and Chef",
+      "link": "https://tasteshift.applaunchpage.com",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Wed, 30 Dec 2026 03:07:36 +0000",
+      "timestamp": 1798600056.0
+    },
+    {
+      "title": "Cyber-attackers steal code linked to Google's Gemini AI models",
+      "link": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Wed, 30 Dec 2026 03:03:39 +0000",
+      "timestamp": 1798599819.0
+    },
+    {
+      "title": "Show HN: PulseAgent AX Audit – Free check if AI agents can parse your site",
+      "link": "https://pulseagent.io/leaderboard",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Wed, 30 Dec 2026 02:49:59 +0000",
+      "timestamp": 1798598999.0
+    },
+    {
+      "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+      "link": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Wed, 30 Dec 2026 02:47:06 +0000",
+      "timestamp": 1798598826.0
+    },
+    {
+      "title": "Show HN: Ru-skydive – Native Rust Windows AI agent (84.5% WAA) and MCP server",
+      "link": "https://github.com/uniteonline/ru-open-skydive",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Wed, 30 Dec 2026 02:05:40 +0000",
+      "timestamp": 1798596340.0
+    },
+    {
+      "title": "Expert predictions for what will happen with AI in 2027",
+      "link": "https://theconversation.com/ai-reached-new-heights-last-year-here-are-4-expert-predictions-for-what-will-happen-in-2027-297501",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Wed, 30 Dec 2026 01:55:28 +0000",
+      "timestamp": 1798595728.0
+    },
+    {
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+      "image": null,
+      "source": "TechCrunch AI",
+      "published": "Wed, 30 Dec 2026 00:02:26 +0000",
+      "timestamp": 1798588946.0
+    },
     {
       "title": "We dug, we pestered, we published: our favorite scoops of 2026",
       "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
@@ -12,24 +201,6 @@
       "timestamp": 1798586636.0
     },
     {
-      "title": "Show HN: CursorMesh – Visible multi-agent AI cursors for real Chrome and Edge",
-      "link": "https://cursormesh.app/",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Tue, 29 Dec 2026 23:09:46 +0000",
-      "timestamp": 1798585786.0
-    },
-    {
-      "title": "Show HN: Kalamus – AI ePub translator that preserves original layout",
-      "link": "https://kalamus.app/en",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Tue, 29 Dec 2026 22:55:54 +0000",
-      "timestamp": 1798584954.0
-    },
-    {
       "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
       "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper, he said, \"We're such retards. Humans are so [&#8230;]",
@@ -37,168 +208,6 @@
       "source": "The Verge AI",
       "published": "2026-12-29T17:44:41-05:00",
       "timestamp": 1798584281.0
-    },
-    {
-      "title": "AI-free Haiku OS seeing lots of AI-related activity",
-      "link": "https://www.theregister.com/os-platforms/2026/12/29/ai-free-haiku-os-seeing-lots-of-ai-related-activity/5318553",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Tue, 29 Dec 2026 22:39:51 +0000",
-      "timestamp": 1798583991.0
-    },
-    {
-      "title": "Open Problems for AI Evaluations",
-      "link": "https://www.argmin.net/p/open-problems-for-ai-evaluations",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Tue, 29 Dec 2026 22:27:29 +0000",
-      "timestamp": 1798583249.0
-    },
-    {
-      "title": "Google says attacker stole code of two Gemini AI models",
-      "link": "https://www.cnbc.com/video/2026/12/29/google-says-attacker-stole-code-of-two-gemini-ai-models.html",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Tue, 29 Dec 2026 22:24:25 +0000",
-      "timestamp": 1798583065.0
-    },
-    {
-      "title": "Google says hacker stole code of two Gemini AI models in data breach",
-      "link": "https://www.rnz.co.nz/news/world/3382946/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Tue, 29 Dec 2026 22:11:37 +0000",
-      "timestamp": 1798582297.0
-    },
-    {
-      "title": "Show HN: Signup-free AI Editor for your writing",
-      "link": "https://news.ycombinator.com/item?id=51110923",
-      "summary": "Share a Google Doc with review [at] owleditor.com, get margin comments, fact check, and actually good writing feedback. I don't like using AI to write for me but I do find it useful as an editor - catches my mistakes, makes my prose more readable, etc. Finally was able to build it into Google Docs native UI, wasn't possible until a couple months ago.",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Tue, 29 Dec 2026 22:10:22 +0000",
-      "timestamp": 1798582222.0
-    },
-    {
-      "title": "'They could pull the plug on us': The European firms dropping American AI",
-      "link": "https://www.businessinsider.com/european-ai-firms-drop-american-models-mistral-2026-12",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Tue, 29 Dec 2026 21:58:48 +0000",
-      "timestamp": 1798581528.0
-    },
-    {
-      "title": "Agents are users too: What AI agents love and hate about my library",
-      "link": "https://lackofimagination.org/2026/12/agents-are-users-too/",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Tue, 29 Dec 2026 21:51:06 +0000",
-      "timestamp": 1798581066.0
-    },
-    {
-      "title": "Show HN: Give Me Back My Data (remove your info from AI training across sites)",
-      "link": "https://givemebackmydata.com/",
-      "summary": "Howdy HN! I got tired of chasing down how to remove my and my customers' information from various AI tools so I wrote it down and decided to make it public. I'll try to keep it updated as best I can. If it's easier, I can surely open-source the little bit of markdown etc. that runs the site. The transition of everything to opt-out, rather than opt-in, has driven me mad over the years. Until we figure out how to regulate all this we'll have to keep taking baby steps, but, we shall keep taking them.",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Tue, 29 Dec 2026 21:49:35 +0000",
-      "timestamp": 1798580975.0
-    },
-    {
-      "title": "FBI Investigates Hack That Stole Code from Google's Most Powerful AI Model",
-      "link": "https://decrypt.co/385781/fbi-investigates-hack-stole-code-google-most-powerful-ai-model",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Tue, 29 Dec 2026 21:27:32 +0000",
-      "timestamp": 1798579652.0
-    },
-    {
-      "title": "The AI encryption scare, explained with a minimum of math and jargon",
-      "link": "https://www.understandingai.org/p/the-ai-encryption-scare-explained",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Tue, 29 Dec 2026 21:25:52 +0000",
-      "timestamp": 1798579552.0
-    },
-    {
-      "title": "Show HN: Inzuapp – AI assistant for restaurant pricing and profitability",
-      "link": "https://inzuapp.com/en",
-      "summary": "Hi HN: I'm Israel Cauich, I've been working with AI since 2015 and have founded 2 startups. My girlfriend opened a coffee shop and I saw her struggling to keep up with inventory, costs and pricing to protect her margins. She had a POS, but it wasn't enough, so she complemented it with a spreadsheet. I built Inzuapp for her to automate all the manual spreadsheet work. Now, 30 restaurants of all sizes in our city are using it. Give it a try and let me know what you think in the comments.",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Tue, 29 Dec 2026 21:16:45 +0000",
-      "timestamp": 1798579005.0
-    },
-    {
-      "title": "My Thoughts on AI, Part 3: Experiences, Evolution, and More Opinions",
-      "link": "https://blog.isquaredsoftware.com/2026/12/ai-thoughts-part-3-more-opinions/",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Tue, 29 Dec 2026 21:14:44 +0000",
-      "timestamp": 1798578884.0
-    },
-    {
-      "title": "Amazon's AI health assistant can be tricked into exposing own security flaws",
-      "link": "https://indianexpress.com/article/technology/tech-news-technology/amazon-ai-health-agent-security-flaws-report-11025699/",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Tue, 29 Dec 2026 21:13:25 +0000",
-      "timestamp": 1798578805.0
-    },
-    {
-      "title": "Predictions for AI in 2027",
-      "link": "https://twitter.com/mustafasuleyman/status/2137942334503370810",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Tue, 29 Dec 2026 21:10:48 +0000",
-      "timestamp": 1798578648.0
-    },
-    {
-      "title": "Collected Wisdom of Game AI Professionals (2021)",
-      "link": "https://www.gameaipro.com",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Tue, 29 Dec 2026 21:02:59 +0000",
-      "timestamp": 1798578179.0
-    },
-    {
-      "title": "Linux Kernel guidelines for AI-assisted contributions",
-      "link": "https://www.kernel.org/doc/html/next/process/coding-assistants.html",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Tue, 29 Dec 2026 20:57:10 +0000",
-      "timestamp": 1798577830.0
-    },
-    {
-      "title": "Show HN: AegisAgent – Open-source firewall for AI agents (<5ms loop breaker)",
-      "link": "https://agent-trust-gateway.onrender.com/",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Tue, 29 Dec 2026 20:54:42 +0000",
-      "timestamp": 1798577682.0
-    },
-    {
-      "title": "AI Dominates Hacker News: All Top Stories Are AI-Related, 6 About Anthropic",
-      "link": "https://news.ycombinator.com/item?id=51109643",
-      "summary": "Top 10 trending stories on Hacker News in 24 hours are about AI, and 6 out of 10 are Anthropic and Claude. Conversation is not about AI innovation, but about privacy, surveillanc and censorship. * Time to DeClaude * Unauthorized exfiltration from a testing environment — Google * Check if Claude Desktop's hidden device check ran on your computer * Removing a fraud prevention test from Claude * I'm starting to feel like I need a lawyer present when talking to Claude * OpenRouter for Uncensored Models * Sony updates PlayStation privacy policy with AI rules users can't opt out of * Anthropic remov",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Tue, 29 Dec 2026 20:40:52 +0000",
-      "timestamp": 1798576852.0
     },
     {
       "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
@@ -532,15 +541,6 @@
       "source": "TechCrunch AI",
       "published": "Wed, 23 Dec 2026 18:12:10 +0000",
       "timestamp": 1798049530.0
-    },
-    {
-      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-      "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-      "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
-      "image": null,
-      "source": "TechCrunch AI",
-      "published": "Wed, 23 Dec 2026 16:43:29 +0000",
-      "timestamp": 1798044209.0
     }
   ]
 }
