@@ -1,186 +1,195 @@
 {
-  "scraped_at": "2026-12-31T02:38:15.242559+00:00",
+  "scraped_at": "2026-12-31T10:47:08.425174+00:00",
   "count": 60,
   "items": [
     {
-      "title": "Chinese vs. Western interpretations of AI safety [video]",
-      "link": "https://www.youtube.com/watch?v=4f1M99meWOo",
+      "title": "Show HN: Rebut – $0-LLM Rust gate to catch weak or tampered AI-written tests",
+      "link": "https://github.com/tensegral/rebut",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Thu, 31 Dec 2026 02:29:59 +0000",
-      "timestamp": 1798684199.0
+      "published": "Thu, 31 Dec 2026 10:43:51 +0000",
+      "timestamp": 1798713831.0
     },
     {
-      "title": "DuckDuckGo cited a satirical 'dog meat farm' in its AI result",
-      "link": "https://momandpop.network/posts/duckduckgo-cited-satirical-dog-meat-farm/",
+      "title": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
+      "link": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/",
+      "summary": "AI will likely be in the room to record and transcribe your next doctor’s appointment. Here’s what to know about the benefits, risks, and what your rights are as a patient.",
+      "image": null,
+      "source": "Wired AI",
+      "published": "Thu, 31 Dec 2026 10:30:00 +0000",
+      "timestamp": 1798713000.0
+    },
+    {
+      "title": "Math's 'grand unified theory' may be partly solved thanks to AI",
+      "link": "https://www.scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai/",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Thu, 31 Dec 2026 02:24:23 +0000",
-      "timestamp": 1798683863.0
+      "published": "Thu, 31 Dec 2026 10:01:24 +0000",
+      "timestamp": 1798711284.0
     },
     {
-      "title": "Ask HN: Has your AI missed things People spotted easily?",
-      "link": "https://news.ycombinator.com/item?id=51127682",
-      "summary": "Has it ever happened to you that you published or created something using AI and it completely overlooked simple things that normal people spotted in seconds? I had just posted my Paper on HN but something very unexpected happened. A stranger listed out the things that i had completely overlooked. They noticed my paper[ which was about Infinity being limited] didn't specify how many numbers can exist inside \"k....0...-k\". The AI checked the paper but never told me. I was shocked to see how something that a Human spotted in some time was being completely overlooked by the AI. So i decided to ma",
+      "title": "Ask HN: Where I can read about AI assisted decompilation?",
+      "link": "https://news.ycombinator.com/item?id=51130461",
+      "summary": "Hi all, is there any blog regarding AI assisted decompilation flows? I guess Claude with new guide rails won't help me with this",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Thu, 31 Dec 2026 02:14:43 +0000",
-      "timestamp": 1798683283.0
+      "published": "Thu, 31 Dec 2026 09:32:11 +0000",
+      "timestamp": 1798709531.0
     },
     {
-      "title": "OpenFactory by Agently: the open standard for AI factories",
-      "link": "https://openfactory.agently.dev/",
+      "title": "Alan Kay's True OOP: Building an AI from Tiny Computers (The Road Not Taken) [video]",
+      "link": "https://www.youtube.com/watch?v=rv9l90v4mnI",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Thu, 31 Dec 2026 02:13:21 +0000",
-      "timestamp": 1798683201.0
+      "published": "Thu, 31 Dec 2026 09:30:08 +0000",
+      "timestamp": 1798709408.0
     },
     {
-      "title": "South Korea approves funding for public-private frontier AI company",
-      "link": "https://www.koreajoongangdaily.com/business/korea-to-invest-35-billion-in-publicprivate-frontier-ai-company/13047653",
+      "title": "Claudebus – A 430-line, stdlib-only LAN message bus for AI coding agents",
+      "link": "https://github.com/amateurhour81/claudebus",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Thu, 31 Dec 2026 02:12:15 +0000",
-      "timestamp": 1798683135.0
+      "published": "Thu, 31 Dec 2026 09:22:15 +0000",
+      "timestamp": 1798708935.0
     },
     {
-      "title": "Meta's AI chief apologizes for using a slur and calling humans 'stupid'",
-      "link": "https://www.nbcnews.com/tech/tech-news/meta-ai-chief-apologizes-r-word-alexandr-wang-humans-stupid-rcna617047",
+      "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+      "link": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Thu, 31 Dec 2026 01:32:55 +0000",
-      "timestamp": 1798680775.0
+      "published": "Thu, 31 Dec 2026 09:16:33 +0000",
+      "timestamp": 1798708593.0
     },
     {
-      "title": "Built an AI hourly/weekly usage desktop widget for Claude, Codex and Antigravity",
-      "link": "https://github.com/Hilo-Inc/ai-cli-usage",
+      "title": "15 Predictions for AI in 2027",
+      "link": "https://mustafa-suleyman.ai/15-predictions-for-ai-in-2027",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Thu, 31 Dec 2026 01:20:17 +0000",
-      "timestamp": 1798680017.0
+      "published": "Thu, 31 Dec 2026 08:54:36 +0000",
+      "timestamp": 1798707276.0
     },
     {
-      "title": "AI built 5 day bare metal project",
-      "link": "https://github.com/nigelcg1986/genesis-doors-research/tree/main/proof-2026-12-30",
+      "title": "Gents Can't Bluff a Kernel: Teaching AI to Prove Gauss in Five Proof Systems",
+      "link": "https://sperixlabs.org/post/2026/09/agents-cant-bluff-a-kernel-teaching-ai-to-prove-gauss-in-five-proof-systems/",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Thu, 31 Dec 2026 00:31:27 +0000",
-      "timestamp": 1798677087.0
+      "published": "Thu, 31 Dec 2026 08:21:38 +0000",
+      "timestamp": 1798705298.0
     },
     {
-      "title": "Meta Insiders Admitted That AI Is a Theft from Human Creatives",
-      "link": "https://futurism.com/artificial-intelligence/internal-meta-document-ai-huge-theft",
+      "title": "California outlaws free AI tools that won't tag your pictures",
+      "link": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Thu, 31 Dec 2026 00:12:26 +0000",
-      "timestamp": 1798675946.0
+      "published": "Thu, 31 Dec 2026 08:00:01 +0000",
+      "timestamp": 1798704001.0
     },
     {
-      "title": "What Are Humans Worth in a Post-AI World?",
-      "link": "https://www.geopolitechs.org/p/what-are-humans-worth-in-a-post-ai",
+      "title": "An EDSL for AI Systems to Build Agentic Clusters Using Declarative Workflows",
+      "link": "https://github.com/ghetea-patrick/murf",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Wed, 30 Dec 2026 23:47:53 +0000",
-      "timestamp": 1798674473.0
+      "published": "Thu, 31 Dec 2026 07:57:14 +0000",
+      "timestamp": 1798703834.0
     },
     {
-      "title": "America's Car Dealers Have Run into a Negotiator They Can't Wear Down: AI",
-      "link": "https://www.wsj.com/business/retail/americas-car-dealers-have-finally-run-into-a-negotiator-they-cant-wear-down-172b8bab",
+      "title": "Zero-Code AI Product Video Pipelines with Dify Plugin and N8n Verified Node",
+      "link": "https://wyun100.github.io/ai-video-mcp-cookbook/posts/zero-code-ai-video-ad-pipeline-dify-official-plugin-n8n-verified-node/",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Wed, 30 Dec 2026 23:42:34 +0000",
-      "timestamp": 1798674154.0
+      "published": "Thu, 31 Dec 2026 07:41:09 +0000",
+      "timestamp": 1798702869.0
     },
     {
-      "title": "The Most Important Question of the Post-AI Era",
-      "link": "https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote",
+      "title": "Some ways AI use may be stunting your growth",
+      "link": "https://www.morningbrew.com/stories/some-ways-ai-use-may-be-stunting-your-growth",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Wed, 30 Dec 2026 23:16:43 +0000",
-      "timestamp": 1798672603.0
+      "published": "Thu, 31 Dec 2026 07:32:00 +0000",
+      "timestamp": 1798702320.0
     },
     {
-      "title": "Chinese AI Companion App Barred by Apple Scores $1B Value",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-29/chinese-ai-companion-app-barred-by-apple-scores-1-billion-value",
+      "title": "Show HN: Scrim UI – 197 React motion, shader, and AI UI components",
+      "link": "https://scrimui.dev",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Wed, 30 Dec 2026 23:13:09 +0000",
-      "timestamp": 1798672389.0
+      "published": "Thu, 31 Dec 2026 07:31:57 +0000",
+      "timestamp": 1798702317.0
     },
     {
-      "title": "The centaur phase is over. The AI labs have set Talos in motion",
-      "link": "https://scholarlyfutures.substack.com/p/the-centaur-phase-is-over-the-ai",
+      "title": "FLEY AI Terminal Windows or Linux",
+      "link": "https://fleyaiterminal.netlify.app",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Wed, 30 Dec 2026 22:41:23 +0000",
-      "timestamp": 1798670483.0
+      "published": "Thu, 31 Dec 2026 07:31:26 +0000",
+      "timestamp": 1798702286.0
     },
     {
-      "title": "Contextual Copyleft AI License",
-      "link": "https://arxiv.org/abs/2507.12713",
+      "title": "Activist short sellers enjoy revival as AI trade unravels",
+      "link": "https://www.ft.com/content/54b703a2-39d9-42c5-94cc-7222caf99e3a",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Wed, 30 Dec 2026 22:39:32 +0000",
-      "timestamp": 1798670372.0
+      "published": "Thu, 31 Dec 2026 06:57:17 +0000",
+      "timestamp": 1798700237.0
     },
     {
-      "title": "Travis Kalanick Proposes an \"AI Bill of Rights\"",
-      "link": "https://twitter.com/travisk/status/2137593864391152126",
+      "title": "Streamer Asmongold's AI Game Jam, $100k in Prizes",
+      "link": "https://joinaigamejam.com/",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Wed, 30 Dec 2026 22:32:30 +0000",
-      "timestamp": 1798669950.0
+      "published": "Thu, 31 Dec 2026 06:52:30 +0000",
+      "timestamp": 1798699950.0
     },
     {
-      "title": "Meta AI chief: Humans are 'retards' and tech will replace them",
-      "link": "https://www.thetimes.com/uk/technology-uk/article/meta-ai-chief-humans-alexandr-wang-ttnk5qg9g",
+      "title": "AI + 3D printer as a parent",
+      "link": "https://twitter.com/rememberlenny/status/2138461022159827355",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Wed, 30 Dec 2026 22:32:15 +0000",
-      "timestamp": 1798669935.0
+      "published": "Thu, 31 Dec 2026 06:50:38 +0000",
+      "timestamp": 1798699838.0
     },
     {
-      "title": "Show HN: Estimate the AI token bill of any GitHub repo",
-      "link": "https://repobankroll.com/",
-      "summary": "Software value is now token value. So it only makes sense to estimate what the most popular repos had their authors drop on them in token costs. If you scan a repo where you know your real token bill, I'd love to see how close or far off it landed!",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Wed, 30 Dec 2026 22:29:52 +0000",
-      "timestamp": 1798669792.0
-    },
-    {
-      "title": "Artist Aims to Stop AI Slop with Faux Violation Stickers, and They're Taking Off",
-      "link": "https://blockclubchicago.org/2026/12/30/artist-aims-to-stop-ai-slop-with-violation-stickers-and-theyre-taking-off/",
+      "title": "AI Trends 2027: What's next for AI agents and agentic AI [video]",
+      "link": "https://www.youtube.com/watch?v=2esNdX4-djY",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Wed, 30 Dec 2026 22:24:38 +0000",
-      "timestamp": 1798669478.0
+      "published": "Thu, 31 Dec 2026 06:49:54 +0000",
+      "timestamp": 1798699794.0
     },
     {
-      "title": "I got overwhelmed by voice AI news on X, so I built a simple site for it",
-      "link": "https://voiceradar.dev",
+      "title": "Tell HN: Google took 2k Colab units from my AI Ultra account overnight",
+      "link": "https://news.ycombinator.com/item?id=51129320",
+      "summary": "I was quite enjoying my AI Ultra plan for all the various perks it came with, felt like a goodie bag (even though Antigravity usage limits still don't compare to say, what I would get out of a Codex or Claude plan.) I had a dashboard of said perks and was surprised to find when I woke up my Colab balance had dropped sharply. I was using T4s, sure, but nothing that warranted a 2k loss in CCUs (colab compute units) Found this, and apparently people have been on GH for days now asking about the same: https://github.com/googlecolab/colabtools/issues/6510 Considering the original issue has been aro",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Thu, 31 Dec 2026 06:25:56 +0000",
+      "timestamp": 1798698356.0
+    },
+    {
+      "title": "VOOL Goblin – Native, local-first AI agent workspace (Tauri, Rust)",
+      "link": "https://github.com/Parad0x-Labs/vool",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Wed, 30 Dec 2026 22:16:25 +0000",
-      "timestamp": 1798668985.0
+      "published": "Thu, 31 Dec 2026 06:06:30 +0000",
+      "timestamp": 1798697190.0
     },
     {
       "title": "How to get the AI pop-ups in your Google Docs to go away",
@@ -514,15 +523,6 @@
       "source": "TechCrunch AI",
       "published": "Thu, 24 Dec 2026 15:00:00 +0000",
       "timestamp": 1798124400.0
-    },
-    {
-      "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
-      "link": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/",
-      "summary": "A previously skeptical public is now enamored with AI-generated memes and videos online. What does this mean for the culture at large?",
-      "image": null,
-      "source": "Wired AI",
-      "published": "Thu, 24 Dec 2026 11:00:00 +0000",
-      "timestamp": 1798110000.0
     },
     {
       "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
