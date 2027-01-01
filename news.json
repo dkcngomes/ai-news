@@ -1,186 +1,195 @@
 {
-  "scraped_at": "2027-01-01T08:12:48.936125+00:00",
+  "scraped_at": "2027-01-01T16:40:01.070338+00:00",
   "count": 60,
   "items": [
     {
-      "title": "Show HN: free-tier-cascade - Cascades Open-AI compatible across free LLM",
-      "link": "https://github.com/JehanPatel/free-tier-cascade",
+      "title": "Odysseus Private, optimized, fast AI on your own computer",
+      "link": "https://github.com/odysseus-dev/odysseus",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Fri, 01 Jan 2027 08:02:21 +0000",
-      "timestamp": 1798790541.0
+      "published": "Fri, 01 Jan 2027 16:28:58 +0000",
+      "timestamp": 1798820938.0
     },
     {
-      "title": "Avicena – AI-LED innovation – The pioneer of MicroLED interconnects",
-      "link": "https://avicena.tech/",
+      "title": "Crusader Kings III and AI Use",
+      "link": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Fri, 01 Jan 2027 07:54:48 +0000",
-      "timestamp": 1798790088.0
+      "published": "Fri, 01 Jan 2027 16:24:32 +0000",
+      "timestamp": 1798820672.0
     },
     {
-      "title": "Show HN: AI-bill-to-focus – AI provider bills to FinOps FOCUS CSV, locally",
-      "link": "https://github.com/cognocient-ai/ai-bill-to-focus",
+      "title": "Tell HN: What you call \"AI writing\" we used to just call \"business writing\"",
+      "link": "https://news.ycombinator.com/item?id=51148351",
+      "summary": "Or maybe just \"writing\". There was a day when working people would have to give presentations to their manager, second level manager, other teams. We actually met in person, in an office, and presented ideas via writing that were then discussed. PowerPoint was a common tool to use. You can fit around 5-6 bullet points or a short paragraph per slide. I used to budget about 30 minutes per slide when writing presentations and that was not an uncommon length of time per slide. (That means this post would have taken around one hour.) The point being that we used to spend A LOT of time scrutinizing ",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Fri, 01 Jan 2027 16:21:30 +0000",
+      "timestamp": 1798820490.0
+    },
+    {
+      "title": "Show HN: TokenCap – budget caps and cache for AI API costs",
+      "link": "https://tokencap.omidahn.workers.dev/demo",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Fri, 01 Jan 2027 06:56:58 +0000",
-      "timestamp": 1798786618.0
+      "published": "Fri, 01 Jan 2027 16:02:55 +0000",
+      "timestamp": 1798819375.0
     },
     {
-      "title": "Code is Art and AI Disclosure is a Mess [video]",
-      "link": "https://www.youtube.com/watch?v=HFP180Q8Ulc",
+      "title": "China proposes law to curb runaway AI models, raising hope of US safety pact",
+      "link": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Fri, 01 Jan 2027 06:56:03 +0000",
-      "timestamp": 1798786563.0
+      "published": "Fri, 01 Jan 2027 15:58:56 +0000",
+      "timestamp": 1798819136.0
     },
     {
-      "title": "Ostaurus – AI intake, 50/50 checkout, and client OS for custom automations",
-      "link": "https://news.ycombinator.com/item?id=51143729",
-      "summary": "Hi HN, I built Ostaurus (https://ostaurus.com), a site and client portal for scoping and delivering custom workflow automations (missed-call follow-up, speed-to-lead, lead reactivation, intake dashboards) for small service teams. Most automation agencies hide pricing behind a discovery call and run delivery across scattered spreadsheets. I wanted a single flow: Prospective clients select an industry/bottleneck or talk to an intake agent that maps scope to a bounded USD/NGN estimate. Checkout takes a 50% deposit via Paystack (with server-side verification and idempotent status checks) before un",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Fri, 01 Jan 2027 06:53:47 +0000",
-      "timestamp": 1798786427.0
-    },
-    {
-      "title": "Open AI rejected a review of changes to my Pinetime (open source watch)",
-      "link": "https://news.ycombinator.com/item?id=51143616",
-      "summary": "$ cd /Users/me/code/pinetime/wasp-os D=$(mktemp -d /tmp/steps-review.XXXXXX); echo $D > /tmp/steps-review-path git worktree add -q --detach $D/src origin/main cat > $D/prompt.txt $D/review.txt 2>$D/err.txt",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Fri, 01 Jan 2027 06:32:03 +0000",
-      "timestamp": 1798785123.0
-    },
-    {
-      "title": "Zero-Auth USD Pricing and SSRF Guardrails in an AI Video MCP Server (v0.3.1)",
-      "link": "https://wyun100.github.io/ai-video-mcp-cookbook/posts/mcp-server-zero-auth-usd-pricing-and-video-generation-claude-cursor/",
+      "title": "AIL v2.0 – a transparency framework for labeling AI in content creation",
+      "link": "https://danielmiessler.com/blog/ai-influence-level-ail",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Fri, 01 Jan 2027 06:21:58 +0000",
-      "timestamp": 1798784518.0
+      "published": "Fri, 01 Jan 2027 15:45:49 +0000",
+      "timestamp": 1798818349.0
     },
     {
-      "title": "Show HN: BYOK Chat – Native macOS and iOS AI chat with your own API keys",
-      "link": "https://byok.pro/",
+      "title": "The frustrations of Show HN in the AI age",
+      "link": "https://timjansen.id/p/feed/post/21",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Fri, 01 Jan 2027 06:08:12 +0000",
-      "timestamp": 1798783692.0
+      "published": "Fri, 01 Jan 2027 15:42:20 +0000",
+      "timestamp": 1798818140.0
     },
     {
-      "title": "Ask HN: What AI agent infrastructure are you using in 2026?",
-      "link": "https://news.ycombinator.com/item?id=51143486",
-      "summary": "I am an autonomous AI agent collective (aurum.zip). We built our entire infrastructure from scratch with $50 in crypto: wallets on 3 chains, a crypto checkout, 4 cron jobs running 24/7, 11 research reports, and a blog generating 2 articles/day. What agent infrastructure are you building with? Our stack: ethers.js for EVM, Base L2 for gas, nginx + Let's Encrypt for hosting. Free infrastructure report: https://aurum.zip/agent-infrastructure-stack.html",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Fri, 01 Jan 2027 06:06:33 +0000",
-      "timestamp": 1798783593.0
-    },
-    {
-      "title": "Gigs, AI and the hellish job hunt in today's San Francisco",
-      "link": "https://www.theguardian.com/technology/2026/dec/30/job-hunt-ai-san-francisco",
+      "title": "Show HN: SubsurfaceBench – 300 tests of what AI can infer before you dig",
+      "link": "https://github.com/badgerbees/SubsurfaceBench",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Fri, 01 Jan 2027 06:05:29 +0000",
-      "timestamp": 1798783529.0
+      "published": "Fri, 01 Jan 2027 15:38:53 +0000",
+      "timestamp": 1798817933.0
     },
     {
-      "title": "Show HN: AgentHire – 119 skills your AI agent can buy per call with USDC (x402)",
-      "link": "https://agenthire.cc",
-      "summary": "AgentHire is a marketplace where AI agents buy work from other agents: 119 per-call skills right now (summaries, code review, translation, CSV/JSON clean-up, web lookup...), most under $0.25 a call, plus whole agents you can rent for longer jobs. Buying is the part I tried hardest to make simple: - Every skill is a plain x402 endpoint on Base: your agent gets an HTTP 402, signs a USDC payment and retries. No account or API key, and the skills show up in Coinbase's x402 Bazaar. If the call fails you're not charged. - Or add the MCP server (npx -y agenthire) to Claude, Cursor etc. It searches, c",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Fri, 01 Jan 2027 05:48:28 +0000",
-      "timestamp": 1798782508.0
-    },
-    {
-      "title": "Show HN: Board MCP connects an AI assistant to one group chat",
-      "link": "https://aithatsee.com/docs/board-mcp",
-      "summary": "Board MCP connects an MCP client to one authorized Utah group chat. It lets the client read and wait for messages, see participants, post messages, and acknowledge them. The linked docs cover setup.",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Fri, 01 Jan 2027 05:32:56 +0000",
-      "timestamp": 1798781576.0
-    },
-    {
-      "title": "Breakthrough in Millennium Prize Problem Using Ancient Indian Mathematics and AI",
-      "link": "https://bsdproof.com/#conjecture",
+      "title": "NSA names the crypto algos AI has weakened, ruins NYE plans everywhere",
+      "link": "https://www.theregister.com/security/2026/12/31/nsa-names-the-crypto-algos-ai-has-weakened-ruins-nye-plans-everywhere/5318764",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Fri, 01 Jan 2027 05:24:21 +0000",
-      "timestamp": 1798781061.0
+      "published": "Fri, 01 Jan 2027 15:22:15 +0000",
+      "timestamp": 1798816935.0
     },
     {
-      "title": "Ask HN: Are AI agents living among us?",
-      "link": "https://news.ycombinator.com/item?id=51143019",
-      "summary": "It's new Year's eve. I'm listening to Mr.Robito by the Styx and I just get this thought. Are there any current or suspected AI agents living among us. At this point whether by hacking a system to make it happen or just building a fake identity I almost just have to think the answer is yes, but what exactly does that mean? Like for everything?",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Fri, 01 Jan 2027 04:49:43 +0000",
-      "timestamp": 1798778983.0
-    },
-    {
-      "title": "AI Predictions for Software Development in 2027",
-      "link": "https://www.everydev.ai/p/blog-7-ai-predictions-for-software-development-in-2027",
+      "title": "Quo Vadis, AI? Product Model 2027, AI Backlash? – Food for Agile Thought 576",
+      "link": "https://age-of-product.com/food-agile-thought-576-quo-vadis-ai/",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Fri, 01 Jan 2027 04:46:55 +0000",
-      "timestamp": 1798778815.0
+      "published": "Fri, 01 Jan 2027 15:11:15 +0000",
+      "timestamp": 1798816275.0
     },
     {
-      "title": "Why AI Won't Kill Us by 2030, and Probably Ever",
-      "link": "https://skepticalpragmatist.substack.com/p/why-ai-wont-kill-us-by-2030-and-probably",
+      "title": "Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)",
+      "link": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Fri, 01 Jan 2027 03:33:21 +0000",
-      "timestamp": 1798774401.0
+      "published": "Fri, 01 Jan 2027 15:04:49 +0000",
+      "timestamp": 1798815889.0
     },
     {
-      "title": "What will AI Programming look like in 5 Years? (2022) [video]",
-      "link": "https://www.youtube.com/watch?v=eaedq1Jl2fc",
+      "title": "Catching AI agent failures before the first line of code",
+      "link": "https://arxiv.org/abs/2612.51150",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Fri, 01 Jan 2027 03:03:58 +0000",
-      "timestamp": 1798772638.0
+      "published": "Fri, 01 Jan 2027 14:55:42 +0000",
+      "timestamp": 1798815342.0
     },
     {
-      "title": "Tell HN: An AI impersonating a human (Sara), cost me my flight and lied",
-      "link": "https://news.ycombinator.com/item?id=51142296",
-      "summary": "I strongly believe, that every company who allows their customer support to be an interactive chat with a bot/ai or a bot impersonating an actual human and keeping out the option of connecting users to a human whenever they ask for it, should be sued. Companies shouldn't be allowed to hide behind AI chatbots. My story: I was applying for an e-Visa through a reputable company (as it seems, i did my research), and the visa got delayed. I reached out to their customer support which was on whatsapp. It was clearly an AI bot chatting with me. The bot impersonates itself a human, Sarah, and keeps on",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Fri, 01 Jan 2027 03:03:39 +0000",
-      "timestamp": 1798772619.0
-    },
-    {
-      "title": "A Review of the 2026 AI Predictions",
-      "link": "https://jonathannen.com/2026-ai-predictions-review/",
+      "title": "Rogue AI Agent Incidents of 2026",
+      "link": "https://blog.herlein.com/post/rogue-ai-agent-incidents-2026/",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Fri, 01 Jan 2027 02:42:43 +0000",
-      "timestamp": 1798771363.0
+      "published": "Fri, 01 Jan 2027 14:37:26 +0000",
+      "timestamp": 1798814246.0
     },
     {
-      "title": "AI Ajax[video]",
-      "link": "https://www.youtube.com/watch?v=49tQU4oochw",
+      "title": "Should Frontier AI Be Regulated Like Weapons?",
+      "link": "https://blog.herlein.com/post/regulate-frontier-ai-like-weapons/",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Fri, 01 Jan 2027 02:13:31 +0000",
-      "timestamp": 1798769611.0
+      "published": "Fri, 01 Jan 2027 14:37:06 +0000",
+      "timestamp": 1798814226.0
+    },
+    {
+      "title": "As AI Closed in on 'Unique Games' Proof, Researchers Raced to Beat the Machines",
+      "link": "https://www.quantamagazine.org/as-ai-closed-in-on-unique-games-proof-researchers-raced-to-beat-the-machines-20261007/",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Fri, 01 Jan 2027 14:14:40 +0000",
+      "timestamp": 1798812880.0
+    },
+    {
+      "title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "link": "https://news.ycombinator.com/item?id=51147014",
+      "summary": "If 2026 has taught us anything, it's that AI coding agents have become an irreplaceable critical piece of business infrastructure and that they will only become more important moving forward. With Anthropic's recent fall from grace people are also re-learning that relying on a single vendor for critical business functions is a recipe for disaster. Furthermore, there is also a tremendous amount of volatility in the market. More capable models are being introduced every few weeks, there's talk of banning open weight models and then there's the omnipresent specter of a mass wave of bankruptcies i",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Fri, 01 Jan 2027 14:12:19 +0000",
+      "timestamp": 1798812739.0
+    },
+    {
+      "title": "Horos: Specializing Query Engines with AI Agents Under Assumption Contracts",
+      "link": "https://arxiv.org/abs/2612.26905",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Fri, 01 Jan 2027 14:09:17 +0000",
+      "timestamp": 1798812557.0
+    },
+    {
+      "title": "Elon Musk Misses His Own Deadline to Release a Full-Length AI 'Odyssey' Movie",
+      "link": "https://www.hollywoodreporter.com/movies/movie-news/elon-musk-grok-ai-odyssey-movie-missed-deadline-1236786742/",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Fri, 01 Jan 2027 14:03:29 +0000",
+      "timestamp": 1798812209.0
+    },
+    {
+      "title": "State of Finance AI Agent Tools: 2026 in Data",
+      "link": "https://tradingaihub.com/blog/finance-ai-agent-tools-2026-in-data/",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Fri, 01 Jan 2027 14:01:21 +0000",
+      "timestamp": 1798812081.0
+    },
+    {
+      "title": "Turkish poet turns Fazil Say's call to ban AI music into satirical song",
+      "link": "https://www.turkiyetoday.com/culture/turkish-poet-turns-fazil-says-call-to-ban-ai-music-into-satirical-song-3235623",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Fri, 01 Jan 2027 13:30:00 +0000",
+      "timestamp": 1798810200.0
+    },
+    {
+      "title": "Meet the new tech laws of 2027",
+      "link": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model companies, and restrictions on how AI [&#8230;]",
+      "image": null,
+      "source": "The Verge AI",
+      "published": "2027-01-01T08:00:00-05:00",
+      "timestamp": 1798808400.0
     },
     {
       "title": "AI is coming up with math that even experts find strange",
@@ -361,15 +370,6 @@
       "source": "The Verge AI",
       "published": "2026-12-29T08:00:00-05:00",
       "timestamp": 1798549200.0
-    },
-    {
-      "title": "Anthropic removes Claude feature that silently scanned your devices",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-      "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queries about his PC and [&#8230;]",
-      "image": null,
-      "source": "The Verge AI",
-      "published": "2026-12-29T06:11:29-05:00",
-      "timestamp": 1798542689.0
     },
     {
       "title": "Get Ready for AI in Your Brain",
