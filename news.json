@@ -1,186 +1,213 @@
 {
-  "scraped_at": "2027-01-01T16:40:01.070338+00:00",
+  "scraped_at": "2027-01-01T22:43:00.976925+00:00",
   "count": 60,
   "items": [
     {
-      "title": "Odysseus Private, optimized, fast AI on your own computer",
-      "link": "https://github.com/odysseus-dev/odysseus",
+      "title": "OrcaReplay – Time travel for AI agents. Record, replay, fork, debug any agent",
+      "link": "https://github.com/Continuum-AI-Corp/OrcaReplay",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Fri, 01 Jan 2027 16:28:58 +0000",
-      "timestamp": 1798820938.0
+      "published": "Fri, 01 Jan 2027 22:10:27 +0000",
+      "timestamp": 1798841427.0
     },
     {
-      "title": "Crusader Kings III and AI Use",
-      "link": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/",
+      "title": "Show HN: A calm, accessible writing workspace with context-aware AI",
+      "link": "https://writermode.io",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Fri, 01 Jan 2027 16:24:32 +0000",
-      "timestamp": 1798820672.0
+      "published": "Fri, 01 Jan 2027 21:59:09 +0000",
+      "timestamp": 1798840749.0
     },
     {
-      "title": "Tell HN: What you call \"AI writing\" we used to just call \"business writing\"",
-      "link": "https://news.ycombinator.com/item?id=51148351",
-      "summary": "Or maybe just \"writing\". There was a day when working people would have to give presentations to their manager, second level manager, other teams. We actually met in person, in an office, and presented ideas via writing that were then discussed. PowerPoint was a common tool to use. You can fit around 5-6 bullet points or a short paragraph per slide. I used to budget about 30 minutes per slide when writing presentations and that was not an uncommon length of time per slide. (That means this post would have taken around one hour.) The point being that we used to spend A LOT of time scrutinizing ",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Fri, 01 Jan 2027 16:21:30 +0000",
-      "timestamp": 1798820490.0
-    },
-    {
-      "title": "Show HN: TokenCap – budget caps and cache for AI API costs",
-      "link": "https://tokencap.omidahn.workers.dev/demo",
+      "title": "How Hungry Is AI? Benchmarking Energy, Water, Carbon Footprint of LLM Inference",
+      "link": "https://cacm.acm.org/research/how-hungry-is-ai-benchmarking-energy-water-and-carbon-footprint-of-llm-inference/",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Fri, 01 Jan 2027 16:02:55 +0000",
-      "timestamp": 1798819375.0
+      "published": "Fri, 01 Jan 2027 21:59:08 +0000",
+      "timestamp": 1798840748.0
     },
     {
-      "title": "China proposes law to curb runaway AI models, raising hope of US safety pact",
-      "link": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
+      "title": "AI has hollowed out low-friction networking",
+      "link": "https://arnon.dk/ai-has-hollowed-out-low-friction-networking/",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Fri, 01 Jan 2027 15:58:56 +0000",
-      "timestamp": 1798819136.0
+      "published": "Fri, 01 Jan 2027 21:58:01 +0000",
+      "timestamp": 1798840681.0
     },
     {
-      "title": "AIL v2.0 – a transparency framework for labeling AI in content creation",
-      "link": "https://danielmiessler.com/blog/ai-influence-level-ail",
+      "title": "Ask HN: How can we as humans succeeded in a world with AI?",
+      "link": "https://news.ycombinator.com/item?id=51152599",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Fri, 01 Jan 2027 15:45:49 +0000",
-      "timestamp": 1798818349.0
+      "published": "Fri, 01 Jan 2027 21:42:49 +0000",
+      "timestamp": 1798839769.0
     },
     {
-      "title": "The frustrations of Show HN in the AI age",
-      "link": "https://timjansen.id/p/feed/post/21",
+      "title": "A modest proposal: Leave the AI out of email",
+      "link": "https://sixcolors.com/post/2027/01/a-modest-proposal-leave-the-ai-out-of-email/",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Fri, 01 Jan 2027 15:42:20 +0000",
-      "timestamp": 1798818140.0
+      "published": "Fri, 01 Jan 2027 21:21:52 +0000",
+      "timestamp": 1798838512.0
     },
     {
-      "title": "Show HN: SubsurfaceBench – 300 tests of what AI can infer before you dig",
-      "link": "https://github.com/badgerbees/SubsurfaceBench",
+      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "link": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands of standalone [&#8230;]",
+      "image": null,
+      "source": "The Verge AI",
+      "published": "2027-01-01T16:08:31-05:00",
+      "timestamp": 1798837711.0
+    },
+    {
+      "title": "Show HN: Pivot Bench – Give your AI agent a puzzle with a known optimal solution",
+      "link": "https://pivotthegame.com/bench/",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Fri, 01 Jan 2027 15:38:53 +0000",
-      "timestamp": 1798817933.0
+      "published": "Fri, 01 Jan 2027 21:04:46 +0000",
+      "timestamp": 1798837486.0
     },
     {
-      "title": "NSA names the crypto algos AI has weakened, ruins NYE plans everywhere",
-      "link": "https://www.theregister.com/security/2026/12/31/nsa-names-the-crypto-algos-ai-has-weakened-ruins-nye-plans-everywhere/5318764",
+      "title": "New York's AI law: report critical incidents within 72 hours",
+      "link": "https://www.reuters.com/legal/litigation/new-yorks-ai-safety-law-takes-effect-requiring-developers-report-critical-2027-01-01/",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Fri, 01 Jan 2027 15:22:15 +0000",
-      "timestamp": 1798816935.0
+      "published": "Fri, 01 Jan 2027 21:02:07 +0000",
+      "timestamp": 1798837327.0
     },
     {
-      "title": "Quo Vadis, AI? Product Model 2027, AI Backlash? – Food for Agile Thought 576",
-      "link": "https://age-of-product.com/food-agile-thought-576-quo-vadis-ai/",
+      "title": "AI for Scientific Discovery: How Researchers Use Claude",
+      "link": "https://www.nber.org/papers/w36184",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Fri, 01 Jan 2027 15:11:15 +0000",
-      "timestamp": 1798816275.0
+      "published": "Fri, 01 Jan 2027 21:01:57 +0000",
+      "timestamp": 1798837317.0
     },
     {
-      "title": "Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)",
-      "link": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+      "title": "How Many Scientific Discoveries Are Our AI Agents Missing?",
+      "link": "https://arxiv.org/abs/2612.50532",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Fri, 01 Jan 2027 15:04:49 +0000",
-      "timestamp": 1798815889.0
+      "published": "Fri, 01 Jan 2027 21:01:31 +0000",
+      "timestamp": 1798837291.0
     },
     {
-      "title": "Catching AI agent failures before the first line of code",
-      "link": "https://arxiv.org/abs/2612.51150",
+      "title": "Tiny Neuromorphic Gadgets Unlock Long-Lasting Edge AI",
+      "link": "https://spectrum.ieee.org/neuromorphic-gadgets",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Fri, 01 Jan 2027 14:55:42 +0000",
-      "timestamp": 1798815342.0
+      "published": "Fri, 01 Jan 2027 20:59:10 +0000",
+      "timestamp": 1798837150.0
     },
     {
-      "title": "Rogue AI Agent Incidents of 2026",
-      "link": "https://blog.herlein.com/post/rogue-ai-agent-incidents-2026/",
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "link": "https://arxiv.org/abs/2612.49265",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Fri, 01 Jan 2027 14:37:26 +0000",
-      "timestamp": 1798814246.0
+      "published": "Fri, 01 Jan 2027 20:54:03 +0000",
+      "timestamp": 1798836843.0
     },
     {
-      "title": "Should Frontier AI Be Regulated Like Weapons?",
-      "link": "https://blog.herlein.com/post/regulate-frontier-ai-like-weapons/",
+      "title": "OKR MCP Server – Connect AI Agents to Your OKRs",
+      "link": "https://simpleokr.com/mcp",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Fri, 01 Jan 2027 14:37:06 +0000",
-      "timestamp": 1798814226.0
+      "published": "Fri, 01 Jan 2027 20:45:25 +0000",
+      "timestamp": 1798836325.0
     },
     {
-      "title": "As AI Closed in on 'Unique Games' Proof, Researchers Raced to Beat the Machines",
-      "link": "https://www.quantamagazine.org/as-ai-closed-in-on-unique-games-proof-researchers-raced-to-beat-the-machines-20261007/",
+      "title": "AIDrive a local workspace for developers who switch between AI coding assistants",
+      "link": "https://github.com/icedracon/AIDrive",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Fri, 01 Jan 2027 14:14:40 +0000",
-      "timestamp": 1798812880.0
+      "published": "Fri, 01 Jan 2027 20:30:28 +0000",
+      "timestamp": 1798835428.0
     },
     {
-      "title": "Ask HN: What tools are you using to avoid AI lock in?",
-      "link": "https://news.ycombinator.com/item?id=51147014",
-      "summary": "If 2026 has taught us anything, it's that AI coding agents have become an irreplaceable critical piece of business infrastructure and that they will only become more important moving forward. With Anthropic's recent fall from grace people are also re-learning that relying on a single vendor for critical business functions is a recipe for disaster. Furthermore, there is also a tremendous amount of volatility in the market. More capable models are being introduced every few weeks, there's talk of banning open weight models and then there's the omnipresent specter of a mass wave of bankruptcies i",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Fri, 01 Jan 2027 14:12:19 +0000",
-      "timestamp": 1798812739.0
-    },
-    {
-      "title": "Horos: Specializing Query Engines with AI Agents Under Assumption Contracts",
-      "link": "https://arxiv.org/abs/2612.26905",
+      "title": "US school group that educates children using AI prepares to open London branch",
+      "link": "https://www.theguardian.com/education/2027/jan/01/us-alpha-school-group-ai-london",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Fri, 01 Jan 2027 14:09:17 +0000",
-      "timestamp": 1798812557.0
+      "published": "Fri, 01 Jan 2027 20:29:12 +0000",
+      "timestamp": 1798835352.0
     },
     {
-      "title": "Elon Musk Misses His Own Deadline to Release a Full-Length AI 'Odyssey' Movie",
-      "link": "https://www.hollywoodreporter.com/movies/movie-news/elon-musk-grok-ai-odyssey-movie-missed-deadline-1236786742/",
+      "title": "Looking for good AI for video generation",
+      "link": "https://news.ycombinator.com/item?id=51151388",
+      "summary": "anyone know which ai is best for video generation like to make alomst real life animations,i know some but im not sure which one is the best since there are a lot and cant really trust promotions",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Fri, 01 Jan 2027 19:56:41 +0000",
+      "timestamp": 1798833401.0
+    },
+    {
+      "title": "Mo Gawdat: AI Isn't a Tool – It's an Infant That Will Become Our Master [video]",
+      "link": "https://www.youtube.com/watch?v=qRtt9oaDcD0",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Fri, 01 Jan 2027 14:03:29 +0000",
-      "timestamp": 1798812209.0
+      "published": "Fri, 01 Jan 2027 19:38:23 +0000",
+      "timestamp": 1798832303.0
     },
     {
-      "title": "State of Finance AI Agent Tools: 2026 in Data",
-      "link": "https://tradingaihub.com/blog/finance-ai-agent-tools-2026-in-data/",
+      "title": "Congress passes expansion of AI chip export controls",
+      "link": "https://www.techtarget.com/news/senate-passes-sweeping-expansion-of-ai-chip-export-controls/886481/",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Fri, 01 Jan 2027 14:01:21 +0000",
-      "timestamp": 1798812081.0
+      "published": "Fri, 01 Jan 2027 19:37:31 +0000",
+      "timestamp": 1798832251.0
     },
     {
-      "title": "Turkish poet turns Fazil Say's call to ban AI music into satirical song",
-      "link": "https://www.turkiyetoday.com/culture/turkish-poet-turns-fazil-says-call-to-ban-ai-music-into-satirical-song-3235623",
+      "title": "AI Against Institutions",
+      "link": "https://matthewbilyeu.com/blog/2027-01-01/ai-against-institutions",
       "summary": "",
       "image": null,
       "source": "Hacker News (AI)",
-      "published": "Fri, 01 Jan 2027 13:30:00 +0000",
-      "timestamp": 1798810200.0
+      "published": "Fri, 01 Jan 2027 19:28:49 +0000",
+      "timestamp": 1798831729.0
+    },
+    {
+      "title": "You can now enlist your AI agent to fight scientific misinformation",
+      "link": "https://denselayers.org",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Fri, 01 Jan 2027 19:14:17 +0000",
+      "timestamp": 1798830857.0
+    },
+    {
+      "title": "How to regain control of your feed if you’re sticking with social media",
+      "link": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+      "image": null,
+      "source": "TechCrunch AI",
+      "published": "Fri, 01 Jan 2027 18:00:00 +0000",
+      "timestamp": 1798826400.0
+    },
+    {
+      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and Business Insider. Sift's website says it [&#8230;]",
+      "image": null,
+      "source": "The Verge AI",
+      "published": "2027-01-01T11:56:47-05:00",
+      "timestamp": 1798822607.0
     },
     {
       "title": "Meet the new tech laws of 2027",
@@ -354,24 +381,6 @@
       "timestamp": 1798552634.0
     },
     {
-      "title": "Claude’s office suite is a logical step toward workplace slopification",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-      "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's office suite over the [&#8230;]",
-      "image": null,
-      "source": "The Verge AI",
-      "published": "2026-12-29T08:00:00-05:00",
-      "timestamp": 1798549200.0
-    },
-    {
-      "title": "A guide to Congress’ big plans for Big Tech",
-      "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
-      "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears about AI data centers raising energy rates and tech [&#8230;]",
-      "image": null,
-      "source": "The Verge AI",
-      "published": "2026-12-29T08:00:00-05:00",
-      "timestamp": 1798549200.0
-    },
-    {
       "title": "Get Ready for AI in Your Brain",
       "link": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
       "summary": "AI bros have been talking for years about merging human intelligence and artificial intelligence. Now they want to do it through BCIs.",
@@ -532,15 +541,6 @@
       "source": "TechCrunch AI",
       "published": "Thu, 24 Dec 2026 16:01:28 +0000",
       "timestamp": 1798128088.0
-    },
-    {
-      "title": "Popular to-do app Things now works with ChatGPT and Claude",
-      "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
-      "image": null,
-      "source": "TechCrunch AI",
-      "published": "Thu, 24 Dec 2026 15:00:00 +0000",
-      "timestamp": 1798124400.0
     }
   ]
 }
