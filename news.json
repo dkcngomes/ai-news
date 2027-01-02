@@ -1,7 +1,124 @@
 {
-  "scraped_at": "2027-01-01T22:43:00.976925+00:00",
+  "scraped_at": "2027-01-02T03:26:45.314186+00:00",
   "count": 60,
   "items": [
+    {
+      "title": "Reasons to be optimistic about software engineering and AI",
+      "link": "https://www.seangoedecke.com/reasons-to-be-optimistic/",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sat, 02 Jan 2027 02:28:11 +0000",
+      "timestamp": 1798856891.0
+    },
+    {
+      "title": "AI Has Dehumanized Me",
+      "link": "https://news.ycombinator.com/item?id=51154938",
+      "summary": "For most of human existence, a person's life would look nearly identical to their grandfather's life, technologically. The pace of technological progress was slow. In the past couple of centuries, it sped up dramatically. My grandfather's life (cars, tractors, early TV) was considerably different than his grandfather's life (horses, telegraph). Now in my lifetime (~40 years), the change is evident from decade to decade. I mean, PCs, cell phones, gd Internet ffs, among a litany of other changes. But now the change is happening in MONTHS. Months! We find ourselves talking about AI models from \"t",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sat, 02 Jan 2027 01:28:29 +0000",
+      "timestamp": 1798853309.0
+    },
+    {
+      "title": "A Brief History of Modern AI Systems",
+      "link": "https://www.abortretry.fail/p/a-brief-history-of-modern-ai-systems",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sat, 02 Jan 2027 00:45:13 +0000",
+      "timestamp": 1798850713.0
+    },
+    {
+      "title": "Open source should be more open in the age of AI",
+      "link": "https://www.monicahq.com/en/blog/open-source-should-be-more-open/",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sat, 02 Jan 2027 00:25:52 +0000",
+      "timestamp": 1798849552.0
+    },
+    {
+      "title": "Testing a sign-up flow with a real screen reader and an AI agent [video]",
+      "link": "https://www.youtube.com/watch?v=9fbYSfMysC8",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sat, 02 Jan 2027 00:19:47 +0000",
+      "timestamp": 1798849187.0
+    },
+    {
+      "title": "AI discovering simpler or more elegant proofs of known mathematical results?",
+      "link": "https://mathoverflow.net/questions/521172/examples-of-ai-discovering-simpler-or-more-elegant-proofs-of-known-mathematical",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sat, 02 Jan 2027 00:19:01 +0000",
+      "timestamp": 1798849141.0
+    },
+    {
+      "title": "What If AI Brought Us Back? – Human 1.0 – Sci-Fi Short Film [video]",
+      "link": "https://www.youtube.com/watch?v=T7AVHai89Hk",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Sat, 02 Jan 2027 00:04:43 +0000",
+      "timestamp": 1798848283.0
+    },
+    {
+      "title": "AI labs hire outside safety auditors under White House accord",
+      "link": "https://www.semafor.com/article/12/31/2026/ai-labs-hire-outside-safety-auditors-under-white-house-accord",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Fri, 01 Jan 2027 23:34:53 +0000",
+      "timestamp": 1798846493.0
+    },
+    {
+      "title": "Ohio State's Risky Bet on an 'AI-First' Education",
+      "link": "https://www.wsj.com/tech/ai/ohio-state-ai-first-education-01bece22",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Fri, 01 Jan 2027 23:18:35 +0000",
+      "timestamp": 1798845515.0
+    },
+    {
+      "title": "Ask HN: Will AI-generated fiction eventually replace human-written fiction?",
+      "link": "https://news.ycombinator.com/item?id=51153651",
+      "summary": "I’ve always wanted to gain the skills needed to write a novel; to practice my writing and eventually publish a novel. But with AI getting so good, I anticipate that it will largely replace mainstream fiction writing in the next 5-10 years. It possibly has already replaced some writers’ workflows already. Not sure if it is worthwhile to delve into fiction writing if I’d get outcompeted by AI-generated fiction. What is everyone’s thoughts on AI writing? Will it eventually replace human-written fiction? Is it worthwhile to learn fiction writing?",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Fri, 01 Jan 2027 23:18:15 +0000",
+      "timestamp": 1798845495.0
+    },
+    {
+      "title": "AI is destroying the UK job market, programming roles among the most impacted",
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-is-destroying-the-job-market-in-the-uk-a-recruitment-firm-reports-a-near-80-drop-in-jobs-for-graduates-and-programming-roles-are-among-the-most-impacted",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Fri, 01 Jan 2027 22:59:05 +0000",
+      "timestamp": 1798844345.0
+    },
+    {
+      "title": "Porkbun's AI-generated blog post shilling for .web",
+      "link": "https://porkbun.com/tld/web",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Fri, 01 Jan 2027 22:43:18 +0000",
+      "timestamp": 1798843398.0
+    },
+    {
+      "title": "Rig: Harness: Rust library for writing AI agents, and a coding agent on top",
+      "link": "https://github.com/0xPlaygrounds/rig",
+      "summary": "",
+      "image": null,
+      "source": "Hacker News (AI)",
+      "published": "Fri, 01 Jan 2027 22:39:57 +0000",
+      "timestamp": 1798843197.0
+    },
     {
       "title": "OrcaReplay – Time travel for AI agents. Record, replay, fork, debug any agent",
       "link": "https://github.com/Continuum-AI-Corp/OrcaReplay",
@@ -73,123 +190,6 @@
       "source": "Hacker News (AI)",
       "published": "Fri, 01 Jan 2027 21:04:46 +0000",
       "timestamp": 1798837486.0
-    },
-    {
-      "title": "New York's AI law: report critical incidents within 72 hours",
-      "link": "https://www.reuters.com/legal/litigation/new-yorks-ai-safety-law-takes-effect-requiring-developers-report-critical-2027-01-01/",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Fri, 01 Jan 2027 21:02:07 +0000",
-      "timestamp": 1798837327.0
-    },
-    {
-      "title": "AI for Scientific Discovery: How Researchers Use Claude",
-      "link": "https://www.nber.org/papers/w36184",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Fri, 01 Jan 2027 21:01:57 +0000",
-      "timestamp": 1798837317.0
-    },
-    {
-      "title": "How Many Scientific Discoveries Are Our AI Agents Missing?",
-      "link": "https://arxiv.org/abs/2612.50532",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Fri, 01 Jan 2027 21:01:31 +0000",
-      "timestamp": 1798837291.0
-    },
-    {
-      "title": "Tiny Neuromorphic Gadgets Unlock Long-Lasting Edge AI",
-      "link": "https://spectrum.ieee.org/neuromorphic-gadgets",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Fri, 01 Jan 2027 20:59:10 +0000",
-      "timestamp": 1798837150.0
-    },
-    {
-      "title": "Detecting speech without AI in just 18 KiB of C",
-      "link": "https://arxiv.org/abs/2612.49265",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Fri, 01 Jan 2027 20:54:03 +0000",
-      "timestamp": 1798836843.0
-    },
-    {
-      "title": "OKR MCP Server – Connect AI Agents to Your OKRs",
-      "link": "https://simpleokr.com/mcp",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Fri, 01 Jan 2027 20:45:25 +0000",
-      "timestamp": 1798836325.0
-    },
-    {
-      "title": "AIDrive a local workspace for developers who switch between AI coding assistants",
-      "link": "https://github.com/icedracon/AIDrive",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Fri, 01 Jan 2027 20:30:28 +0000",
-      "timestamp": 1798835428.0
-    },
-    {
-      "title": "US school group that educates children using AI prepares to open London branch",
-      "link": "https://www.theguardian.com/education/2027/jan/01/us-alpha-school-group-ai-london",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Fri, 01 Jan 2027 20:29:12 +0000",
-      "timestamp": 1798835352.0
-    },
-    {
-      "title": "Looking for good AI for video generation",
-      "link": "https://news.ycombinator.com/item?id=51151388",
-      "summary": "anyone know which ai is best for video generation like to make alomst real life animations,i know some but im not sure which one is the best since there are a lot and cant really trust promotions",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Fri, 01 Jan 2027 19:56:41 +0000",
-      "timestamp": 1798833401.0
-    },
-    {
-      "title": "Mo Gawdat: AI Isn't a Tool – It's an Infant That Will Become Our Master [video]",
-      "link": "https://www.youtube.com/watch?v=qRtt9oaDcD0",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Fri, 01 Jan 2027 19:38:23 +0000",
-      "timestamp": 1798832303.0
-    },
-    {
-      "title": "Congress passes expansion of AI chip export controls",
-      "link": "https://www.techtarget.com/news/senate-passes-sweeping-expansion-of-ai-chip-export-controls/886481/",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Fri, 01 Jan 2027 19:37:31 +0000",
-      "timestamp": 1798832251.0
-    },
-    {
-      "title": "AI Against Institutions",
-      "link": "https://matthewbilyeu.com/blog/2027-01-01/ai-against-institutions",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Fri, 01 Jan 2027 19:28:49 +0000",
-      "timestamp": 1798831729.0
-    },
-    {
-      "title": "You can now enlist your AI agent to fight scientific misinformation",
-      "link": "https://denselayers.org",
-      "summary": "",
-      "image": null,
-      "source": "Hacker News (AI)",
-      "published": "Fri, 01 Jan 2027 19:14:17 +0000",
-      "timestamp": 1798830857.0
     },
     {
       "title": "How to regain control of your feed if you’re sticking with social media",
